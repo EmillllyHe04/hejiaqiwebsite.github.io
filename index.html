@@ -1,0 +1,2510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#cdebf2">
+  <meta name="description" content="Resume quest of Jiaqi He — MSc Marketing at HKU, BA Film/TV &amp; Media Art at Tongji, four internships across ad ops, travel, fashion and QSR, plus research in data and communication. Built as a pixel-art game world.">
+  <title>Jiaqi He · Resume Quest '27</title>
+  <link rel="icon" href="assets/art/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/fonts/fonts-embedded.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-screen="intro">
+  <!-- ============================================================
+       BACKGROUND LAYERS
+  ============================================================ -->
+  <div class="bg" aria-hidden="true">
+    <div class="bg__glow"></div>
+    <div class="bg__grid"></div>
+    <img class="bg__campus" src="assets/art/campus-day.svg" alt="">
+    <div class="bg__pixels">
+      <i style="--x:6%;--d:0s;--t:15s"></i>
+      <i style="--x:17%;--d:4s;--t:19s"></i>
+      <i style="--x:29%;--d:8s;--t:17s"></i>
+      <i style="--x:41%;--d:2s;--t:21s"></i>
+      <i style="--x:55%;--d:11s;--t:16s"></i>
+      <i style="--x:68%;--d:6s;--t:20s"></i>
+      <i style="--x:79%;--d:13s;--t:18s"></i>
+      <i style="--x:92%;--d:9s;--t:22s"></i>
+    </div>
+  </div>
+  <div class="fx-scanlines" aria-hidden="true"></div>
+
+  <!-- ============================================================
+       APP SHELL (game HUD + resume rooms)
+  ============================================================ -->
+  <div class="app" id="app" data-section="education" aria-hidden="true">
+    <header class="topbar">
+      <button class="brand" type="button" data-go="education" aria-label="Jiaqi He — go to Education room">
+        <span class="brand__badge" aria-hidden="true"><span>JH</span></span>
+        <span class="brand__text">
+          <span class="brand__name">JIAQI HE</span>
+          <span class="brand__sub">RESUME QUEST '27</span>
+        </span>
+      </button>
+
+      <div class="topbar__trail" aria-hidden="true">
+        <span>HKU</span><i></i><span>SHANGHAI</span><i></i><span>BEIJING</span><i></i><span>CAMBRIDGE</span><i></i><span>KAGGLE</span>
+      </div>
+
+      <div class="topbar__actions">
+        <button class="mini-btn js-sfx" type="button" aria-pressed="true" aria-label="Toggle sound effects">
+          <svg class="ico" aria-hidden="true"><use href="#i-sound"/></svg>
+          <span class="js-sfx-label">SFX ON</span>
+        </button>
+        <a class="mini-btn mini-btn--cv" href="assets/Jiaqi_He_Resume_Academic_v7.docx" download>
+          <svg class="ico" aria-hidden="true"><use href="#i-download"/></svg>
+          <span>DOWNLOAD CV</span>
+        </a>
+        <button class="mini-btn mini-btn--contact" type="button" data-modal-open="contactModal">
+          <svg class="ico" aria-hidden="true"><use href="#i-notebook"/></svg>
+          <span>CONTACT</span><kbd>N</kbd>
+        </button>
+      </div>
+    </header>
+
+    <div class="hud-grid">
+      <!-- LEFT HUD: minimap + room index + main quest -->
+      <aside class="col-left" aria-label="Resume map and current quest">
+        <section class="panel map-panel">
+          <div class="panel__head">
+            <span>CAMPUS / 简历地图</span>
+            <span class="panel__code">MAP 01</span>
+          </div>
+          <div class="minimap">
+            <svg viewBox="0 0 220 112" preserveAspectRatio="none" shape-rendering="crispEdges" aria-hidden="true">
+              <rect width="220" height="112" fill="#e3f2f5"/>
+              <g fill="#cbe7ed">
+                <rect x="8" y="8" width="60" height="38"/>
+                <rect x="76" y="8" width="58" height="38"/>
+                <rect x="142" y="8" width="70" height="38"/>
+                <rect x="8" y="56" width="60" height="48"/>
+                <rect x="76" y="56" width="58" height="48"/>
+                <rect x="142" y="56" width="70" height="48"/>
+              </g>
+              <g fill="#b6dce5">
+                <rect x="14" y="14" width="20" height="4"/>
+                <rect x="14" y="22" width="12" height="4"/>
+                <rect x="40" y="14" width="22" height="4"/>
+                <rect x="40" y="22" width="14" height="4"/>
+                <rect x="82" y="14" width="26" height="4"/>
+                <rect x="82" y="22" width="16" height="4"/>
+                <rect x="114" y="14" width="14" height="4"/>
+                <rect x="148" y="14" width="24" height="4"/>
+                <rect x="148" y="22" width="14" height="4"/>
+                <rect x="180" y="14" width="26" height="4"/>
+                <rect x="180" y="22" width="18" height="4"/>
+                <rect x="14" y="64" width="18" height="4"/>
+                <rect x="14" y="72" width="28" height="4"/>
+                <rect x="82" y="64" width="22" height="4"/>
+                <rect x="82" y="72" width="14" height="4"/>
+                <rect x="112" y="64" width="16" height="4"/>
+                <rect x="148" y="64" width="24" height="4"/>
+                <rect x="148" y="72" width="16" height="4"/>
+                <rect x="180" y="64" width="24" height="4"/>
+                <rect x="180" y="72" width="14" height="4"/>
+              </g>
+              <g fill="#f7fcfd">
+                <rect x="0" y="46" width="220" height="10"/>
+                <rect x="68" y="0" width="8" height="112"/>
+                <rect x="134" y="0" width="8" height="112"/>
+              </g>
+              <g fill="#a9d4de">
+                <rect x="6" y="50" width="10" height="2"/><rect x="24" y="50" width="10" height="2"/>
+                <rect x="42" y="50" width="10" height="2"/><rect x="60" y="50" width="6" height="2"/>
+                <rect x="78" y="50" width="10" height="2"/><rect x="96" y="50" width="10" height="2"/>
+                <rect x="114" y="50" width="10" height="2"/><rect x="132" y="50" width="6" height="2"/>
+                <rect x="144" y="50" width="10" height="2"/><rect x="162" y="50" width="10" height="2"/>
+                <rect x="180" y="50" width="10" height="2"/><rect x="198" y="50" width="10" height="2"/>
+                <rect x="71" y="6" width="2" height="10"/><rect x="71" y="24" width="2" height="10"/>
+                <rect x="71" y="42" width="2" height="6"/><rect x="71" y="58" width="2" height="10"/>
+                <rect x="71" y="76" width="2" height="10"/><rect x="71" y="94" width="2" height="10"/>
+                <rect x="137" y="6" width="2" height="10"/><rect x="137" y="24" width="2" height="10"/>
+                <rect x="137" y="42" width="2" height="6"/><rect x="137" y="58" width="2" height="10"/>
+                <rect x="137" y="76" width="2" height="10"/><rect x="137" y="94" width="2" height="10"/>
+              </g>
+              <g fill="#7dbfa6">
+                <rect x="52" y="34" width="5" height="5"/><rect x="60" y="30" width="4" height="4"/>
+                <rect x="120" y="34" width="5" height="5"/><rect x="150" y="32" width="5" height="5"/>
+                <rect x="196" y="84" width="6" height="6"/><rect x="18" y="86" width="6" height="6"/>
+              </g>
+              <g fill="#c8860c" opacity=".75">
+                <rect x="34" y="34" width="2" height="2"/><rect x="100" y="32" width="2" height="2"/>
+                <rect x="168" y="34" width="2" height="2"/><rect x="60" y="84" width="2" height="2"/>
+                <rect x="118" y="86" width="2" height="2"/><rect x="164" y="86" width="2" height="2"/>
+              </g>
+            </svg>
+            <button class="map-pin" type="button" data-go="education" style="--x:17.3%;--y:24.1%" aria-label="Room 01: Education">01</button>
+            <button class="map-pin" type="button" data-go="research" style="--x:47.7%;--y:24.1%" aria-label="Room 02: Research">02</button>
+            <button class="map-pin" type="button" data-go="work" style="--x:80.5%;--y:24.1%" aria-label="Room 03: Work Experience">03</button>
+            <button class="map-pin" type="button" data-go="competition" style="--x:16.4%;--y:71.4%" aria-label="Room 04: Competition">04</button>
+            <button class="map-pin" type="button" data-go="quests" style="--x:47.3%;--y:71.4%" aria-label="Room 05: Extracurricular">05</button>
+            <button class="map-pin" type="button" data-go="skills" style="--x:80.5%;--y:71.4%" aria-label="Room 06: Skills">06</button>
+          </div>
+          <nav class="room-list" aria-label="Resume sections">
+            <button class="room-item" type="button" data-go="education">
+              <span class="room-item__num">01</span>
+              <svg class="ico" aria-hidden="true"><use href="#i-edu"/></svg>
+              <span class="room-item__name">EDUCATION<small>教学楼</small></span>
+              <svg class="ico room-item__tick" aria-hidden="true"><use href="#i-check"/></svg>
+            </button>
+            <button class="room-item" type="button" data-go="research">
+              <span class="room-item__num">02</span>
+              <svg class="ico" aria-hidden="true"><use href="#i-research"/></svg>
+              <span class="room-item__name">RESEARCH<small>研究实验室</small></span>
+              <svg class="ico room-item__tick" aria-hidden="true"><use href="#i-check"/></svg>
+            </button>
+            <button class="room-item" type="button" data-go="work">
+              <span class="room-item__num">03</span>
+              <svg class="ico" aria-hidden="true"><use href="#i-work"/></svg>
+              <span class="room-item__name">WORK EXPERIENCE<small>实习经历</small></span>
+              <svg class="ico room-item__tick" aria-hidden="true"><use href="#i-check"/></svg>
+            </button>
+            <button class="room-item" type="button" data-go="competition">
+              <span class="room-item__num">04</span>
+              <svg class="ico" aria-hidden="true"><use href="#i-trophy"/></svg>
+              <span class="room-item__name">COMPETITION<small>竞赛角斗场</small></span>
+              <svg class="ico room-item__tick" aria-hidden="true"><use href="#i-check"/></svg>
+            </button>
+            <button class="room-item" type="button" data-go="quests">
+              <span class="room-item__num">05</span>
+              <svg class="ico" aria-hidden="true"><use href="#i-quests"/></svg>
+              <span class="room-item__name">EXTRACURRICULAR<small>支线任务</small></span>
+              <svg class="ico room-item__tick" aria-hidden="true"><use href="#i-check"/></svg>
+            </button>
+            <button class="room-item" type="button" data-go="skills">
+              <span class="room-item__num">06</span>
+              <svg class="ico" aria-hidden="true"><use href="#i-skills"/></svg>
+              <span class="room-item__name">SKILLS<small>装备栏</small></span>
+              <svg class="ico room-item__tick" aria-hidden="true"><use href="#i-check"/></svg>
+            </button>
+          </nav>
+        </section>
+
+        <section class="panel quest-panel">
+          <div class="panel__head">
+            <span>MAIN QUEST / 主线任务</span>
+            <span class="panel__code js-room-frac">01 / 06</span>
+          </div>
+          <div class="quest-body">
+            <div class="quest-top">
+              <span class="quest-index js-quest-index">01</span>
+              <span class="quest-status"><i></i>ROOM ACTIVE</span>
+            </div>
+            <h2 class="quest-title js-quest-title">Academic Base</h2>
+            <p class="quest-objective js-quest-objective">Map the academic foundation: HKU MSc Marketing (GPA 4.15/4) and Tongji BA Film/TV &amp; Media Art (GPA 91/100).</p>
+            <div class="quest-progress">
+              <div class="quest-progress__row"><span>EXPLORED / 已探索</span><strong><span class="js-explored-count">1</span> / <span class="js-explored-total">6</span></strong></div>
+              <div class="bar"><i class="js-explored-bar" style="width:16.67%"></i></div>
+            </div>
+            <div class="quest-meta">
+              <span class="quest-clock"><svg class="ico" aria-hidden="true"><use href="#i-clock"/></svg> HK <b id="hkClock">--:--:--</b></span>
+              <span class="quest-keys"><kbd>←</kbd><kbd>→</kbd> MOVE</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel key-panel" aria-label="Keyboard controls">
+          <div class="panel__head">
+            <span>CONTROLS / 操作</span>
+            <span class="panel__code">KEYS</span>
+          </div>
+          <div class="key-grid">
+            <span><kbd>1</kbd><kbd>–</kbd><kbd>6</kbd> ROOMS</span>
+            <span><kbd>←</kbd><kbd>→</kbd> MOVE</span>
+            <span><kbd>N</kbd> NOTEBOOK</span>
+            <span><kbd>ESC</kbd> CLOSE</span>
+          </div>
+        </section>
+      </aside>
+
+      <!-- CENTER: resume rooms -->
+      <main class="col-center">
+        <div class="panel content-panel">
+
+          <!-- ================= ROOM 01 · EDUCATION ================= -->
+          <section class="room" data-room="education" data-accent="#8f5600" aria-labelledby="title-education">
+            <div class="room-bar">
+              <span><b>ROOM 01</b> / 06 · EDUCATION</span>
+              <span class="room-bar__state"><i></i>QUEST ACTIVE</span>
+            </div>
+            <div class="content-scroll">
+              <header class="room-head">
+                <div class="room-head__copy">
+                  <p class="room-eyebrow">ACADEMIC BASE / 教学楼</p>
+                  <h1 class="room-title" id="title-education">EDUCATION</h1>
+                  <p class="room-lede">Two campuses, one throughline: understanding people through data, media and strategy.</p>
+                  <div class="head-tags">
+                    <span class="tag">2 DEGREES</span>
+                    <span class="tag">GPA 4.15 / 4 · HKU</span>
+                    <span class="tag">GPA 91 / 100 · TONGJI</span>
+                  </div>
+                </div>
+                <figure class="room-art">
+                  <img src="assets/art/room-education.svg" alt="Pixel-art lecture hall with a chalkboard showing A+ and GPA, a podium and a graduation cap." width="88" height="56">
+                  <figcaption><span>ROOM 01</span><span>ACADEMIC BASE</span></figcaption>
+                </figure>
+              </header>
+
+              <div class="mobile-stats" aria-label="Key facts">
+                <div class="mstat"><b>4.15<span>/4</span></b><small>GPA · HKU</small></div>
+                <div class="mstat"><b>91<span>/100</span></b><small>GPA · TONGJI</small></div>
+                <div class="mstat"><b>TOP 3%</b><small>KAGGLE · #304</small></div>
+              </div>
+
+              <div class="room-body">
+                <article class="entry" style="--i:0">
+                  <div class="entry__head">
+                    <div>
+                      <h3 class="entry__title">The University of Hong Kong</h3>
+                      <p class="entry__org">Master of Science in Marketing</p>
+                    </div>
+                    <span class="entry__date">SEPT 2026 – NOV 2027 · EXPECTED</span>
+                  </div>
+                  <div class="entry__meta">
+                    <span class="pill pill--accent">MSc Marketing</span>
+                    <span class="pill pill--strong">GPA 4.15 / 4</span>
+                    <span class="loc"><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg>Hong Kong</span>
+                  </div>
+                  <div class="entry__block">
+                    <span class="label">RELEVANT COURSEWORK</span>
+                    <div class="chips">
+                      <span class="chip">Digital Marketing <b>A</b></span>
+                      <span class="chip">Marketing Management <b>A+</b></span>
+                      <span class="chip">Foundational Quantitative Skills in Marketing</span>
+                      <span class="chip">Branding Strategy</span>
+                      <span class="chip">AI, Algorithms, and Online Markets</span>
+                    </div>
+                  </div>
+                  <div class="callout callout--gold">
+                    <svg class="ico callout__icon" aria-hidden="true"><use href="#i-star"/></svg>
+                    <div>
+                      <span class="callout__label">OTHER OFFERS</span>
+                      <p>Cambridge MPhil in Digital Humanities · HKUST MSc in Marketing · UCL MSc in Sociology and Data Science</p>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="entry" style="--i:1">
+                  <div class="entry__head">
+                    <div>
+                      <h3 class="entry__title">Tongji University <span class="entry__tag">985 Project</span></h3>
+                      <p class="entry__org">Bachelor of Arts in Film/TV &amp; Media Art</p>
+                    </div>
+                    <span class="entry__date">SEP 2022 – JUNE 2026</span>
+                  </div>
+                  <div class="entry__meta">
+                    <span class="pill pill--accent">BA Film/TV &amp; Media Art</span>
+                    <span class="pill pill--strong">GPA 91 / 100</span>
+                    <span class="loc"><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg>Shanghai, China</span>
+                  </div>
+                  <div class="entry__block">
+                    <span class="label">RELEVANT COURSEWORK</span>
+                    <div class="chips">
+                      <span class="chip">Data Mining <b>A</b></span>
+                      <span class="chip">Python <b>A</b></span>
+                      <span class="chip">Digital Graphics Design <b>A</b></span>
+                      <span class="chip">Principles of Communication <b>A</b></span>
+                      <span class="chip">Television Program Writing <b>A</b></span>
+                      <span class="chip">Film Analysis <b>A</b></span>
+                      <span class="chip">Introduction to Management <b>A</b></span>
+                    </div>
+                  </div>
+                  <div class="callout callout--green">
+                    <svg class="ico callout__icon" aria-hidden="true"><use href="#i-trophy"/></svg>
+                    <div>
+                      <span class="callout__label">AWARDS</span>
+                      <p>Tongji University Undergraduate Scholarship (for 3 years) · 1st Prize in the China Brand Competition</p>
+                    </div>
+                  </div>
+                </article>
+              </div>
+
+              <footer class="room-foot">
+                <button class="nav-btn js-prev" type="button" data-go="skills">
+                  <svg class="ico" aria-hidden="true"><use href="#i-left"/></svg>
+                  <span><small>PREV ROOM</small><b>SKILLS</b></span>
+                </button>
+                <span class="room-foot__mid">ROOM 01 / 06</span>
+                <button class="nav-btn nav-btn--next js-next" type="button" data-go="research">
+                  <span><small>NEXT ROOM</small><b>RESEARCH</b></span>
+                  <svg class="ico" aria-hidden="true"><use href="#i-right"/></svg>
+                </button>
+              </footer>
+            </div>
+          </section>
+
+          <!-- ================= ROOM 02 · RESEARCH ================= -->
+          <section class="room" data-room="research" data-accent="#0a5f8a" aria-labelledby="title-research" hidden>
+            <div class="room-bar">
+              <span><b>ROOM 02</b> / 06 · RESEARCH</span>
+              <span class="room-bar__state"><i></i>QUEST ACTIVE</span>
+            </div>
+            <div class="content-scroll">
+              <header class="room-head">
+                <div class="room-head__copy">
+                  <p class="room-eyebrow">RESEARCH LAB / 研究实验室</p>
+                  <h1 class="room-title" id="title-research">RESEARCH</h1>
+                  <p class="room-lede">From topic-vibration patterns to satellite imagery: asking questions that can be tested, mapped and told.</p>
+                  <div class="head-tags">
+                    <span class="tag">CSSCI · UNDER REVIEW</span>
+                    <span class="tag">2 RESEARCH PROJECTS</span>
+                    <span class="tag">CAMBRIDGE SOCIAL DATA SCHOOL</span>
+                  </div>
+                </div>
+                <figure class="room-art">
+                  <img src="assets/art/room-research.svg" alt="Pixel-art data lab with a network graph on a wall screen, server racks and a desk with a laptop." width="88" height="56">
+                  <figcaption><span>ROOM 02</span><span>RESEARCH LAB</span></figcaption>
+                </figure>
+              </header>
+
+              <div class="mobile-stats" aria-label="Key facts">
+                <div class="mstat"><b>4.15<span>/4</span></b><small>GPA · HKU</small></div>
+                <div class="mstat"><b>91<span>/100</span></b><small>GPA · TONGJI</small></div>
+                <div class="mstat"><b>TOP 3%</b><small>KAGGLE · #304</small></div>
+              </div>
+
+              <div class="room-body">
+                <article class="entry" style="--i:0">
+                  <div class="entry__head">
+                    <div>
+                      <h3 class="entry__title">Network Topic Vibration Patterns and Their Impact on Popularity <span class="entry__tag">Publication</span></h3>
+                      <p class="entry__org">Xu, X., &amp; He, J. (Under Review) · Second Author</p>
+                    </div>
+                    <span class="entry__date">UNDER REVIEW</span>
+                  </div>
+                  <div class="callout callout--info">
+                    <svg class="ico callout__icon" aria-hidden="true"><use href="#i-research"/></svg>
+                    <div>
+                      <span class="callout__label">PUBLICATION · CONFERENCE · AWARD</span>
+                      <p>Under review at <strong>Journal of Northeastern University (Social Science)</strong> [CSSCI] · Presented at the 9th Forum on Cyberspace Governance and Media Rule-of-Law Construction &amp; the “Hewei News Award” Academic Forum · <strong>Second Prize (Postgraduate Group)</strong></p>
+                    </div>
+                  </div>
+                  <ul class="bullets">
+                    <li>Applied clustering, <strong class="kw">wavelet analysis</strong>, and structural network modeling (<strong class="kw">core–periphery</strong>, <strong class="kw">PageRank</strong>, cohesive subgroup detection) with statistical tests (t-test, Pearson correlation, ANOVA) to examine topic dynamics.</li>
+                    <li>Identified a significant negative correlation between vibration pattern similarity and content popularity, revealing a <strong class="kw">“bottom convergence” effect</strong> in information diffusion.</li>
+                    <li>Contributed to theoretical framing, empirical validation, and academic writing of the research paper.</li>
+                  </ul>
+                </article>
+
+                <article class="entry" style="--i:1">
+                  <div class="entry__head">
+                    <div>
+                      <h3 class="entry__title">Research Assistant <span class="entry__sub">(Periodicity &amp; Topic Evolution)</span></h3>
+                      <p class="entry__org">PI: Prof. Xiang Xu, Tongji University · Shanghai, China</p>
+                    </div>
+                    <span class="entry__date">2024 – 2026</span>
+                  </div>
+                  <ul class="bullets">
+                    <li>Conducted systematic literature reviews on topic periodicity, vibration dynamics, and inter-topic triggering, mapping variable definitions, empirical frameworks, and key findings to support research design and manuscript preparation.</li>
+                    <li>Built reproducible data-cleaning and preprocessing workflows in <strong class="kw">Python (pandas, numpy)</strong> for time-series and research datasets, handling deduplication, missing/outlier treatment, variable standardization, and temporal alignment.</li>
+                    <li>Executed descriptive statistics, distributional checks, and regression analyses alongside robustness checks, producing publication-ready summary tables and visualizations to assist with iterative research revisions.</li>
+                  </ul>
+                </article>
+
+                <article class="entry" style="--i:2">
+                  <div class="entry__head">
+                    <div>
+                      <h3 class="entry__title">Who is Killing Lough Neagh?</h3>
+                      <p class="entry__org">Group Project of Cambridge Social Data School · Online</p>
+                    </div>
+                    <span class="entry__date">JUNE 2025 – JULY 2025</span>
+                  </div>
+                  <ul class="bullets">
+                    <li>Investigated Lough Neagh’s ecological crisis by analyzing algal blooms, fish decline, and bird mortality in relation to livestock intensification and potential sewage discharge.</li>
+                    <li>Applied <strong class="kw">Google Earth Pro</strong>, <strong class="kw">EarthIndex</strong>, and historical satellite imagery to detect megafarms and track spatial changes in farm distribution since the 1970s.</li>
+                    <li>Applied data-driven analysis of 50 years of agricultural data, using <strong class="kw">linear regression</strong> and growth-rate comparisons to assess the Going for Growth policy — showing only a modest effect, not a fundamental acceleration of long-term livestock growth.</li>
+                    <li>Integrated spatial mapping with agricultural data to identify herd concentration and potential pollution risk, producing visual analytics in collaboration with <strong class="kw">Watershed Investigations</strong>.</li>
+                  </ul>
+                </article>
+              </div>
+
+              <footer class="room-foot">
+                <button class="nav-btn js-prev" type="button" data-go="education">
+                  <svg class="ico" aria-hidden="true"><use href="#i-left"/></svg>
+                  <span><small>PREV ROOM</small><b>EDUCATION</b></span>
+                </button>
+                <span class="room-foot__mid">ROOM 02 / 06</span>
+                <button class="nav-btn nav-btn--next js-next" type="button" data-go="work">
+                  <span><small>NEXT ROOM</small><b>WORK EXPERIENCE</b></span>
+                  <svg class="ico" aria-hidden="true"><use href="#i-right"/></svg>
+                </button>
+              </footer>
+            </div>
+          </section>
+
+          <!-- ================= ROOM 03 · WORK EXPERIENCE ================= -->
+          <section class="room" data-room="work" data-accent="#5138b8" aria-labelledby="title-work" hidden>
+            <div class="room-bar">
+              <span><b>ROOM 03</b> / 06 · WORK EXPERIENCE</span>
+              <span class="room-bar__state"><i></i>QUEST ACTIVE</span>
+            </div>
+            <div class="content-scroll">
+              <header class="room-head">
+                <div class="room-head__copy">
+                  <p class="room-eyebrow">WORK EXPERIENCE / 实习经历</p>
+                  <h1 class="room-title room-title--sm" id="title-work">WORK EXPERIENCE</h1>
+                  <p class="room-lede">Four internships across ad tech, travel, fashion and QSR — turning data into spend, growth and repeatable playbooks.</p>
+                  <div class="head-tags">
+                    <span class="tag">4 INTERNSHIPS</span>
+                    <span class="tag">$1.5M+ PEAK MONTHLY SPEND</span>
+                    <span class="tag">+42% SPEND QOQ</span>
+                  </div>
+                </div>
+                <figure class="room-art">
+                  <img src="assets/art/room-work.svg" alt="Pixel-art marketing operations office: a wall dashboard reading $1.5M with rising bars and a trend line, an AI plaque, dual monitors, a briefcase and a plant." width="88" height="56">
+                  <figcaption><span>ROOM 03</span><span>WORK EXPERIENCE</span></figcaption>
+                </figure>
+              </header>
+
+              <div class="mobile-stats" aria-label="Key facts">
+                <div class="mstat"><b>4.15<span>/4</span></b><small>GPA · HKU</small></div>
+                <div class="mstat"><b>91<span>/100</span></b><small>GPA · TONGJI</small></div>
+                <div class="mstat"><b>TOP 3%</b><small>KAGGLE · #304</small></div>
+              </div>
+
+              <div class="room-body">
+                <article class="entry" style="--i:0">
+                  <div class="entry__head">
+                    <div>
+                      <h3 class="entry__title">Kuaishou Technology <span class="entry__tag">Most Recent</span></h3>
+                      <p class="entry__org">Commercial Operations Intern (New Media)</p>
+                    </div>
+                    <span class="entry__date">APR 2026 – JUL 2026</span>
+                  </div>
+                  <div class="entry__meta">
+                    <span class="pill pill--accent">Ad Operations</span>
+                    <span class="pill">AI Workflows</span>
+                    <span class="loc"><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg>Beijing, China</span>
+                  </div>
+                  <ul class="bullets">
+                    <li>Managed ad delivery for TOP 30 Mini-Game &amp; Short Drama clients in Brazil and Indonesia (<strong class="kw">$1.5M+ peak monthly spend</strong>), improving D0 ROAS attainment by <strong class="kw">15%</strong> and growing quarterly spend by <strong class="kw">+42% QoQ</strong>.</li>
+                    <li>Scaled a top Brazil Mini-Game client’s daily spend from <strong class="kw">$5K to $35K</strong> (-8% CPM, +20% D0 ROAS) via localized creative and retargeting strategies; synthesized 12 industry playbooks.</li>
+                    <li>Built <strong class="kw">6 LLM-powered AI Skill workflows</strong> for ad operations, including a Spend Drop Diagnostic Skill that cut root-cause analysis time from <strong class="kw">45 to 3 mins/case</strong> and recovered <strong class="kw">$200K+</strong> in spend.</li>
+                  </ul>
+                  <div class="callout callout--violet">
+                    <svg class="ico callout__icon" aria-hidden="true"><use href="#i-chart"/></svg>
+                    <div>
+                      <span class="callout__label">QUEST REWARD · IMPACT</span>
+                      <p><strong>+15%</strong> D0 ROAS attainment · <strong>+42%</strong> spend QoQ · <strong>45 → 3 min</strong> root-cause per case · <strong>$200K+</strong> spend recovered.</p>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="entry" style="--i:1">
+                  <div class="entry__head">
+                    <div>
+                      <h3 class="entry__title">Trip.com Group</h3>
+                      <p class="entry__org">Internet Marketing Intern (New Media)</p>
+                    </div>
+                    <span class="entry__date">SEPT 2025 – DEC 2025</span>
+                  </div>
+                  <div class="entry__meta">
+                    <span class="pill pill--accent">New Media</span>
+                    <span class="pill">Influencer Marketing</span>
+                    <span class="loc"><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg>Shanghai, China</span>
+                  </div>
+                  <ul class="bullets">
+                    <li>Managed Trip.com Train accounts across <strong class="kw">5 platforms</strong> (<strong class="kw">10M+ views</strong>) and partnered with agencies to oversee <strong class="kw">100+ European influencers</strong> (90K+ cumulative impressions).</li>
+                    <li>Identified and resolved a critical reporting data discrepancy via ArtNova and internal systems; conducted European travel competitor benchmarking to refine campaign positioning.</li>
+                  </ul>
+                </article>
+
+                <article class="entry" style="--i:2">
+                  <div class="entry__head">
+                    <div>
+                      <h3 class="entry__title">Kate Spade China, Tapestry Group</h3>
+                      <p class="entry__org">Marketing Intern – Event Operations</p>
+                    </div>
+                    <span class="entry__date">FEB 2025 – APR 2025</span>
+                  </div>
+                  <div class="entry__meta">
+                    <span class="pill pill--accent">Event Operations</span>
+                    <span class="pill">Retail Marketing</span>
+                    <span class="loc"><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg>Shanghai, China</span>
+                  </div>
+                  <ul class="bullets">
+                    <li>Analyzed multi-year holiday campaign data to set acquisition and GWP KPIs (<strong class="kw">80% attendance accuracy</strong>, <strong class="kw">+20% store acquisition</strong>), optimizing gift allocation with sentiment and sales data.</li>
+                    <li>Coordinated with the Hong Kong team on cross-border campaigns and new store openings while designing new event formats and reward mechanisms.</li>
+                  </ul>
+                </article>
+
+                <article class="entry" style="--i:3">
+                  <div class="entry__head">
+                    <div>
+                      <h3 class="entry__title">Domino China</h3>
+                      <p class="entry__org">Marketing Intern – Branding</p>
+                    </div>
+                    <span class="entry__date">JULY 2024 – SEPT 2024</span>
+                  </div>
+                  <div class="entry__meta">
+                    <span class="pill pill--accent">Branding</span>
+                    <span class="pill">Data Automation</span>
+                    <span class="loc"><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg>Shanghai, China</span>
+                  </div>
+                  <ul class="bullets">
+                    <li>Applied <strong class="kw">Python-based forecasting</strong> with event effects to improve National Day package prediction accuracy and delivered competitor analysis reports.</li>
+                    <li>Automated POP data reporting via <strong class="kw">Excel macros (+200% efficiency)</strong> and produced in-store materials for Hello Kitty and BOGO campaigns.</li>
+                  </ul>
+                </article>
+              </div>
+
+              <footer class="room-foot">
+                <button class="nav-btn js-prev" type="button" data-go="research">
+                  <svg class="ico" aria-hidden="true"><use href="#i-left"/></svg>
+                  <span><small>PREV ROOM</small><b>RESEARCH</b></span>
+                </button>
+                <span class="room-foot__mid">ROOM 03 / 06</span>
+                <button class="nav-btn nav-btn--next js-next" type="button" data-go="competition">
+                  <span><small>NEXT ROOM</small><b>COMPETITION</b></span>
+                  <svg class="ico" aria-hidden="true"><use href="#i-right"/></svg>
+                </button>
+              </footer>
+            </div>
+          </section>
+
+          <!-- ================= ROOM 04 · COMPETITION ================= -->
+          <section class="room" data-room="competition" data-accent="#b03a22" aria-labelledby="title-competition" hidden>
+            <div class="room-bar">
+              <span><b>ROOM 04</b> / 06 · COMPETITION</span>
+              <span class="room-bar__state"><i></i>QUEST ACTIVE</span>
+            </div>
+            <div class="content-scroll">
+              <header class="room-head">
+                <div class="room-head__copy">
+                  <p class="room-eyebrow">KAGGLE ARENA / 竞赛角斗场</p>
+                  <h1 class="room-title" id="title-competition">COMPETITION</h1>
+                  <p class="room-lede">A live leaderboard, a messy Dota 2 dataset, and a top 3% finish.</p>
+                  <div class="head-tags">
+                    <span class="tag">#304 GLOBAL</span>
+                    <span class="tag">TOP 3%</span>
+                    <span class="tag">+15% MODEL LIFT</span>
+                  </div>
+                </div>
+                <figure class="room-art">
+                  <img src="assets/art/room-competition.svg" alt="Pixel-art arena with a golden trophy, a scoreboard reading RANK #304 and a TOP 3% plaque." width="88" height="56">
+                  <figcaption><span>ROOM 04</span><span>KAGGLE ARENA</span></figcaption>
+                </figure>
+              </header>
+
+              <div class="mobile-stats" aria-label="Key facts">
+                <div class="mstat"><b>4.15<span>/4</span></b><small>GPA · HKU</small></div>
+                <div class="mstat"><b>91<span>/100</span></b><small>GPA · TONGJI</small></div>
+                <div class="mstat"><b>TOP 3%</b><small>KAGGLE · #304</small></div>
+              </div>
+
+              <div class="room-body">
+                <div class="stat-row stat-row--4" aria-label="Competition results">
+                  <div class="stat-card">
+                    <span class="stat-card__num">#304</span>
+                    <span class="stat-card__label">GLOBAL RANK</span>
+                  </div>
+                  <div class="stat-card">
+                    <span class="stat-card__num">TOP 3%</span>
+                    <span class="stat-card__label">OF THE FIELD</span>
+                  </div>
+                  <div class="stat-card">
+                    <span class="stat-card__num">+15%</span>
+                    <span class="stat-card__label">MODEL LIFT</span>
+                  </div>
+                  <div class="stat-card">
+                    <span class="stat-card__num">OCT '24</span>
+                    <span class="stat-card__label">COMPETITION DATE</span>
+                  </div>
+                </div>
+
+                <article class="entry" style="--i:1">
+                  <div class="entry__head">
+                    <div>
+                      <h3 class="entry__title">Kaggle Dota 2 Winner Prediction Competition</h3>
+                      <p class="entry__org">Ranked 304th globally (Top 3%)</p>
+                    </div>
+                    <span class="entry__date">OCT 2024</span>
+                  </div>
+                  <ul class="bullets">
+                    <li><strong class="kw">Data Cleaning &amp; Alignment:</strong> Standardized team-level structures, resolved missing/anomalous match attributes, and enforced strict train/validation leakage controls.</li>
+                    <li><strong class="kw">Feature Engineering:</strong> Constructed hero-encoding features (e.g., one-hot / multi-hot / target or embedding representations), draft synergy &amp; counter indicators, and cross-team difference features (Radiant minus Dire) across economy, progression, and combat metrics — <strong class="kw">improving model performance by 15%</strong> on the target dataset compared to the baseline without feature engineering.</li>
+                    <li><strong class="kw">Iterative Validation &amp; Error Analysis:</strong> Audited feature importance and drift/calibration behavior across folds to prune noisy features and stabilize out-of-fold predictions.</li>
+                  </ul>
+                  <div class="callout callout--coral">
+                    <svg class="ico callout__icon" aria-hidden="true"><use href="#i-trophy"/></svg>
+                    <div>
+                      <span class="callout__label">MATCH RESULT</span>
+                      <p>Ranked <strong>304th globally</strong> — top 3% of the competition.</p>
+                    </div>
+                  </div>
+                </article>
+              </div>
+
+              <footer class="room-foot">
+                <button class="nav-btn js-prev" type="button" data-go="work">
+                  <svg class="ico" aria-hidden="true"><use href="#i-left"/></svg>
+                  <span><small>PREV ROOM</small><b>WORK EXPERIENCE</b></span>
+                </button>
+                <span class="room-foot__mid">ROOM 04 / 06</span>
+                <button class="nav-btn nav-btn--next js-next" type="button" data-go="quests">
+                  <span><small>NEXT ROOM</small><b>EXTRACURRICULAR</b></span>
+                  <svg class="ico" aria-hidden="true"><use href="#i-right"/></svg>
+                </button>
+              </footer>
+            </div>
+          </section>
+
+          <!-- ================= ROOM 05 · EXTRACURRICULAR ================= -->
+          <section class="room" data-room="quests" data-accent="#a52a61" aria-labelledby="title-quests" hidden>
+            <div class="room-bar">
+              <span><b>ROOM 05</b> / 06 · EXTRACURRICULAR</span>
+              <span class="room-bar__state"><i></i>QUEST ACTIVE</span>
+            </div>
+            <div class="content-scroll">
+              <header class="room-head">
+                <div class="room-head__copy">
+                  <p class="room-eyebrow">SIDE QUESTS / 支线任务</p>
+                  <h1 class="room-title room-title--sm" id="title-quests">EXTRACURRICULAR</h1>
+                  <p class="room-lede">Where technology meets care, culture and collaboration.</p>
+                  <div class="head-tags">
+                    <span class="tag">2 SIDE QUESTS</span>
+                    <span class="tag">+200% ENGAGEMENT</span>
+                    <span class="tag">TONGJI × CAMBRIDGE</span>
+                  </div>
+                </div>
+                <figure class="room-art">
+                  <img src="assets/art/room-quests.svg" alt="Pixel-art art studio with an easel, a heart monitor reading 200%, a palette and musical notes." width="88" height="56">
+                  <figcaption><span>ROOM 05</span><span>SIDE QUESTS</span></figcaption>
+                </figure>
+              </header>
+
+              <div class="mobile-stats" aria-label="Key facts">
+                <div class="mstat"><b>4.15<span>/4</span></b><small>GPA · HKU</small></div>
+                <div class="mstat"><b>91<span>/100</span></b><small>GPA · TONGJI</small></div>
+                <div class="mstat"><b>TOP 3%</b><small>KAGGLE · #304</small></div>
+              </div>
+
+              <div class="room-body">
+                <article class="entry" style="--i:0">
+                  <div class="entry__head">
+                    <div>
+                      <h3 class="entry__title">AI-Driven Human–Machine Communication for Art Therapy</h3>
+                      <p class="entry__org">Shanghai University Student Innovation and Entrepreneurship Program · Shanghai, China</p>
+                    </div>
+                    <span class="entry__date">JAN 2025 – PRESENT</span>
+                  </div>
+                  <div class="entry__meta">
+                    <span class="pill pill--accent">AI × Art Therapy</span>
+                    <span class="pill">Human–Machine Communication</span>
+                  </div>
+                  <ul class="bullets">
+                    <li>Developed an AI-based art therapy system integrating <strong class="kw">emotional painting</strong>, <strong class="kw">music</strong>, and <strong class="kw">interactive storytelling</strong> to support psychological well-being.</li>
+                    <li>Conducted user studies and community workshops, achieving a <strong class="kw">200% increase in engagement</strong> and producing award-winning AI-generated therapeutic works.</li>
+                  </ul>
+                  <div class="callout callout--pink">
+                    <svg class="ico callout__icon" aria-hidden="true"><use href="#i-heart"/></svg>
+                    <div>
+                      <span class="callout__label">QUEST REWARD</span>
+                      <p><strong>+200% engagement</strong> through user studies and community workshops · award-winning AI-generated therapeutic works.</p>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="entry" style="--i:1">
+                  <div class="entry__head">
+                    <div>
+                      <h3 class="entry__title">Tongji–Cambridge Summer Program <span class="entry__sub">· “Digital Intelligence Innovation and the AI Future”</span></h3>
+                      <p class="entry__org">Tongji University &amp; Institute for Manufacturing, University of Cambridge</p>
+                    </div>
+                    <span class="entry__date">AUG 2025</span>
+                  </div>
+                  <div class="entry__block">
+                    <span class="label">CORE MODULES</span>
+                    <div class="chips">
+                      <span class="chip">AI Innovation and Industrial Transformation</span>
+                      <span class="chip">Digital Manufacturing</span>
+                      <span class="chip">Sustainable Industry Ecosystems</span>
+                      <span class="chip">Cross-Cultural Academic Exchange</span>
+                    </div>
+                  </div>
+                  <ul class="bullets">
+                    <li>Conducted group research project <strong class="kw">“From Technological Embedding to Ecological Reconstruction: AI Transformation Strategies in the Mental Health Industry,”</strong> leading paper writing and group report.</li>
+                  </ul>
+                </article>
+              </div>
+
+              <footer class="room-foot">
+                <button class="nav-btn js-prev" type="button" data-go="competition">
+                  <svg class="ico" aria-hidden="true"><use href="#i-left"/></svg>
+                  <span><small>PREV ROOM</small><b>COMPETITION</b></span>
+                </button>
+                <span class="room-foot__mid">ROOM 05 / 06</span>
+                <button class="nav-btn nav-btn--next js-next" type="button" data-go="skills">
+                  <span><small>NEXT ROOM</small><b>SKILLS</b></span>
+                  <svg class="ico" aria-hidden="true"><use href="#i-right"/></svg>
+                </button>
+              </footer>
+            </div>
+          </section>
+
+          <!-- ================= ROOM 06 · SKILLS ================= -->
+          <section class="room" data-room="skills" data-accent="#0c6e4e" aria-label="Skills — collectible skill cards" hidden>
+            <div class="room-bar">
+              <span><b>ROOM 06</b> / 06 · SKILLS</span>
+              <span class="room-bar__state"><i></i>QUEST ACTIVE</span>
+            </div>
+            <div class="content-scroll">
+              <div class="room-body">
+              <div class="deck" id="skillDeck">
+                <div class="card-grid">
+              <button class="skill-card" type="button" data-cat="language" data-card="chinese" aria-pressed="false" style="--c1:#e0a23a;--c2:#9a5a00">
+                <span class="skill-card__inner">
+                  <span class="skill-card__face skill-card__front">
+                    <span class="skill-card__top"><span class="skill-card__no">NO. 01</span><span class="skill-card__holo">GENUINE</span></span>
+                    <span class="skill-card__art"><span class="skill-card__emblem">ZH</span></span>
+                    <span class="skill-card__name">Chinese</span>
+                    <span class="skill-card__sub">Native speaker</span>
+                    <span class="skill-card__meter"><span class="pips" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="skill-card__lv">NATIVE</span></span>
+                    <span class="skill-card__foot"><span class="skill-card__slot">LANGUAGE</span><span class="skill-card__flip">FLIP <svg class="ico" aria-hidden="true"><use href="#i-flip"/></svg></span></span>
+                  </span>
+                  <span class="skill-card__face skill-card__back">
+                    <span class="skill-card__backhead"><span class="skill-card__no">NO. 01 · LANGUAGE</span><span class="skill-card__name">Chinese</span></span>
+                    <span class="skill-card__about">Native fluency — coursework, research manuscripts and daily work across Shanghai, Beijing and Hong Kong.</span>
+                    <span class="skill-card__used"><span class="skill-card__usedlabel">USED IN</span><span class="skill-card__tags"><i>Every room</i></span></span>
+                    <span class="skill-card__backfoot">TAP TO FLIP BACK ↻</span>
+                  </span>
+                </span>
+              </button>
+              <button class="skill-card" type="button" data-cat="language" data-card="english" aria-pressed="false" style="--c1:#4aa8d8;--c2:#0a5f8a">
+                <span class="skill-card__inner">
+                  <span class="skill-card__face skill-card__front">
+                    <span class="skill-card__top"><span class="skill-card__no">NO. 02</span><span class="skill-card__holo">GENUINE</span></span>
+                    <span class="skill-card__art"><span class="skill-card__emblem">EN</span></span>
+                    <span class="skill-card__name">English</span>
+                    <span class="skill-card__sub">IELTS 7.5 / 9</span>
+                    <span class="skill-card__meter"><span class="pips" aria-hidden="true"><i></i><i></i><i></i><i></i><i class="is-off"></i></span><span class="skill-card__lv">FLUENT</span></span>
+                    <span class="skill-card__foot"><span class="skill-card__slot">LANGUAGE</span><span class="skill-card__flip">FLIP <svg class="ico" aria-hidden="true"><use href="#i-flip"/></svg></span></span>
+                  </span>
+                  <span class="skill-card__face skill-card__back">
+                    <span class="skill-card__backhead"><span class="skill-card__no">NO. 02 · LANGUAGE</span><span class="skill-card__name">English</span></span>
+                    <span class="skill-card__about">Working language for the CSSCI manuscript, the Cambridge data school and global brand work.</span>
+                    <span class="skill-card__used"><span class="skill-card__usedlabel">USED IN</span><span class="skill-card__tags"><i>Research</i><i>Cambridge</i><i>Work</i></span></span>
+                    <span class="skill-card__backfoot">TAP TO FLIP BACK ↻</span>
+                  </span>
+                </span>
+              </button>
+              <button class="skill-card" type="button" data-cat="language" data-card="korean" aria-pressed="false" style="--c1:#e07ab0;--c2:#a52a61">
+                <span class="skill-card__inner">
+                  <span class="skill-card__face skill-card__front">
+                    <span class="skill-card__top"><span class="skill-card__no">NO. 03</span><span class="skill-card__holo">GENUINE</span></span>
+                    <span class="skill-card__art"><span class="skill-card__emblem">KO</span></span>
+                    <span class="skill-card__name">Korean</span>
+                    <span class="skill-card__sub">TOPIK II</span>
+                    <span class="skill-card__meter"><span class="pips" aria-hidden="true"><i></i><i></i><i></i><i class="is-off"></i><i class="is-off"></i></span><span class="skill-card__lv">INTERMEDIATE</span></span>
+                    <span class="skill-card__foot"><span class="skill-card__slot">LANGUAGE</span><span class="skill-card__flip">FLIP <svg class="ico" aria-hidden="true"><use href="#i-flip"/></svg></span></span>
+                  </span>
+                  <span class="skill-card__face skill-card__back">
+                    <span class="skill-card__backhead"><span class="skill-card__no">NO. 03 · LANGUAGE</span><span class="skill-card__name">Korean</span></span>
+                    <span class="skill-card__about">Certified TOPIK II (Test of Proficiency in Korean) — a third language kept alive on purpose.</span>
+                    <span class="skill-card__used"><span class="skill-card__usedlabel">USED IN</span><span class="skill-card__tags"><i>Languages</i></span></span>
+                    <span class="skill-card__backfoot">TAP TO FLIP BACK ↻</span>
+                  </span>
+                </span>
+              </button>
+              <button class="skill-card" type="button" data-cat="data" data-card="python" aria-pressed="false" style="--c1:#3f9fd0;--c2:#0a5f8a">
+                <span class="skill-card__inner">
+                  <span class="skill-card__face skill-card__front">
+                    <span class="skill-card__top"><span class="skill-card__no">NO. 04</span><span class="skill-card__holo">GENUINE</span></span>
+                    <span class="skill-card__art"><span class="skill-card__emblem">Py</span></span>
+                    <span class="skill-card__name">Python</span>
+                    <span class="skill-card__sub">pandas · numpy</span>
+                    <span class="skill-card__meter"><span class="pips" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="skill-card__lv">ADVANCED</span></span>
+                    <span class="skill-card__foot"><span class="skill-card__slot">TOOL</span><span class="skill-card__flip">FLIP <svg class="ico" aria-hidden="true"><use href="#i-flip"/></svg></span></span>
+                  </span>
+                  <span class="skill-card__face skill-card__back">
+                    <span class="skill-card__backhead"><span class="skill-card__no">NO. 04 · DATA &amp; CODE</span><span class="skill-card__name">Python</span></span>
+                    <span class="skill-card__about">Reproducible cleaning, time-series prep and regression for research; +15% model lift on Kaggle.</span>
+                    <span class="skill-card__used"><span class="skill-card__usedlabel">USED IN</span><span class="skill-card__tags"><i>Research</i><i>Kaggle</i><i>Domino</i></span></span>
+                    <span class="skill-card__backfoot">TAP TO FLIP BACK ↻</span>
+                  </span>
+                </span>
+              </button>
+              <button class="skill-card" type="button" data-cat="data" data-card="spss" aria-pressed="false" style="--c1:#3fb58a;--c2:#0c6e4e">
+                <span class="skill-card__inner">
+                  <span class="skill-card__face skill-card__front">
+                    <span class="skill-card__top"><span class="skill-card__no">NO. 05</span><span class="skill-card__holo">GENUINE</span></span>
+                    <span class="skill-card__art"><span class="skill-card__emblem">SP</span></span>
+                    <span class="skill-card__name">SPSS</span>
+                    <span class="skill-card__sub">Statistics</span>
+                    <span class="skill-card__meter"><span class="pips" aria-hidden="true"><i></i><i></i><i></i><i></i><i class="is-off"></i></span><span class="skill-card__lv">PROFICIENT</span></span>
+                    <span class="skill-card__foot"><span class="skill-card__slot">TOOL</span><span class="skill-card__flip">FLIP <svg class="ico" aria-hidden="true"><use href="#i-flip"/></svg></span></span>
+                  </span>
+                  <span class="skill-card__face skill-card__back">
+                    <span class="skill-card__backhead"><span class="skill-card__no">NO. 05 · DATA &amp; CODE</span><span class="skill-card__name">SPSS</span></span>
+                    <span class="skill-card__about">Descriptive stats, distribution checks and t-test / correlation / ANOVA for the paper under review.</span>
+                    <span class="skill-card__used"><span class="skill-card__usedlabel">USED IN</span><span class="skill-card__tags"><i>Research</i><i>Education</i></span></span>
+                    <span class="skill-card__backfoot">TAP TO FLIP BACK ↻</span>
+                  </span>
+                </span>
+              </button>
+              <button class="skill-card" type="button" data-cat="data" data-card="ucinet" aria-pressed="false" style="--c1:#e0a23a;--c2:#8f5600">
+                <span class="skill-card__inner">
+                  <span class="skill-card__face skill-card__front">
+                    <span class="skill-card__top"><span class="skill-card__no">NO. 06</span><span class="skill-card__holo">GENUINE</span></span>
+                    <span class="skill-card__art"><span class="skill-card__emblem">UC</span></span>
+                    <span class="skill-card__name">UCINET</span>
+                    <span class="skill-card__sub">Network analysis</span>
+                    <span class="skill-card__meter"><span class="pips" aria-hidden="true"><i></i><i></i><i></i><i></i><i class="is-off"></i></span><span class="skill-card__lv">PROFICIENT</span></span>
+                    <span class="skill-card__foot"><span class="skill-card__slot">TOOL</span><span class="skill-card__flip">FLIP <svg class="ico" aria-hidden="true"><use href="#i-flip"/></svg></span></span>
+                  </span>
+                  <span class="skill-card__face skill-card__back">
+                    <span class="skill-card__backhead"><span class="skill-card__no">NO. 06 · DATA &amp; CODE</span><span class="skill-card__name">UCINET</span></span>
+                    <span class="skill-card__about">Core–periphery, PageRank and cohesive subgroup detection for the topic-vibration paper.</span>
+                    <span class="skill-card__used"><span class="skill-card__usedlabel">USED IN</span><span class="skill-card__tags"><i>Research</i></span></span>
+                    <span class="skill-card__backfoot">TAP TO FLIP BACK ↻</span>
+                  </span>
+                </span>
+              </button>
+              <button class="skill-card" type="button" data-cat="data" data-card="office" aria-pressed="false" style="--c1:#e07a58;--c2:#b03a22">
+                <span class="skill-card__inner">
+                  <span class="skill-card__face skill-card__front">
+                    <span class="skill-card__top"><span class="skill-card__no">NO. 07</span><span class="skill-card__holo">GENUINE</span></span>
+                    <span class="skill-card__art"><span class="skill-card__emblem">XL</span></span>
+                    <span class="skill-card__name">MS Office</span>
+                    <span class="skill-card__sub">Excel · PowerPoint · Word</span>
+                    <span class="skill-card__meter"><span class="pips" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="skill-card__lv">ADVANCED</span></span>
+                    <span class="skill-card__foot"><span class="skill-card__slot">TOOL</span><span class="skill-card__flip">FLIP <svg class="ico" aria-hidden="true"><use href="#i-flip"/></svg></span></span>
+                  </span>
+                  <span class="skill-card__face skill-card__back">
+                    <span class="skill-card__backhead"><span class="skill-card__no">NO. 07 · DATA &amp; CODE</span><span class="skill-card__name">MS Office</span></span>
+                    <span class="skill-card__about">Modelling, reporting and decks — Excel macros automated POP reporting by +200% at Domino China.</span>
+                    <span class="skill-card__used"><span class="skill-card__usedlabel">USED IN</span><span class="skill-card__tags"><i>Domino</i><i>Kate Spade</i><i>Kuaishou</i></span></span>
+                    <span class="skill-card__backfoot">TAP TO FLIP BACK ↻</span>
+                  </span>
+                </span>
+              </button>
+              <button class="skill-card" type="button" data-cat="data" data-card="vb" aria-pressed="false" style="--c1:#8a74e6;--c2:#5138b8">
+                <span class="skill-card__inner">
+                  <span class="skill-card__face skill-card__front">
+                    <span class="skill-card__top"><span class="skill-card__no">NO. 08</span><span class="skill-card__holo">GENUINE</span></span>
+                    <span class="skill-card__art"><span class="skill-card__emblem">VB</span></span>
+                    <span class="skill-card__name">VB</span>
+                    <span class="skill-card__sub">Macros &amp; automation</span>
+                    <span class="skill-card__meter"><span class="pips" aria-hidden="true"><i></i><i></i><i></i><i></i><i class="is-off"></i></span><span class="skill-card__lv">PROFICIENT</span></span>
+                    <span class="skill-card__foot"><span class="skill-card__slot">TOOL</span><span class="skill-card__flip">FLIP <svg class="ico" aria-hidden="true"><use href="#i-flip"/></svg></span></span>
+                  </span>
+                  <span class="skill-card__face skill-card__back">
+                    <span class="skill-card__backhead"><span class="skill-card__no">NO. 08 · DATA &amp; CODE</span><span class="skill-card__name">VB</span></span>
+                    <span class="skill-card__about">Visual Basic macros that turn recurring reports into one-click jobs.</span>
+                    <span class="skill-card__used"><span class="skill-card__usedlabel">USED IN</span><span class="skill-card__tags"><i>Domino</i></span></span>
+                    <span class="skill-card__backfoot">TAP TO FLIP BACK ↻</span>
+                  </span>
+                </span>
+              </button>
+              <button class="skill-card" type="button" data-cat="creative" data-card="photoshop" aria-pressed="false" style="--c1:#2a8fd0;--c2:#0b4f7a">
+                <span class="skill-card__inner">
+                  <span class="skill-card__face skill-card__front">
+                    <span class="skill-card__top"><span class="skill-card__no">NO. 09</span><span class="skill-card__holo">GENUINE</span></span>
+                    <span class="skill-card__art"><span class="skill-card__emblem">Ps</span></span>
+                    <span class="skill-card__name">Photoshop</span>
+                    <span class="skill-card__sub">Retouch &amp; compositing</span>
+                    <span class="skill-card__meter"><span class="pips" aria-hidden="true"><i></i><i></i><i></i><i></i><i class="is-off"></i></span><span class="skill-card__lv">ADVANCED</span></span>
+                    <span class="skill-card__foot"><span class="skill-card__slot">TOOL</span><span class="skill-card__flip">FLIP <svg class="ico" aria-hidden="true"><use href="#i-flip"/></svg></span></span>
+                  </span>
+                  <span class="skill-card__face skill-card__back">
+                    <span class="skill-card__backhead"><span class="skill-card__no">NO. 09 · CREATIVE</span><span class="skill-card__name">Photoshop</span></span>
+                    <span class="skill-card__about">Posters, key visuals and retouching — from film-school design to campaign materials.</span>
+                    <span class="skill-card__used"><span class="skill-card__usedlabel">USED IN</span><span class="skill-card__tags"><i>Education</i><i>Extracurricular</i></span></span>
+                    <span class="skill-card__backfoot">TAP TO FLIP BACK ↻</span>
+                  </span>
+                </span>
+              </button>
+              <button class="skill-card" type="button" data-cat="creative" data-card="premiere" aria-pressed="false" style="--c1:#c06ad0;--c2:#7a2a86">
+                <span class="skill-card__inner">
+                  <span class="skill-card__face skill-card__front">
+                    <span class="skill-card__top"><span class="skill-card__no">NO. 10</span><span class="skill-card__holo">GENUINE</span></span>
+                    <span class="skill-card__art"><span class="skill-card__emblem">Pr</span></span>
+                    <span class="skill-card__name">Premiere Pro</span>
+                    <span class="skill-card__sub">Video editing</span>
+                    <span class="skill-card__meter"><span class="pips" aria-hidden="true"><i></i><i></i><i></i><i></i><i class="is-off"></i></span><span class="skill-card__lv">ADVANCED</span></span>
+                    <span class="skill-card__foot"><span class="skill-card__slot">TOOL</span><span class="skill-card__flip">FLIP <svg class="ico" aria-hidden="true"><use href="#i-flip"/></svg></span></span>
+                  </span>
+                  <span class="skill-card__face skill-card__back">
+                    <span class="skill-card__backhead"><span class="skill-card__no">NO. 10 · CREATIVE</span><span class="skill-card__name">Premiere Pro</span></span>
+                    <span class="skill-card__about">Cutting, grading and pacing short-form video — a Film/TV &amp; Media Art degree in practice.</span>
+                    <span class="skill-card__used"><span class="skill-card__usedlabel">USED IN</span><span class="skill-card__tags"><i>Education</i><i>Extracurricular</i></span></span>
+                    <span class="skill-card__backfoot">TAP TO FLIP BACK ↻</span>
+                  </span>
+                </span>
+              </button>
+              <button class="skill-card" type="button" data-cat="creative" data-card="illustrator" aria-pressed="false" style="--c1:#f0962e;--c2:#a34e00">
+                <span class="skill-card__inner">
+                  <span class="skill-card__face skill-card__front">
+                    <span class="skill-card__top"><span class="skill-card__no">NO. 11</span><span class="skill-card__holo">GENUINE</span></span>
+                    <span class="skill-card__art"><span class="skill-card__emblem">Ai</span></span>
+                    <span class="skill-card__name">Illustrator</span>
+                    <span class="skill-card__sub">Vector &amp; brand graphics</span>
+                    <span class="skill-card__meter"><span class="pips" aria-hidden="true"><i></i><i></i><i></i><i></i><i class="is-off"></i></span><span class="skill-card__lv">PROFICIENT</span></span>
+                    <span class="skill-card__foot"><span class="skill-card__slot">TOOL</span><span class="skill-card__flip">FLIP <svg class="ico" aria-hidden="true"><use href="#i-flip"/></svg></span></span>
+                  </span>
+                  <span class="skill-card__face skill-card__back">
+                    <span class="skill-card__backhead"><span class="skill-card__no">NO. 11 · CREATIVE</span><span class="skill-card__name">Illustrator</span></span>
+                    <span class="skill-card__about">Vector layouts and brand graphics, including in-store materials for Hello Kitty and BOGO.</span>
+                    <span class="skill-card__used"><span class="skill-card__usedlabel">USED IN</span><span class="skill-card__tags"><i>Domino</i><i>Extracurricular</i></span></span>
+                    <span class="skill-card__backfoot">TAP TO FLIP BACK ↻</span>
+                  </span>
+                </span>
+              </button>
+              <button class="skill-card" type="button" data-cat="creative" data-card="capcut" aria-pressed="false" style="--c1:#3f7288;--c2:#15394b">
+                <span class="skill-card__inner">
+                  <span class="skill-card__face skill-card__front">
+                    <span class="skill-card__top"><span class="skill-card__no">NO. 12</span><span class="skill-card__holo">GENUINE</span></span>
+                    <span class="skill-card__art"><span class="skill-card__emblem">CC</span></span>
+                    <span class="skill-card__name">CapCut</span>
+                    <span class="skill-card__sub">Short-form video</span>
+                    <span class="skill-card__meter"><span class="pips" aria-hidden="true"><i></i><i></i><i></i><i></i><i class="is-off"></i></span><span class="skill-card__lv">ADVANCED</span></span>
+                    <span class="skill-card__foot"><span class="skill-card__slot">TOOL</span><span class="skill-card__flip">FLIP <svg class="ico" aria-hidden="true"><use href="#i-flip"/></svg></span></span>
+                  </span>
+                  <span class="skill-card__face skill-card__back">
+                    <span class="skill-card__backhead"><span class="skill-card__no">NO. 12 · CREATIVE</span><span class="skill-card__name">CapCut</span></span>
+                    <span class="skill-card__about">Fast, mobile-first edits and captions for social video — new-media marketing's daily language.</span>
+                    <span class="skill-card__used"><span class="skill-card__usedlabel">USED IN</span><span class="skill-card__tags"><i>Work</i><i>Extracurricular</i></span></span>
+                    <span class="skill-card__backfoot">TAP TO FLIP BACK ↻</span>
+                  </span>
+                </span>
+              </button>
+              <button class="skill-card" type="button" data-cat="creative" data-card="midjourney" aria-pressed="false" style="--c1:#7f6be0;--c2:#3c2a8f">
+                <span class="skill-card__inner">
+                  <span class="skill-card__face skill-card__front">
+                    <span class="skill-card__top"><span class="skill-card__no">NO. 13</span><span class="skill-card__holo">GENUINE</span></span>
+                    <span class="skill-card__art"><span class="skill-card__emblem">MJ</span></span>
+                    <span class="skill-card__name">Midjourney</span>
+                    <span class="skill-card__sub">AI image generation</span>
+                    <span class="skill-card__meter"><span class="pips" aria-hidden="true"><i></i><i></i><i></i><i></i><i class="is-off"></i></span><span class="skill-card__lv">PROFICIENT</span></span>
+                    <span class="skill-card__foot"><span class="skill-card__slot">TOOL</span><span class="skill-card__flip">FLIP <svg class="ico" aria-hidden="true"><use href="#i-flip"/></svg></span></span>
+                  </span>
+                  <span class="skill-card__face skill-card__back">
+                    <span class="skill-card__backhead"><span class="skill-card__no">NO. 13 · CREATIVE</span><span class="skill-card__name">Midjourney</span></span>
+                    <span class="skill-card__about">Concept visuals and AI-generated therapeutic artworks for the art-therapy project.</span>
+                    <span class="skill-card__used"><span class="skill-card__usedlabel">USED IN</span><span class="skill-card__tags"><i>Extracurricular</i></span></span>
+                    <span class="skill-card__backfoot">TAP TO FLIP BACK ↻</span>
+                  </span>
+                </span>
+              </button>
+              <button class="skill-card" type="button" data-cat="hobby" data-card="photography" aria-pressed="false" style="--c1:#4bb58a;--c2:#0c6e4e">
+                <span class="skill-card__inner">
+                  <span class="skill-card__face skill-card__front">
+                    <span class="skill-card__top"><span class="skill-card__no">NO. 14</span><span class="skill-card__holo">GENUINE</span></span>
+                    <span class="skill-card__art"><span class="skill-card__emblem"><svg class="ico skill-card__ico" aria-hidden="true"><use href="#i-camera"/></svg></span></span>
+                    <span class="skill-card__name">Photography</span>
+                    <span class="skill-card__sub">Frame it</span>
+                    <span class="skill-card__meter"><span class="pips" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="skill-card__lv">OFFLINE</span></span>
+                    <span class="skill-card__foot"><span class="skill-card__slot">HOBBY</span><span class="skill-card__flip">FLIP <svg class="ico" aria-hidden="true"><use href="#i-flip"/></svg></span></span>
+                  </span>
+                  <span class="skill-card__face skill-card__back">
+                    <span class="skill-card__backhead"><span class="skill-card__no">NO. 14 · HOBBY</span><span class="skill-card__name">Photography</span></span>
+                    <span class="skill-card__about">Street and travel photography — a reason to look up from the screen.</span>
+                    <span class="skill-card__used"><span class="skill-card__usedlabel">USED IN</span><span class="skill-card__tags"><i>Offline</i></span></span>
+                    <span class="skill-card__backfoot">TAP TO FLIP BACK ↻</span>
+                  </span>
+                </span>
+              </button>
+              <button class="skill-card" type="button" data-cat="hobby" data-card="fitness" aria-pressed="false" style="--c1:#e87a5c;--c2:#b03a22">
+                <span class="skill-card__inner">
+                  <span class="skill-card__face skill-card__front">
+                    <span class="skill-card__top"><span class="skill-card__no">NO. 15</span><span class="skill-card__holo">GENUINE</span></span>
+                    <span class="skill-card__art"><span class="skill-card__emblem"><svg class="ico skill-card__ico" aria-hidden="true"><use href="#i-dumbbell"/></svg></span></span>
+                    <span class="skill-card__name">Fitness</span>
+                    <span class="skill-card__sub">Stay moving</span>
+                    <span class="skill-card__meter"><span class="pips" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="skill-card__lv">OFFLINE</span></span>
+                    <span class="skill-card__foot"><span class="skill-card__slot">HOBBY</span><span class="skill-card__flip">FLIP <svg class="ico" aria-hidden="true"><use href="#i-flip"/></svg></span></span>
+                  </span>
+                  <span class="skill-card__face skill-card__back">
+                    <span class="skill-card__backhead"><span class="skill-card__no">NO. 15 · HOBBY</span><span class="skill-card__name">Fitness</span></span>
+                    <span class="skill-card__about">Regular training that keeps the battery full through deadlines and long semesters.</span>
+                    <span class="skill-card__used"><span class="skill-card__usedlabel">USED IN</span><span class="skill-card__tags"><i>Offline</i></span></span>
+                    <span class="skill-card__backfoot">TAP TO FLIP BACK ↻</span>
+                  </span>
+                </span>
+              </button>
+              <button class="skill-card" type="button" data-cat="hobby" data-card="hiking" aria-pressed="false" style="--c1:#6fb04a;--c2:#2f6b1f">
+                <span class="skill-card__inner">
+                  <span class="skill-card__face skill-card__front">
+                    <span class="skill-card__top"><span class="skill-card__no">NO. 16</span><span class="skill-card__holo">GENUINE</span></span>
+                    <span class="skill-card__art"><span class="skill-card__emblem"><svg class="ico skill-card__ico" aria-hidden="true"><use href="#i-mountain"/></svg></span></span>
+                    <span class="skill-card__name">Hiking</span>
+                    <span class="skill-card__sub">Touch grass</span>
+                    <span class="skill-card__meter"><span class="pips" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="skill-card__lv">OFFLINE</span></span>
+                    <span class="skill-card__foot"><span class="skill-card__slot">HOBBY</span><span class="skill-card__flip">FLIP <svg class="ico" aria-hidden="true"><use href="#i-flip"/></svg></span></span>
+                  </span>
+                  <span class="skill-card__face skill-card__back">
+                    <span class="skill-card__backhead"><span class="skill-card__no">NO. 16 · HOBBY</span><span class="skill-card__name">Hiking</span></span>
+                    <span class="skill-card__about">Long trails and hill days — the best reset between semesters.</span>
+                    <span class="skill-card__used"><span class="skill-card__usedlabel">USED IN</span><span class="skill-card__tags"><i>Offline</i></span></span>
+                    <span class="skill-card__backfoot">TAP TO FLIP BACK ↻</span>
+                  </span>
+                </span>
+              </button>
+              <button class="skill-card" type="button" data-cat="hobby" data-card="cooking" aria-pressed="false" style="--c1:#e8a04a;--c2:#a35a12">
+                <span class="skill-card__inner">
+                  <span class="skill-card__face skill-card__front">
+                    <span class="skill-card__top"><span class="skill-card__no">NO. 17</span><span class="skill-card__holo">GENUINE</span></span>
+                    <span class="skill-card__art"><span class="skill-card__emblem"><svg class="ico skill-card__ico" aria-hidden="true"><use href="#i-pot"/></svg></span></span>
+                    <span class="skill-card__name">Cooking</span>
+                    <span class="skill-card__sub">Table for friends</span>
+                    <span class="skill-card__meter"><span class="pips" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="skill-card__lv">OFFLINE</span></span>
+                    <span class="skill-card__foot"><span class="skill-card__slot">HOBBY</span><span class="skill-card__flip">FLIP <svg class="ico" aria-hidden="true"><use href="#i-flip"/></svg></span></span>
+                  </span>
+                  <span class="skill-card__face skill-card__back">
+                    <span class="skill-card__backhead"><span class="skill-card__no">NO. 17 · HOBBY</span><span class="skill-card__name">Cooking</span></span>
+                    <span class="skill-card__about">Feeding friends is the original event operation — menus, timing and a full table.</span>
+                    <span class="skill-card__used"><span class="skill-card__usedlabel">USED IN</span><span class="skill-card__tags"><i>Offline</i></span></span>
+                    <span class="skill-card__backfoot">TAP TO FLIP BACK ↻</span>
+                  </span>
+                </span>
+              </button>
+                </div>
+              </div>
+              </div>
+
+              <footer class="room-foot">
+                <button class="nav-btn js-prev" type="button" data-go="quests">
+                  <svg class="ico" aria-hidden="true"><use href="#i-left"/></svg>
+                  <span><small>PREV ROOM</small><b>EXTRACURRICULAR</b></span>
+                </button>
+                <span class="room-foot__mid">ROOM 06 / 06</span>
+                <button class="nav-btn nav-btn--next js-next" type="button" data-go="education">
+                  <span><small>BACK TO START</small><b>EDUCATION</b></span>
+                  <svg class="ico" aria-hidden="true"><use href="#i-right"/></svg>
+                </button>
+              </footer>
+            </div>
+          </section>
+
+        </div>
+      </main>
+
+      <!-- RIGHT HUD: candidate monitor + loadout -->
+      <aside class="col-right" aria-label="Candidate stats and toolkit">
+        <section class="panel monitor-panel">
+          <div class="panel__head">
+            <span>CANDIDATE MONITOR</span>
+            <span class="panel__live"><i></i>LIVE</span>
+          </div>
+          <div class="monitor-body">
+            <div class="monitor-hero">
+              <div>
+                <span class="monitor-hero__label">HKU GPA</span>
+                <div class="monitor-hero__big">4.15<span>/4</span></div>
+              </div>
+              <div class="monitor-hero__side">
+                <span>MSc</span>
+                <b>MARKETING</b>
+                <small>CLASS OF 2027</small>
+              </div>
+            </div>
+            <div class="monitor-row">
+              <span>GPA · HKU MSc</span><b>4.15 / 4</b>
+            </div>
+            <div class="bar"><i style="width:96%"></i></div>
+            <div class="monitor-row">
+              <span>GPA · Tongji BA</span><b>91 / 100</b>
+            </div>
+            <div class="bar bar--green"><i style="width:91%"></i></div>
+            <div class="monitor-row">
+              <span>English · IELTS</span><b>7.5 / 9</b>
+            </div>
+            <div class="bar bar--cyan"><i style="width:83%"></i></div>
+
+            <div class="monitor-badges">
+              <div class="mbadge">
+                <span class="mbadge__num">4</span>
+                <small>INTERNSHIPS</small>
+              </div>
+              <div class="mbadge">
+                <span class="mbadge__num">#304</span>
+                <small>KAGGLE GLOBAL</small>
+              </div>
+              <div class="mbadge">
+                <span class="mbadge__num">TOP 3%</span>
+                <small>DOTA 2 MODEL</small>
+              </div>
+            </div>
+
+            <ul class="monitor-status">
+              <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>MSc Marketing @ HKU · 2027</span></li>
+              <li><svg class="ico" aria-hidden="true"><use href="#i-sparkle"/></svg><span>4 internships · ad ops to branding</span></li>
+              <li><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg><span>Hong Kong · Shanghai</span></li>
+            </ul>
+
+            <div class="monitor-actions">
+              <a class="tiny-btn" href="mailto:hejiaqi04@connect.hku.hk"><svg class="ico" aria-hidden="true"><use href="#i-mail"/></svg>EMAIL</a>
+              <button class="tiny-btn" type="button" data-copy="hejiaqi04@connect.hku.hk"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg>COPY</button>
+              <a class="tiny-btn" href="assets/Jiaqi_He_Resume_Academic_v7.docx" download><svg class="ico" aria-hidden="true"><use href="#i-download"/></svg>CV</a>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel loadout-panel">
+          <div class="panel__head">
+            <span>INVENTORY / 装备栏</span>
+            <span class="panel__code">10 ITEMS</span>
+          </div>
+          <div class="loadout-body">
+            <div class="loadout-grid">
+              <div class="loadout-slot"><span class="loadout-slot__abbr" style="--c:#1b86b8">Py</span><span>Python</span></div>
+              <div class="loadout-slot"><span class="loadout-slot__abbr" style="--c:#1f9d6b">SP</span><span>SPSS</span></div>
+              <div class="loadout-slot"><span class="loadout-slot__abbr" style="--c:#c8860c">UC</span><span>UCINET</span></div>
+              <div class="loadout-slot"><span class="loadout-slot__abbr" style="--c:#d99326">XL</span><span>MS Office</span></div>
+              <div class="loadout-slot"><span class="loadout-slot__abbr" style="--c:#6a55cc">VB</span><span>Visual Basic</span></div>
+              <div class="loadout-slot"><span class="loadout-slot__abbr" style="--c:#1b86b8">Ps</span><span>Photoshop</span></div>
+              <div class="loadout-slot"><span class="loadout-slot__abbr" style="--c:#d24a8a">Pr</span><span>Premiere Pro</span></div>
+              <div class="loadout-slot"><span class="loadout-slot__abbr" style="--c:#d99326">Ai</span><span>Illustrator</span></div>
+              <div class="loadout-slot"><span class="loadout-slot__abbr" style="--c:#2a6c86">CC</span><span>CapCut</span></div>
+              <div class="loadout-slot"><span class="loadout-slot__abbr" style="--c:#6a55cc">MJ</span><span>Midjourney</span></div>
+            </div>
+            <div class="loadout-foot">
+              <span><svg class="ico" aria-hidden="true"><use href="#i-user"/></svg>LANGUAGES</span>
+              <b>中文 · EN 7.5 · KO TOPIK II</b>
+            </div>
+          </div>
+        </section>
+      </aside>
+    </div>
+
+    <!-- BOTTOM DOCK: section quick slots + notebook -->
+    <footer class="dock" aria-label="Quick navigation">
+      <nav class="dock__slots" aria-label="Resume rooms">
+        <button class="slot" type="button" data-go="education" aria-label="Room 1: Education">
+          <span class="slot__key">1</span>
+          <svg class="ico slot__ico" aria-hidden="true"><use href="#i-edu"/></svg>
+          <span class="slot__text"><span class="slot__name">EDUCATION</span><span class="slot__short">EDU</span><span class="slot__cn">教学楼</span></span>
+        </button>
+        <button class="slot" type="button" data-go="research" aria-label="Room 2: Research">
+          <span class="slot__key">2</span>
+          <svg class="ico slot__ico" aria-hidden="true"><use href="#i-research"/></svg>
+          <span class="slot__text"><span class="slot__name">RESEARCH</span><span class="slot__short">RESEARCH</span><span class="slot__cn">研究实验室</span></span>
+        </button>
+        <button class="slot" type="button" data-go="work" aria-label="Room 3: Work Experience">
+          <span class="slot__key">3</span>
+          <svg class="ico slot__ico" aria-hidden="true"><use href="#i-work"/></svg>
+          <span class="slot__text"><span class="slot__name">WORK</span><span class="slot__short">WORK</span><span class="slot__cn">实习经历</span></span>
+        </button>
+        <button class="slot" type="button" data-go="competition" aria-label="Room 4: Competition">
+          <span class="slot__key">4</span>
+          <svg class="ico slot__ico" aria-hidden="true"><use href="#i-trophy"/></svg>
+          <span class="slot__text"><span class="slot__name">COMPETITION</span><span class="slot__short">KAGGLE</span><span class="slot__cn">竞赛角斗场</span></span>
+        </button>
+        <button class="slot" type="button" data-go="quests" aria-label="Room 5: Extracurricular">
+          <span class="slot__key">5</span>
+          <svg class="ico slot__ico" aria-hidden="true"><use href="#i-quests"/></svg>
+          <span class="slot__text"><span class="slot__name">EXTRACURRICULAR</span><span class="slot__short">QUESTS</span><span class="slot__cn">支线任务</span></span>
+        </button>
+        <button class="slot" type="button" data-go="skills" aria-label="Room 6: Skills">
+          <span class="slot__key">6</span>
+          <svg class="ico slot__ico" aria-hidden="true"><use href="#i-skills"/></svg>
+          <span class="slot__text"><span class="slot__name">SKILLS</span><span class="slot__short">SKILLS</span><span class="slot__cn">装备栏</span></span>
+        </button>
+      </nav>
+      <button class="dock__notebook" type="button" data-modal-open="contactModal" aria-label="Open contact notebook">
+        <svg class="ico dock__notebook-ico" aria-hidden="true"><use href="#i-notebook"/></svg>
+        <span class="slot__text"><span class="slot__name">NOTEBOOK</span><span class="slot__cn">联系方式</span></span>
+        <kbd>N</kbd>
+        <i class="dock__dot" aria-hidden="true"></i>
+      </button>
+    </footer>
+  </div>
+
+  <!-- ============================================================
+       INTRO / TITLE SCREEN — "HKU · INTERMISSION"
+       A pixel-art HKU courtyard you can step into (game view) plus a
+       plain-text version of the same content (text view).
+  ============================================================ -->
+  <section class="intro" id="intro" data-view="game" aria-labelledby="introTitle">
+
+    <!-- ---------- GAME VIEW: explorable HKU campus ---------- -->
+    <div class="intro-game" id="introGame">
+      <div class="ex-stage" id="exStage">
+        <canvas class="ex-canvas" id="exCanvas" width="480" height="300" aria-label="Pixel-art HKU campus. Walk with WASD or the arrow keys and press E at a building to step inside."></canvas>
+
+        <header class="ex-top">
+          <div class="ex-brand">
+            <svg class="ex-brand__badge" aria-hidden="true"><use href="#i-crest"/></svg>
+            <span class="ex-brand__text">
+              <b>The University of Hong Kong</b>
+              <small>HKU CAMPUS EXPLORER · JIAQI HE</small>
+            </span>
+          </div>
+          <div class="ex-top__right">
+            <span class="ex-term"><i></i>HKU / INTERMISSION</span>
+            <span class="ex-clock" title="Hong Kong time"><svg class="ico" aria-hidden="true"><use href="#i-clock"/></svg><b id="introClock">09:00</b><span>HKT</span></span>
+            <button class="chip-btn" type="button" data-intro-view="text"><svg class="ico" aria-hidden="true"><use href="#i-notebook"/></svg>READ AS TEXT</button>
+            <a class="chip-btn chip-btn--gold" href="assets/Jiaqi_He_Resume_Academic_v7.docx" download><svg class="ico" aria-hidden="true"><use href="#i-download"/></svg>DOWNLOAD CV</a>
+          </div>
+        </header>
+
+        <aside class="ex-left">
+          <section class="ex-panel ex-map" aria-label="Campus minimap">
+            <div class="ex-panel__bar"><span><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg>CAMPUS / 全局地图</span><span>HKU</span></div>
+            <div class="ex-map__wrap"><canvas id="exMinimap" width="160" height="105"></canvas></div>
+            <div class="ex-map__foot"><span><i class="ex-dot ex-dot--you"></i>YOU</span><span><i class="ex-dot ex-dot--place"></i>6 PLACES</span></div>
+          </section>
+          <section class="ex-panel ex-quest" aria-label="Main quest">
+            <div class="ex-panel__bar"><span><svg class="ico" aria-hidden="true"><use href="#i-quests"/></svg>MAIN QUEST / 主线任务</span></div>
+            <div class="ex-quest__body">
+              <b class="ex-quest__title">Explore the campus</b>
+              <p class="ex-quest__obj">Walk up to a building and press <kbd>E</kbd> to step inside — each one is a section of my resume.</p>
+              <div class="ex-quest__row"><span>PLACES FOUND</span><span><b id="exFound">0</b> / 6</span></div>
+              <div class="ex-bar"><i id="exBar"></i></div>
+              <p class="ex-quest__near" id="exNear" hidden></p>
+            </div>
+          </section>
+        </aside>
+
+        <aside class="ex-panel ex-monitor" aria-label="Player file">
+          <div class="ex-panel__bar"><span><svg class="ico" aria-hidden="true"><use href="#i-user"/></svg>CANDIDATE MONITOR</span><span class="ex-live"><i></i>LIVE</span></div>
+          <div class="ex-monitor__body">
+            <p class="ex-eyebrow">MSc MARKETING @ HKU · CLASS OF 2027</p>
+            <b class="ex-monitor__name">JIAQI HE</b>
+            <p class="ex-monitor__sub">MARKETING <i>×</i> DATA <i>×</i> STORYTELLING</p>
+            <div class="ex-stats">
+              <div><b>4.15<span>/4</span></b><small>HKU GPA</small></div>
+              <div><b>91<span>/100</span></b><small>TONGJI GPA</small></div>
+              <div><b>4</b><small>INTERNSHIPS</small></div>
+              <div><b>TOP 3%</b><small>KAGGLE</small></div>
+            </div>
+            <div class="ex-monitor__actions">
+              <button class="mini-btn js-sfx" type="button" aria-pressed="true" aria-label="Toggle sound effects"><svg class="ico" aria-hidden="true"><use href="#i-sound"/></svg><span class="js-sfx-label">SFX ON</span></button>
+              <button class="mini-btn" type="button" data-modal-open="helpModal"><svg class="ico" aria-hidden="true"><use href="#i-gamepad"/></svg>HOW TO PLAY</button>
+              <button class="mini-btn mini-btn--contact" type="button" data-modal-open="contactModal"><svg class="ico" aria-hidden="true"><use href="#i-notebook"/></svg>CONTACT</button>
+            </div>
+          </div>
+        </aside>
+
+        <div class="ex-travel" id="exTravel" hidden aria-hidden="true">
+          <span class="ex-travel__label"><svg class="ico" aria-hidden="true"><use href="#i-sparkle"/></svg> FAST TRAVEL</span>
+          <b id="exTravelText">01 EDUCATION → 02 RESEARCH</b>
+          <span class="ex-travel__bar"><i id="exTravelBar"></i></span>
+        </div>
+
+        <button class="ex-prompt" id="exPrompt" type="button" hidden>
+          <kbd>E</kbd>
+          <span class="ex-prompt__text"><b id="exPromptName">ENTER</b><small id="exPromptSub">EDUCATION</small></span>
+        </button>
+
+        <div class="ex-hints" aria-hidden="true">
+          <span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> / <kbd>↑</kbd><kbd>↓</kbd><kbd>←</kbd><kbd>→</kbd> Walk</span>
+          <span><kbd>E</kbd> Enter</span>
+          <span><kbd>1</kbd>–<kbd>6</kbd> Fast travel</span>
+          <span><kbd>V</kbd> Text view</span>
+          <span><kbd>ESC</kbd> Pause</span>
+        </div>
+
+        <nav class="ex-dock" aria-label="Rooms — fast travel">
+          <button class="ex-slot" type="button" data-start="education" data-room-id="education" style="--c:#8f5600"><span class="ex-slot__key">1</span><svg class="ico" aria-hidden="true"><use href="#i-edu"/></svg><span class="ex-slot__name">EDUCATION</span><span class="ex-slot__short">EDU</span></button>
+          <button class="ex-slot" type="button" data-start="research" data-room-id="research" style="--c:#0a5f8a"><span class="ex-slot__key">2</span><svg class="ico" aria-hidden="true"><use href="#i-research"/></svg><span class="ex-slot__name">RESEARCH</span><span class="ex-slot__short">RESEARCH</span></button>
+          <button class="ex-slot" type="button" data-start="work" data-room-id="work" style="--c:#5138b8"><span class="ex-slot__key">3</span><svg class="ico" aria-hidden="true"><use href="#i-work"/></svg><span class="ex-slot__name">WORK</span><span class="ex-slot__short">WORK</span></button>
+          <button class="ex-slot" type="button" data-start="competition" data-room-id="competition" style="--c:#b03a22"><span class="ex-slot__key">4</span><svg class="ico" aria-hidden="true"><use href="#i-trophy"/></svg><span class="ex-slot__name">KAGGLE</span><span class="ex-slot__short">KAGGLE</span></button>
+          <button class="ex-slot" type="button" data-start="quests" data-room-id="quests" style="--c:#a52a61"><span class="ex-slot__key">5</span><svg class="ico" aria-hidden="true"><use href="#i-quests"/></svg><span class="ex-slot__name">QUESTS</span><span class="ex-slot__short">QUESTS</span></button>
+          <button class="ex-slot" type="button" data-start="skills" data-room-id="skills" style="--c:#0c6e4e"><span class="ex-slot__key">6</span><svg class="ico" aria-hidden="true"><use href="#i-skills"/></svg><span class="ex-slot__name">SKILLS</span><span class="ex-slot__short">SKILLS</span></button>
+          <button class="ex-slot ex-slot--book" type="button" data-modal-open="contactModal" aria-label="Open contact notebook"><svg class="ico" aria-hidden="true"><use href="#i-notebook"/></svg><span class="ex-slot__name">NOTES</span></button>
+        </nav>
+
+        <div class="ex-joy" id="exJoy" aria-hidden="true">
+          <button type="button" data-dir="up" aria-label="Walk up">▲</button>
+          <button type="button" data-dir="left" aria-label="Walk left">◀</button>
+          <button type="button" data-dir="right" aria-label="Walk right">▶</button>
+          <button type="button" data-dir="down" aria-label="Walk down">▼</button>
+        </div>
+        <button class="ex-act" id="exAct" type="button" aria-label="Enter building"><kbd>E</kbd><span>ENTER</span></button>
+
+        <!-- start / pause card -->
+        <div class="ex-title" id="exTitle">
+          <div class="ex-title__card pixel-panel" role="dialog" aria-modal="false" aria-labelledby="introTitle">
+            <div class="ex-title__bar">
+              <span class="ex-title__file"><svg class="ico" aria-hidden="true"><use href="#i-sparkle"/></svg>PLAYER FILE 01 // HKU CAMPUS EXPLORER</span>
+              <button class="chip-btn" type="button" data-intro-view="text"><svg class="ico" aria-hidden="true"><use href="#i-notebook"/></svg>READ AS TEXT</button>
+            </div>
+            <div class="ex-title__body">
+              <p class="ex-eyebrow">MSc MARKETING @ HKU · CLASS OF 2027</p>
+              <h1 class="ex-title__name" id="introTitle">JIAQI HE</h1>
+              <p class="ex-sub">MARKETING <i>×</i> DATA <i>×</i> STORYTELLING</p>
+              <p class="ex-desc">Film-school storyteller turned marketing analyst. This is my campus — six buildings, six sections of my resume. Walk around and step inside.</p>
+              <div class="ex-title__actions">
+                <button class="btn btn--primary btn--start" id="startBtn" type="button">
+                  <span class="btn__play" aria-hidden="true">▶</span> START EXPLORING
+                </button>
+                <button class="btn btn--ghost" type="button" data-modal-open="contactModal">
+                  <svg class="ico" aria-hidden="true"><use href="#i-notebook"/></svg> CONTACT
+                </button>
+              </div>
+              <div class="ex-title__keys">
+                <span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> / <kbd>↑</kbd><kbd>↓</kbd><kbd>←</kbd><kbd>→</kbd> Walk</span>
+                <span><kbd>E</kbd> Enter a building</span>
+                <span><kbd>1</kbd>–<kbd>6</kbd> Fast travel</span>
+                <span><kbd>V</kbd> Text view</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ---------- TEXT VIEW (the same content without the game) ---------- -->
+    <div class="intro-text" id="introText" hidden>
+      <div class="intro-text__sheet">
+        <p class="intro-text__notice">
+          <svg class="ico" aria-hidden="true"><use href="#i-notebook"/></svg>
+          <span>This page is a pixel-art world you can explore — six rooms, one player. The text below is the same content without the game. <button class="link-btn" type="button" data-intro-view="game">Back to the game →</button></span>
+        </p>
+        <p class="intro-text__eyebrow">THE UNIVERSITY OF HONG KONG · MSc MARKETING '27</p>
+        <h2 class="intro-text__title">Jiaqi He — Marketing × Data × Storytelling</h2>
+        <p class="intro-text__lede">Film-school storyteller turned marketing analyst — I turn messy networks, satellite images and ad data into decisions people can use. MSc Marketing student at HKU (GPA 4.15/4), with a BA in Film/TV &amp; Media Art from Tongji University (GPA 91/100), four internships and a CSSCI paper under review.</p>
+
+        <nav class="intro-text__toc" aria-label="Resume sections">
+          <button type="button" data-start="education"><b>01</b><span>Education</span><i>→</i></button>
+          <button type="button" data-start="research"><b>02</b><span>Research</span><i>→</i></button>
+          <button type="button" data-start="work"><b>03</b><span>Work Experience</span><i>→</i></button>
+          <button type="button" data-start="competition"><b>04</b><span>Competition</span><i>→</i></button>
+          <button type="button" data-start="quests"><b>05</b><span>Extracurricular</span><i>→</i></button>
+          <button type="button" data-start="skills"><b>06</b><span>Skills</span><i>→</i></button>
+        </nav>
+
+        <section class="intro-text__sec">
+          <h3><span>01</span>Education</h3>
+          <p><b>The University of Hong Kong</b> — Master of Science in Marketing, GPA 4.15/4, Sept 2026 – Nov 2027 (expected). Coursework: Digital Marketing (A), Marketing Management (A+), Branding Strategy, AI, Algorithms, and Online Markets.</p>
+          <p><b>Tongji University</b> — Bachelor of Arts in Film/TV &amp; Media Art, GPA 91/100, Sept 2022 – June 2026. Awards: Tongji University Undergraduate Scholarship (3 years), 1st Prize in the China Brand Competition.</p>
+          <p><b>Other offers:</b> Cambridge MPhil in Digital Humanities, HKUST MSc in Marketing, UCL MSc in Sociology and Data Science.</p>
+        </section>
+
+        <section class="intro-text__sec">
+          <h3><span>02</span>Research</h3>
+          <p><b>Publication (under review):</b> Xu, X., &amp; He, J. “Network Topic Vibration Patterns and Their Impact on Popularity.” <i>Journal of Northeastern University (Social Science)</i> [CSSCI]. Presented at the 9th Forum on Cyberspace Governance and Media Rule-of-Law Construction; Second Prize (Postgraduate Group).</p>
+          <p><b>Research Assistant (Periodicity &amp; Topic Evolution)</b> — PI: Prof. Xiang Xu, Tongji University, 2024 – 2026. Reproducible Python (pandas, numpy) cleaning pipelines, descriptive statistics and regression analyses, publication-ready tables and visualizations.</p>
+          <p><b>Who is Killing Lough Neagh?</b> — Cambridge Social Data School group project, June – July 2025. Satellite imagery (Google Earth Pro, EarthIndex) and 50 years of agricultural data to assess the Going for Growth policy.</p>
+        </section>
+
+        <section class="intro-text__sec">
+          <h3><span>03</span>Work Experience</h3>
+          <p><b>Kuaishou Technology</b> — Commercial Operations Intern (New Media), Beijing, Apr 2026 – Jul 2026. Ad delivery for TOP 30 Mini-Game &amp; Short Drama clients in Brazil and Indonesia ($1.5M+ peak monthly spend); +15% D0 ROAS attainment, +42% quarterly spend QoQ; built 6 LLM-powered AI Skill workflows.</p>
+          <p><b>Trip.com Group</b> — Internet Marketing Intern (New Media), Shanghai, Sept 2025 – Dec 2025. Five platforms, 10M+ views; 100+ European influencers; competitor benchmarking for campaign positioning.</p>
+          <p><b>Kate Spade China, Tapestry Group</b> — Marketing Intern, Event Operations, Shanghai, Feb 2025 – Apr 2025. Holiday campaign KPIs, gift allocation and cross-border store events.</p>
+          <p><b>Domino China</b> — Marketing Intern, Branding, Shanghai, Jul 2024 – Sept 2024. Python forecasting with event effects; Excel macros for POP reporting (+200% efficiency); Hello Kitty and BOGO campaigns.</p>
+        </section>
+
+        <section class="intro-text__sec">
+          <h3><span>04</span>Competition</h3>
+          <p><b>Kaggle Dota 2 Winner Prediction Competition</b>, Oct 2024 — ranked 304th globally (Top 3%). Hero-encoding, draft synergy and cross-team difference features lifted model performance by 15% over the baseline.</p>
+        </section>
+
+        <section class="intro-text__sec">
+          <h3><span>05</span>Extracurricular</h3>
+          <p><b>AI-Driven Human–Machine Communication for Art Therapy</b> — Shanghai University Student Innovation and Entrepreneurship Program, Jan 2025 – Present. Emotional painting, music and interactive storytelling for psychological well-being; 200% increase in engagement.</p>
+          <p><b>Tongji–Cambridge Summer Program “Digital Intelligence Innovation and the AI Future”</b>, Aug 2025 — AI innovation, digital manufacturing and sustainable industry ecosystems; led paper writing for the group research project.</p>
+        </section>
+
+        <section class="intro-text__sec">
+          <h3><span>06</span>Skills</h3>
+          <p><b>Languages:</b> Chinese (native), English (IELTS 7.5), Korean (TOPIK II).</p>
+          <p><b>Technical:</b> Python (pandas, numpy), SPSS, UCINET, MS Office, VB; Photoshop, Premiere Pro, Illustrator, CapCut, Midjourney.</p>
+          <p><b>Hobbies:</b> Photography, Fitness, Hiking, Cooking.</p>
+        </section>
+
+        <div class="intro-text__contact">
+          <span><b>Contact</b> hejiaqi04@connect.hku.hk · +852 6951 6067 · +86 178 2120 8911</span>
+          <span>Hong Kong · Shanghai · Beijing · Cambridge</span>
+        </div>
+
+        <div class="intro-text__actions">
+          <button class="btn btn--primary" type="button" data-start="education"><span class="btn__play" aria-hidden="true">▶</span> START QUEST</button>
+          <a class="btn btn--ghost" href="assets/Jiaqi_He_Resume_Academic_v7.docx" download><svg class="ico" aria-hidden="true"><use href="#i-download"/></svg> DOWNLOAD CV</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       MODALS
+  ============================================================ -->
+  <div class="modal" id="contactModal" role="dialog" aria-modal="true" aria-labelledby="contactTitle" hidden>
+    <div class="modal__card pixel-panel">
+      <div class="modal__bar">
+        <span><svg class="ico" aria-hidden="true"><use href="#i-notebook"/></svg>PLAYER NOTEBOOK / 联系方式</span>
+        <button class="icon-btn" type="button" data-modal-close aria-label="Close contact notebook"><svg class="ico" aria-hidden="true"><use href="#i-close"/></svg></button>
+      </div>
+      <div class="modal__body">
+        <p class="modal__eyebrow">SAY HELLO // OPEN A NEW QUEST</p>
+        <h2 class="modal__title" id="contactTitle">LET'S CONNECT</h2>
+        <p class="modal__lede">Have a role, a research question or a story worth telling? My inbox is open.</p>
+
+        <div class="contact-list">
+          <div class="contact-item">
+            <span class="contact-item__ico"><svg class="ico" aria-hidden="true"><use href="#i-mail"/></svg></span>
+            <div class="contact-item__text"><small>EMAIL</small><a href="mailto:hejiaqi04@connect.hku.hk">hejiaqi04@connect.hku.hk</a></div>
+            <button class="copy-btn" type="button" data-copy="hejiaqi04@connect.hku.hk"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg>COPY</button>
+          </div>
+          <div class="contact-item">
+            <span class="contact-item__ico"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg></span>
+            <div class="contact-item__text"><small>PHONE · HONG KONG</small><a href="tel:+85269516067">+852 6951 6067</a></div>
+            <button class="copy-btn" type="button" data-copy="+852 6951 6067"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg>COPY</button>
+          </div>
+          <div class="contact-item">
+            <span class="contact-item__ico"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg></span>
+            <div class="contact-item__text"><small>PHONE · MAINLAND CHINA</small><a href="tel:+8617821208911">+86 178 2120 8911</a></div>
+            <button class="copy-btn" type="button" data-copy="+86 178 2120 8911"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg>COPY</button>
+          </div>
+          <div class="contact-item contact-item--static">
+            <span class="contact-item__ico"><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg></span>
+            <div class="contact-item__text"><small>LOCATIONS</small><span>Hong Kong · Shanghai</span></div>
+          </div>
+        </div>
+
+        <div class="modal__actions">
+          <a class="btn btn--primary" href="mailto:hejiaqi04@connect.hku.hk"><svg class="ico" aria-hidden="true"><use href="#i-mail"/></svg> OPEN EMAIL</a>
+          <a class="btn btn--ghost" href="assets/Jiaqi_He_Resume_Academic_v7.docx" download><svg class="ico" aria-hidden="true"><use href="#i-download"/></svg> DOWNLOAD CV</a>
+        </div>
+        <p class="modal__foot"><i></i>Currently: MSc Marketing @ HKU · 2026–2027 (expected)</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal" id="helpModal" role="dialog" aria-modal="true" aria-labelledby="helpTitle" hidden>
+    <div class="modal__card modal__card--help pixel-panel">
+      <div class="modal__bar">
+        <span><svg class="ico" aria-hidden="true"><use href="#i-gamepad"/></svg>HOW TO PLAY / 操作说明</span>
+        <button class="icon-btn" type="button" data-modal-close aria-label="Close how to play"><svg class="ico" aria-hidden="true"><use href="#i-close"/></svg></button>
+      </div>
+      <div class="modal__body">
+        <p class="modal__eyebrow">A 2-MINUTE RESUME QUEST</p>
+        <h2 class="modal__title modal__title--sm" id="helpTitle">SIX BUILDINGS, ONE PLAYER</h2>
+        <p class="modal__lede">Start on the HKU campus, walk up to one of the six buildings and step inside — each one is a section of my resume. The quest panel and the bottom dock track where you have been.</p>
+        <div class="help-grid">
+          <div class="help-item"><span class="help-keys"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></span><div><b>Walk around campus</b><small>Or use the arrow keys, tap the ground to walk there, or use the on-screen pad on touch screens.</small></div></div>
+          <div class="help-item"><span class="help-keys"><kbd>E</kbd></span><div><b>Enter a building</b><small>Stand at the door until the ENTER prompt appears, then press E to open that resume room.</small></div></div>
+          <div class="help-item"><span class="help-keys"><kbd>1</kbd><kbd>2</kbd><kbd>3</kbd><kbd>4</kbd><kbd>5</kbd><kbd>6</kbd></span><div><b>Fast travel to a room</b><small>Education, Research, Work Experience, Competition, Extracurricular, Skills.</small></div></div>
+          <div class="help-item"><span class="help-keys"><kbd>←</kbd><kbd>→</kbd></span><div><b>Move between rooms</b><small>Inside a room, loops around so you never hit a dead end.</small></div></div>
+          <div class="help-item"><span class="help-keys"><kbd>ESC</kbd></span><div><b>Pause / close a pop-up</b><small>On campus, ESC brings back the title card. In a pop-up, ESC closes it.</small></div></div>
+          <div class="help-item"><span class="help-keys"><kbd>N</kbd></span><div><b>Open the notebook</b><small>Email, phone numbers and a CV download.</small></div></div>
+          <div class="help-item"><span class="help-keys"><kbd>V</kbd></span><div><b>Game view / text view</b><small>On the title screen, flip between the pixel-art HKU campus and the plain-text version.</small></div></div>
+          <div class="help-item"><span class="help-keys"><kbd>↻</kbd></span><div><b>Flip the skill cards</b><small>In Skills, click any card to see where that skill was earned.</small></div></div>
+        </div>
+        <div class="modal__actions">
+          <button class="btn btn--primary" type="button" data-modal-close><svg class="ico" aria-hidden="true"><use href="#i-gamepad"/></svg> GOT IT</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden">
+<symbol id="i-edu" viewBox="0 0 16 16">
+<g fill="#c8860c">
+<rect x="6" y="2" width="4" height="1"/>
+<rect x="4" y="3" width="8" height="1"/>
+<rect x="2" y="4" width="12" height="2"/>
+<rect x="5" y="11" width="6" height="1"/>
+<rect x="13" y="6" width="1" height="5"/>
+</g>
+<g fill="#d99326">
+<rect x="1" y="6" width="14" height="1"/>
+<rect x="4" y="9" width="8" height="2"/>
+</g>
+<g fill="#a8641c">
+<rect x="4" y="7" width="8" height="2"/>
+</g>
+<g fill="#e0603f">
+<rect x="12" y="11" width="3" height="2"/>
+</g>
+<g fill="#2f7089">
+<rect x="3" y="12" width="10" height="2"/>
+</g>
+<g fill="#2a6c86">
+<rect x="5" y="12" width="6" height="1"/>
+</g>
+</symbol>
+<symbol id="i-research" viewBox="0 0 16 16">
+<g fill="#1b86b8">
+<rect x="5" y="1" width="1" height="1"/>
+<rect x="6" y="1" width="1" height="1"/>
+<rect x="7" y="1" width="1" height="1"/>
+<rect x="3" y="2" width="1" height="1"/>
+<rect x="4" y="2" width="1" height="1"/>
+<rect x="5" y="2" width="1" height="1"/>
+<rect x="6" y="2" width="1" height="1"/>
+<rect x="7" y="2" width="1" height="1"/>
+<rect x="8" y="2" width="1" height="1"/>
+<rect x="9" y="2" width="1" height="1"/>
+<rect x="2" y="3" width="1" height="1"/>
+<rect x="3" y="3" width="1" height="1"/>
+<rect x="4" y="3" width="1" height="1"/>
+<rect x="5" y="3" width="1" height="1"/>
+<rect x="6" y="3" width="1" height="1"/>
+<rect x="7" y="3" width="1" height="1"/>
+<rect x="8" y="3" width="1" height="1"/>
+<rect x="9" y="3" width="1" height="1"/>
+<rect x="10" y="3" width="1" height="1"/>
+<rect x="2" y="4" width="1" height="1"/>
+<rect x="3" y="4" width="1" height="1"/>
+<rect x="4" y="4" width="1" height="1"/>
+<rect x="5" y="4" width="1" height="1"/>
+<rect x="6" y="4" width="1" height="1"/>
+<rect x="7" y="4" width="1" height="1"/>
+<rect x="8" y="4" width="1" height="1"/>
+<rect x="9" y="4" width="1" height="1"/>
+<rect x="10" y="4" width="1" height="1"/>
+<rect x="1" y="5" width="1" height="1"/>
+<rect x="2" y="5" width="1" height="1"/>
+<rect x="3" y="5" width="1" height="1"/>
+<rect x="4" y="5" width="1" height="1"/>
+<rect x="5" y="5" width="1" height="1"/>
+<rect x="6" y="5" width="1" height="1"/>
+<rect x="7" y="5" width="1" height="1"/>
+<rect x="8" y="5" width="1" height="1"/>
+<rect x="9" y="5" width="1" height="1"/>
+<rect x="10" y="5" width="1" height="1"/>
+<rect x="11" y="5" width="1" height="1"/>
+<rect x="1" y="6" width="1" height="1"/>
+<rect x="2" y="6" width="1" height="1"/>
+<rect x="3" y="6" width="1" height="1"/>
+<rect x="4" y="6" width="1" height="1"/>
+<rect x="5" y="6" width="1" height="1"/>
+<rect x="6" y="6" width="1" height="1"/>
+<rect x="7" y="6" width="1" height="1"/>
+<rect x="8" y="6" width="1" height="1"/>
+<rect x="9" y="6" width="1" height="1"/>
+<rect x="10" y="6" width="1" height="1"/>
+<rect x="11" y="6" width="1" height="1"/>
+<rect x="1" y="7" width="1" height="1"/>
+<rect x="2" y="7" width="1" height="1"/>
+<rect x="3" y="7" width="1" height="1"/>
+<rect x="4" y="7" width="1" height="1"/>
+<rect x="5" y="7" width="1" height="1"/>
+<rect x="6" y="7" width="1" height="1"/>
+<rect x="7" y="7" width="1" height="1"/>
+<rect x="8" y="7" width="1" height="1"/>
+<rect x="9" y="7" width="1" height="1"/>
+<rect x="10" y="7" width="1" height="1"/>
+<rect x="11" y="7" width="1" height="1"/>
+<rect x="2" y="8" width="1" height="1"/>
+<rect x="3" y="8" width="1" height="1"/>
+<rect x="4" y="8" width="1" height="1"/>
+<rect x="5" y="8" width="1" height="1"/>
+<rect x="6" y="8" width="1" height="1"/>
+<rect x="7" y="8" width="1" height="1"/>
+<rect x="8" y="8" width="1" height="1"/>
+<rect x="9" y="8" width="1" height="1"/>
+<rect x="10" y="8" width="1" height="1"/>
+<rect x="2" y="9" width="1" height="1"/>
+<rect x="3" y="9" width="1" height="1"/>
+<rect x="4" y="9" width="1" height="1"/>
+<rect x="5" y="9" width="1" height="1"/>
+<rect x="6" y="9" width="1" height="1"/>
+<rect x="7" y="9" width="1" height="1"/>
+<rect x="8" y="9" width="1" height="1"/>
+<rect x="9" y="9" width="1" height="1"/>
+<rect x="10" y="9" width="1" height="1"/>
+<rect x="3" y="10" width="1" height="1"/>
+<rect x="4" y="10" width="1" height="1"/>
+<rect x="5" y="10" width="1" height="1"/>
+<rect x="6" y="10" width="1" height="1"/>
+<rect x="7" y="10" width="1" height="1"/>
+<rect x="8" y="10" width="1" height="1"/>
+<rect x="9" y="10" width="1" height="1"/>
+<rect x="5" y="11" width="1" height="1"/>
+<rect x="6" y="11" width="1" height="1"/>
+<rect x="7" y="11" width="1" height="1"/>
+</g>
+<g fill="#17384a">
+<rect x="5" y="3" width="1" height="1"/>
+<rect x="6" y="3" width="1" height="1"/>
+<rect x="7" y="3" width="1" height="1"/>
+<rect x="4" y="4" width="1" height="1"/>
+<rect x="5" y="4" width="1" height="1"/>
+<rect x="6" y="4" width="1" height="1"/>
+<rect x="7" y="4" width="1" height="1"/>
+<rect x="8" y="4" width="1" height="1"/>
+<rect x="3" y="5" width="1" height="1"/>
+<rect x="4" y="5" width="1" height="1"/>
+<rect x="5" y="5" width="1" height="1"/>
+<rect x="6" y="5" width="1" height="1"/>
+<rect x="7" y="5" width="1" height="1"/>
+<rect x="8" y="5" width="1" height="1"/>
+<rect x="9" y="5" width="1" height="1"/>
+<rect x="3" y="6" width="1" height="1"/>
+<rect x="4" y="6" width="1" height="1"/>
+<rect x="5" y="6" width="1" height="1"/>
+<rect x="6" y="6" width="1" height="1"/>
+<rect x="7" y="6" width="1" height="1"/>
+<rect x="8" y="6" width="1" height="1"/>
+<rect x="9" y="6" width="1" height="1"/>
+<rect x="3" y="7" width="1" height="1"/>
+<rect x="4" y="7" width="1" height="1"/>
+<rect x="5" y="7" width="1" height="1"/>
+<rect x="6" y="7" width="1" height="1"/>
+<rect x="7" y="7" width="1" height="1"/>
+<rect x="8" y="7" width="1" height="1"/>
+<rect x="9" y="7" width="1" height="1"/>
+<rect x="4" y="8" width="1" height="1"/>
+<rect x="5" y="8" width="1" height="1"/>
+<rect x="6" y="8" width="1" height="1"/>
+<rect x="7" y="8" width="1" height="1"/>
+<rect x="8" y="8" width="1" height="1"/>
+<rect x="5" y="9" width="1" height="1"/>
+<rect x="6" y="9" width="1" height="1"/>
+<rect x="7" y="9" width="1" height="1"/>
+</g>
+<g fill="#1f9d6b">
+<rect x="5" y="4" width="2" height="2"/>
+</g>
+<g fill="#c8860c">
+<rect x="8" y="6" width="1" height="1"/>
+</g>
+<g fill="#e0603f">
+<rect x="4" y="7" width="1" height="1"/>
+</g>
+<g fill="#0d5f80">
+<rect x="7" y="7" width="1" height="1"/>
+<rect x="8" y="8" width="1" height="1"/>
+<rect x="4" y="6" width="1" height="1"/>
+<rect x="5" y="5" width="1" height="1"/>
+<rect x="5" y="8" width="1" height="1"/>
+<rect x="4" y="7" width="1" height="1"/>
+</g>
+<g fill="#2a6c86">
+<rect x="10" y="10" width="1" height="1"/>
+<rect x="11" y="11" width="1" height="1"/>
+<rect x="12" y="12" width="1" height="1"/>
+<rect x="13" y="13" width="1" height="1"/>
+<rect x="14" y="14" width="1" height="1"/>
+<rect x="11" y="10" width="1" height="1"/>
+<rect x="12" y="11" width="1" height="1"/>
+<rect x="13" y="12" width="1" height="1"/>
+<rect x="14" y="13" width="1" height="1"/>
+</g>
+<g fill="#2f7089">
+<rect x="9" y="9" width="2" height="2"/>
+</g>
+</symbol>
+<symbol id="i-trophy" viewBox="0 0 16 16">
+<g fill="#c8860c">
+<rect x="4" y="1" width="8" height="2"/>
+<rect x="4" y="3" width="8" height="6"/>
+<rect x="2" y="2" width="2" height="2"/>
+<rect x="1" y="4" width="2" height="4"/>
+<rect x="2" y="8" width="2" height="2"/>
+<rect x="12" y="2" width="2" height="2"/>
+<rect x="13" y="4" width="2" height="4"/>
+<rect x="12" y="8" width="2" height="2"/>
+<rect x="6" y="13" width="4" height="1"/>
+</g>
+<g fill="#a8641c">
+<rect x="9" y="3" width="3" height="6"/>
+<rect x="5" y="12" width="6" height="1"/>
+</g>
+<g fill="#2a6c86">
+<rect x="5" y="3" width="1" height="4"/>
+</g>
+<g fill="#d99326">
+<rect x="7" y="9" width="2" height="3"/>
+</g>
+<g fill="#b06a3a">
+<rect x="4" y="13" width="8" height="2"/>
+</g>
+</symbol>
+<symbol id="i-quests" viewBox="0 0 16 16">
+<g fill="#d24a8a">
+<rect x="5" y="2" width="6" height="1"/>
+<rect x="3" y="3" width="10" height="2"/>
+<rect x="2" y="5" width="12" height="6"/>
+<rect x="3" y="11" width="9" height="2"/>
+</g>
+<g fill="#e0603f">
+<rect x="4" y="13" width="5" height="1"/>
+<rect x="5" y="9" width="2" height="2"/>
+</g>
+<g fill="#1b86b8">
+<rect x="4" y="5" width="2" height="2"/>
+</g>
+<g fill="#c8860c">
+<rect x="8" y="4" width="2" height="2"/>
+</g>
+<g fill="#1f9d6b">
+<rect x="10" y="7" width="2" height="2"/>
+</g>
+<g fill="#131019">
+<rect x="8" y="10" width="3" height="3"/>
+</g>
+<g fill="#2a6c86">
+<rect x="8" y="8" width="1" height="1"/>
+</g>
+</symbol>
+<symbol id="i-skills" viewBox="0 0 16 16">
+<g fill="#1f9d6b">
+<rect x="5" y="1" width="6" height="1"/>
+<rect x="4" y="2" width="2" height="3"/>
+<rect x="10" y="2" width="2" height="3"/>
+<rect x="3" y="6" width="10" height="6"/>
+</g>
+<g fill="#146b4a">
+<rect x="2" y="5" width="12" height="8"/>
+<rect x="2" y="8" width="12" height="1"/>
+</g>
+<g fill="#c8860c">
+<rect x="7" y="7" width="2" height="3"/>
+</g>
+<g fill="#a8641c">
+<rect x="7" y="8" width="2" height="1"/>
+</g>
+<g fill="#2f7089">
+<rect x="3" y="13" width="2" height="2"/>
+<rect x="11" y="13" width="2" height="2"/>
+</g>
+</symbol>
+<symbol id="i-notebook" viewBox="0 0 16 16">
+<g fill="#a63e2c">
+<rect x="3" y="1" width="10" height="14"/>
+</g>
+<g fill="#e0603f">
+<rect x="4" y="2" width="8" height="12"/>
+</g>
+<g fill="#2a6c86">
+<rect x="5" y="2" width="1" height="12"/>
+<rect x="7" y="5" width="4" height="1"/>
+<rect x="7" y="8" width="4" height="1"/>
+<rect x="7" y="11" width="3" height="1"/>
+</g>
+<g fill="#c8860c">
+<rect x="10" y="1" width="2" height="4"/>
+</g>
+<g fill="#a8641c">
+<rect x="10" y="5" width="1" height="1"/>
+</g>
+</symbol>
+<symbol id="i-mail" viewBox="0 0 16 16">
+<g fill="#2a6c86">
+<rect x="1" y="3" width="14" height="10"/>
+<rect x="2" y="4" width="1" height="1"/>
+<rect x="3" y="5" width="1" height="1"/>
+<rect x="4" y="6" width="1" height="1"/>
+<rect x="5" y="6" width="1" height="1"/>
+<rect x="6" y="7" width="1" height="1"/>
+<rect x="7" y="8" width="1" height="1"/>
+<rect x="8" y="9" width="1" height="1"/>
+<rect x="13" y="4" width="1" height="1"/>
+<rect x="12" y="5" width="1" height="1"/>
+<rect x="11" y="6" width="1" height="1"/>
+<rect x="10" y="7" width="1" height="1"/>
+<rect x="9" y="8" width="1" height="1"/>
+<rect x="8" y="9" width="1" height="1"/>
+</g>
+<g fill="#1b86b8">
+<rect x="2" y="4" width="12" height="8"/>
+</g>
+<g fill="#2f7089">
+<rect x="2" y="11" width="1" height="1"/>
+<rect x="3" y="10" width="1" height="1"/>
+<rect x="4" y="10" width="1" height="1"/>
+<rect x="5" y="9" width="1" height="1"/>
+<rect x="6" y="8" width="1" height="1"/>
+<rect x="13" y="11" width="1" height="1"/>
+<rect x="12" y="10" width="1" height="1"/>
+<rect x="11" y="9" width="1" height="1"/>
+<rect x="10" y="8" width="1" height="1"/>
+</g>
+</symbol>
+<symbol id="i-phone" viewBox="0 0 16 16">
+<g fill="#2f7089">
+<rect x="4" y="1" width="8" height="14"/>
+</g>
+<g fill="#17384a">
+<rect x="5" y="2" width="6" height="12"/>
+</g>
+<g fill="#1b86b8">
+<rect x="6" y="3" width="4" height="1"/>
+<rect x="6" y="7" width="3" height="1"/>
+</g>
+<g fill="#1f9d6b">
+<rect x="6" y="5" width="4" height="1"/>
+</g>
+<g fill="#2a6c86">
+<rect x="7" y="12" width="2" height="1"/>
+</g>
+</symbol>
+<symbol id="i-pin" viewBox="0 0 16 16">
+<g fill="#e0603f">
+<rect x="5" y="1" width="6" height="1"/>
+<rect x="3" y="2" width="10" height="2"/>
+<rect x="2" y="4" width="12" height="4"/>
+</g>
+<g fill="#a63e2c">
+<rect x="3" y="8" width="10" height="2"/>
+<rect x="5" y="10" width="6" height="2"/>
+<rect x="7" y="12" width="2" height="3"/>
+<rect x="7" y="5" width="2" height="2"/>
+</g>
+<g fill="#2a6c86">
+<rect x="6" y="4" width="4" height="4"/>
+</g>
+</symbol>
+<symbol id="i-download" viewBox="0 0 16 16">
+<g fill="#1f9d6b">
+<rect x="7" y="1" width="2" height="8"/>
+<rect x="5" y="6" width="6" height="2"/>
+<rect x="4" y="8" width="8" height="1"/>
+</g>
+<g fill="#146b4a">
+<rect x="6" y="9" width="4" height="1"/>
+<rect x="7" y="10" width="2" height="1"/>
+</g>
+<g fill="#2a6c86">
+<rect x="2" y="12" width="12" height="2"/>
+<rect x="3" y="11" width="2" height="1"/>
+<rect x="11" y="11" width="2" height="1"/>
+</g>
+</symbol>
+<symbol id="i-copy" viewBox="0 0 16 16">
+<g fill="#2f7089">
+<rect x="2" y="2" width="8" height="9"/>
+</g>
+<g fill="#111f2b">
+<rect x="3" y="3" width="6" height="7"/>
+</g>
+<g fill="#2a6c86">
+<rect x="6" y="5" width="8" height="9"/>
+</g>
+<g fill="#d8d2bd">
+<rect x="7" y="6" width="6" height="7"/>
+</g>
+<g fill="#2b5d75">
+<rect x="8" y="8" width="4" height="1"/>
+<rect x="8" y="10" width="4" height="1"/>
+</g>
+</symbol>
+<symbol id="i-close" viewBox="0 0 16 16">
+<g fill="#e0603f">
+<rect x="3" y="3" width="2" height="2"/>
+<rect x="5" y="5" width="2" height="2"/>
+<rect x="7" y="7" width="2" height="2"/>
+<rect x="9" y="9" width="2" height="2"/>
+<rect x="11" y="11" width="2" height="2"/>
+<rect x="11" y="3" width="2" height="2"/>
+<rect x="9" y="5" width="2" height="2"/>
+<rect x="5" y="9" width="2" height="2"/>
+<rect x="3" y="11" width="2" height="2"/>
+</g>
+</symbol>
+<symbol id="i-left" viewBox="0 0 16 16">
+<g fill="#2a6c86">
+<rect x="2" y="7" width="12" height="2"/>
+<rect x="2" y="7" width="2" height="2"/>
+<rect x="2" y="8" width="2" height="2"/>
+<rect x="3" y="6" width="2" height="2"/>
+<rect x="3" y="9" width="2" height="2"/>
+<rect x="4" y="5" width="2" height="2"/>
+<rect x="4" y="10" width="2" height="2"/>
+<rect x="5" y="4" width="2" height="2"/>
+<rect x="5" y="11" width="2" height="2"/>
+<rect x="6" y="3" width="2" height="2"/>
+<rect x="6" y="12" width="2" height="2"/>
+</g>
+</symbol>
+<symbol id="i-right" viewBox="0 0 16 16">
+<g fill="#2a6c86">
+<rect x="2" y="7" width="12" height="2"/>
+<rect x="12" y="7" width="2" height="2"/>
+<rect x="12" y="8" width="2" height="2"/>
+<rect x="11" y="6" width="2" height="2"/>
+<rect x="11" y="9" width="2" height="2"/>
+<rect x="10" y="5" width="2" height="2"/>
+<rect x="10" y="10" width="2" height="2"/>
+<rect x="9" y="4" width="2" height="2"/>
+<rect x="9" y="11" width="2" height="2"/>
+<rect x="8" y="3" width="2" height="2"/>
+<rect x="8" y="12" width="2" height="2"/>
+</g>
+</symbol>
+<symbol id="i-check" viewBox="0 0 16 16">
+<g fill="#1f9d6b">
+<rect x="2" y="8" width="2" height="2"/>
+<rect x="4" y="10" width="2" height="2"/>
+<rect x="6" y="12" width="2" height="2"/>
+<rect x="6" y="10" width="2" height="2"/>
+<rect x="8" y="8" width="2" height="2"/>
+<rect x="10" y="6" width="2" height="2"/>
+<rect x="12" y="4" width="2" height="2"/>
+<rect x="14" y="2" width="2" height="2"/>
+</g>
+</symbol>
+<symbol id="i-star" viewBox="0 0 16 16">
+<g fill="#c8860c">
+<rect x="7" y="1" width="2" height="3"/>
+<rect x="6" y="4" width="4" height="2"/>
+<rect x="1" y="5" width="14" height="2"/>
+<rect x="3" y="7" width="10" height="2"/>
+</g>
+<g fill="#d99326">
+<rect x="4" y="9" width="8" height="2"/>
+<rect x="4" y="11" width="3" height="2"/>
+<rect x="9" y="11" width="3" height="2"/>
+</g>
+<g fill="#a8641c">
+<rect x="2" y="13" width="2" height="2"/>
+<rect x="12" y="13" width="2" height="2"/>
+</g>
+<g fill="#2a6c86">
+<rect x="6" y="5" width="2" height="2"/>
+</g>
+</symbol>
+<symbol id="i-clock" viewBox="0 0 16 16">
+<g fill="#2f7089">
+<rect x="7" y="2" width="1" height="1"/>
+<rect x="8" y="2" width="1" height="1"/>
+<rect x="9" y="2" width="1" height="1"/>
+<rect x="5" y="3" width="1" height="1"/>
+<rect x="6" y="3" width="1" height="1"/>
+<rect x="7" y="3" width="1" height="1"/>
+<rect x="8" y="3" width="1" height="1"/>
+<rect x="9" y="3" width="1" height="1"/>
+<rect x="10" y="3" width="1" height="1"/>
+<rect x="11" y="3" width="1" height="1"/>
+<rect x="4" y="4" width="1" height="1"/>
+<rect x="5" y="4" width="1" height="1"/>
+<rect x="6" y="4" width="1" height="1"/>
+<rect x="7" y="4" width="1" height="1"/>
+<rect x="8" y="4" width="1" height="1"/>
+<rect x="9" y="4" width="1" height="1"/>
+<rect x="10" y="4" width="1" height="1"/>
+<rect x="11" y="4" width="1" height="1"/>
+<rect x="12" y="4" width="1" height="1"/>
+<rect x="3" y="5" width="1" height="1"/>
+<rect x="4" y="5" width="1" height="1"/>
+<rect x="5" y="5" width="1" height="1"/>
+<rect x="6" y="5" width="1" height="1"/>
+<rect x="7" y="5" width="1" height="1"/>
+<rect x="8" y="5" width="1" height="1"/>
+<rect x="9" y="5" width="1" height="1"/>
+<rect x="10" y="5" width="1" height="1"/>
+<rect x="11" y="5" width="1" height="1"/>
+<rect x="12" y="5" width="1" height="1"/>
+<rect x="13" y="5" width="1" height="1"/>
+<rect x="3" y="6" width="1" height="1"/>
+<rect x="4" y="6" width="1" height="1"/>
+<rect x="5" y="6" width="1" height="1"/>
+<rect x="6" y="6" width="1" height="1"/>
+<rect x="7" y="6" width="1" height="1"/>
+<rect x="8" y="6" width="1" height="1"/>
+<rect x="9" y="6" width="1" height="1"/>
+<rect x="10" y="6" width="1" height="1"/>
+<rect x="11" y="6" width="1" height="1"/>
+<rect x="12" y="6" width="1" height="1"/>
+<rect x="13" y="6" width="1" height="1"/>
+<rect x="2" y="7" width="1" height="1"/>
+<rect x="3" y="7" width="1" height="1"/>
+<rect x="4" y="7" width="1" height="1"/>
+<rect x="5" y="7" width="1" height="1"/>
+<rect x="6" y="7" width="1" height="1"/>
+<rect x="7" y="7" width="1" height="1"/>
+<rect x="8" y="7" width="1" height="1"/>
+<rect x="9" y="7" width="1" height="1"/>
+<rect x="10" y="7" width="1" height="1"/>
+<rect x="11" y="7" width="1" height="1"/>
+<rect x="12" y="7" width="1" height="1"/>
+<rect x="13" y="7" width="1" height="1"/>
+<rect x="14" y="7" width="1" height="1"/>
+<rect x="2" y="8" width="1" height="1"/>
+<rect x="3" y="8" width="1" height="1"/>
+<rect x="4" y="8" width="1" height="1"/>
+<rect x="5" y="8" width="1" height="1"/>
+<rect x="6" y="8" width="1" height="1"/>
+<rect x="7" y="8" width="1" height="1"/>
+<rect x="8" y="8" width="1" height="1"/>
+<rect x="9" y="8" width="1" height="1"/>
+<rect x="10" y="8" width="1" height="1"/>
+<rect x="11" y="8" width="1" height="1"/>
+<rect x="12" y="8" width="1" height="1"/>
+<rect x="13" y="8" width="1" height="1"/>
+<rect x="14" y="8" width="1" height="1"/>
+<rect x="2" y="9" width="1" height="1"/>
+<rect x="3" y="9" width="1" height="1"/>
+<rect x="4" y="9" width="1" height="1"/>
+<rect x="5" y="9" width="1" height="1"/>
+<rect x="6" y="9" width="1" height="1"/>
+<rect x="7" y="9" width="1" height="1"/>
+<rect x="8" y="9" width="1" height="1"/>
+<rect x="9" y="9" width="1" height="1"/>
+<rect x="10" y="9" width="1" height="1"/>
+<rect x="11" y="9" width="1" height="1"/>
+<rect x="12" y="9" width="1" height="1"/>
+<rect x="13" y="9" width="1" height="1"/>
+<rect x="14" y="9" width="1" height="1"/>
+<rect x="3" y="10" width="1" height="1"/>
+<rect x="4" y="10" width="1" height="1"/>
+<rect x="5" y="10" width="1" height="1"/>
+<rect x="6" y="10" width="1" height="1"/>
+<rect x="7" y="10" width="1" height="1"/>
+<rect x="8" y="10" width="1" height="1"/>
+<rect x="9" y="10" width="1" height="1"/>
+<rect x="10" y="10" width="1" height="1"/>
+<rect x="11" y="10" width="1" height="1"/>
+<rect x="12" y="10" width="1" height="1"/>
+<rect x="13" y="10" width="1" height="1"/>
+<rect x="3" y="11" width="1" height="1"/>
+<rect x="4" y="11" width="1" height="1"/>
+<rect x="5" y="11" width="1" height="1"/>
+<rect x="6" y="11" width="1" height="1"/>
+<rect x="7" y="11" width="1" height="1"/>
+<rect x="8" y="11" width="1" height="1"/>
+<rect x="9" y="11" width="1" height="1"/>
+<rect x="10" y="11" width="1" height="1"/>
+<rect x="11" y="11" width="1" height="1"/>
+<rect x="12" y="11" width="1" height="1"/>
+<rect x="13" y="11" width="1" height="1"/>
+<rect x="4" y="12" width="1" height="1"/>
+<rect x="5" y="12" width="1" height="1"/>
+<rect x="6" y="12" width="1" height="1"/>
+<rect x="7" y="12" width="1" height="1"/>
+<rect x="8" y="12" width="1" height="1"/>
+<rect x="9" y="12" width="1" height="1"/>
+<rect x="10" y="12" width="1" height="1"/>
+<rect x="11" y="12" width="1" height="1"/>
+<rect x="12" y="12" width="1" height="1"/>
+<rect x="5" y="13" width="1" height="1"/>
+<rect x="6" y="13" width="1" height="1"/>
+<rect x="7" y="13" width="1" height="1"/>
+<rect x="8" y="13" width="1" height="1"/>
+<rect x="9" y="13" width="1" height="1"/>
+<rect x="10" y="13" width="1" height="1"/>
+<rect x="11" y="13" width="1" height="1"/>
+<rect x="7" y="14" width="1" height="1"/>
+<rect x="8" y="14" width="1" height="1"/>
+<rect x="9" y="14" width="1" height="1"/>
+</g>
+<g fill="#17384a">
+<rect x="7" y="3" width="1" height="1"/>
+<rect x="8" y="3" width="1" height="1"/>
+<rect x="9" y="3" width="1" height="1"/>
+<rect x="5" y="4" width="1" height="1"/>
+<rect x="6" y="4" width="1" height="1"/>
+<rect x="7" y="4" width="1" height="1"/>
+<rect x="8" y="4" width="1" height="1"/>
+<rect x="9" y="4" width="1" height="1"/>
+<rect x="10" y="4" width="1" height="1"/>
+<rect x="11" y="4" width="1" height="1"/>
+<rect x="4" y="5" width="1" height="1"/>
+<rect x="5" y="5" width="1" height="1"/>
+<rect x="6" y="5" width="1" height="1"/>
+<rect x="7" y="5" width="1" height="1"/>
+<rect x="8" y="5" width="1" height="1"/>
+<rect x="9" y="5" width="1" height="1"/>
+<rect x="10" y="5" width="1" height="1"/>
+<rect x="11" y="5" width="1" height="1"/>
+<rect x="12" y="5" width="1" height="1"/>
+<rect x="4" y="6" width="1" height="1"/>
+<rect x="5" y="6" width="1" height="1"/>
+<rect x="6" y="6" width="1" height="1"/>
+<rect x="7" y="6" width="1" height="1"/>
+<rect x="8" y="6" width="1" height="1"/>
+<rect x="9" y="6" width="1" height="1"/>
+<rect x="10" y="6" width="1" height="1"/>
+<rect x="11" y="6" width="1" height="1"/>
+<rect x="12" y="6" width="1" height="1"/>
+<rect x="3" y="7" width="1" height="1"/>
+<rect x="4" y="7" width="1" height="1"/>
+<rect x="5" y="7" width="1" height="1"/>
+<rect x="6" y="7" width="1" height="1"/>
+<rect x="7" y="7" width="1" height="1"/>
+<rect x="8" y="7" width="1" height="1"/>
+<rect x="9" y="7" width="1" height="1"/>
+<rect x="10" y="7" width="1" height="1"/>
+<rect x="11" y="7" width="1" height="1"/>
+<rect x="12" y="7" width="1" height="1"/>
+<rect x="13" y="7" width="1" height="1"/>
+<rect x="3" y="8" width="1" height="1"/>
+<rect x="4" y="8" width="1" height="1"/>
+<rect x="5" y="8" width="1" height="1"/>
+<rect x="6" y="8" width="1" height="1"/>
+<rect x="7" y="8" width="1" height="1"/>
+<rect x="8" y="8" width="1" height="1"/>
+<rect x="9" y="8" width="1" height="1"/>
+<rect x="10" y="8" width="1" height="1"/>
+<rect x="11" y="8" width="1" height="1"/>
+<rect x="12" y="8" width="1" height="1"/>
+<rect x="13" y="8" width="1" height="1"/>
+<rect x="3" y="9" width="1" height="1"/>
+<rect x="4" y="9" width="1" height="1"/>
+<rect x="5" y="9" width="1" height="1"/>
+<rect x="6" y="9" width="1" height="1"/>
+<rect x="7" y="9" width="1" height="1"/>
+<rect x="8" y="9" width="1" height="1"/>
+<rect x="9" y="9" width="1" height="1"/>
+<rect x="10" y="9" width="1" height="1"/>
+<rect x="11" y="9" width="1" height="1"/>
+<rect x="12" y="9" width="1" height="1"/>
+<rect x="13" y="9" width="1" height="1"/>
+<rect x="4" y="10" width="1" height="1"/>
+<rect x="5" y="10" width="1" height="1"/>
+<rect x="6" y="10" width="1" height="1"/>
+<rect x="7" y="10" width="1" height="1"/>
+<rect x="8" y="10" width="1" height="1"/>
+<rect x="9" y="10" width="1" height="1"/>
+<rect x="10" y="10" width="1" height="1"/>
+<rect x="11" y="10" width="1" height="1"/>
+<rect x="12" y="10" width="1" height="1"/>
+<rect x="4" y="11" width="1" height="1"/>
+<rect x="5" y="11" width="1" height="1"/>
+<rect x="6" y="11" width="1" height="1"/>
+<rect x="7" y="11" width="1" height="1"/>
+<rect x="8" y="11" width="1" height="1"/>
+<rect x="9" y="11" width="1" height="1"/>
+<rect x="10" y="11" width="1" height="1"/>
+<rect x="11" y="11" width="1" height="1"/>
+<rect x="12" y="11" width="1" height="1"/>
+<rect x="5" y="12" width="1" height="1"/>
+<rect x="6" y="12" width="1" height="1"/>
+<rect x="7" y="12" width="1" height="1"/>
+<rect x="8" y="12" width="1" height="1"/>
+<rect x="9" y="12" width="1" height="1"/>
+<rect x="10" y="12" width="1" height="1"/>
+<rect x="11" y="12" width="1" height="1"/>
+<rect x="7" y="13" width="1" height="1"/>
+<rect x="8" y="13" width="1" height="1"/>
+<rect x="9" y="13" width="1" height="1"/>
+</g>
+<g fill="#2a6c86">
+<rect x="7" y="4" width="2" height="5"/>
+<rect x="8" y="8" width="4" height="2"/>
+</g>
+<g fill="#e0603f">
+<rect x="8" y="8" width="1" height="1"/>
+</g>
+</symbol>
+<symbol id="i-sound" viewBox="0 0 16 16">
+<g fill="#1f9d6b">
+<rect x="2" y="6" width="3" height="4"/>
+<rect x="5" y="4" width="2" height="8"/>
+<rect x="7" y="3" width="1" height="10"/>
+<rect x="10" y="5" width="1" height="2"/>
+<rect x="11" y="7" width="1" height="2"/>
+<rect x="10" y="9" width="1" height="2"/>
+<rect x="13" y="3" width="1" height="2"/>
+<rect x="14" y="5" width="1" height="6"/>
+<rect x="13" y="11" width="1" height="2"/>
+</g>
+</symbol>
+<symbol id="i-sparkle" viewBox="0 0 16 16">
+<g fill="#c8860c">
+<rect x="7" y="1" width="2" height="4"/>
+<rect x="7" y="11" width="2" height="4"/>
+<rect x="1" y="7" width="4" height="2"/>
+<rect x="11" y="7" width="4" height="2"/>
+</g>
+<g fill="#d99326">
+<rect x="3" y="3" width="2" height="2"/>
+<rect x="11" y="3" width="2" height="2"/>
+<rect x="3" y="11" width="2" height="2"/>
+<rect x="11" y="11" width="2" height="2"/>
+</g>
+<g fill="#2a6c86">
+<rect x="6" y="6" width="4" height="4"/>
+</g>
+</symbol>
+<symbol id="i-gamepad" viewBox="0 0 16 16">
+<g fill="#6a55cc">
+<rect x="3" y="5" width="10" height="2"/>
+<rect x="2" y="7" width="12" height="4"/>
+<rect x="3" y="11" width="3" height="3"/>
+<rect x="10" y="11" width="3" height="3"/>
+</g>
+<g fill="#131019">
+<rect x="4" y="8" width="4" height="1"/>
+<rect x="5" y="7" width="2" height="3"/>
+</g>
+<g fill="#e0603f">
+<rect x="10" y="8" width="1" height="1"/>
+</g>
+<g fill="#c8860c">
+<rect x="12" y="9" width="1" height="1"/>
+</g>
+<g fill="#1b86b8">
+<rect x="11" y="9" width="1" height="1"/>
+</g>
+</symbol>
+<symbol id="i-user" viewBox="0 0 16 16">
+<g fill="#1b86b8">
+<rect x="5" y="1" width="6" height="2"/>
+<rect x="4" y="3" width="8" height="4"/>
+<rect x="5" y="7" width="6" height="2"/>
+<rect x="3" y="9" width="10" height="2"/>
+<rect x="4" y="10" width="8" height="3"/>
+</g>
+<g fill="#0d5f80">
+<rect x="2" y="11" width="12" height="4"/>
+</g>
+</symbol>
+<symbol id="i-heart" viewBox="0 0 16 16">
+<g fill="#d24a8a">
+<rect x="3" y="2" width="3" height="2"/>
+<rect x="10" y="2" width="3" height="2"/>
+<rect x="2" y="4" width="12" height="4"/>
+<rect x="3" y="8" width="10" height="2"/>
+</g>
+<g fill="#e0603f">
+<rect x="5" y="10" width="6" height="2"/>
+<rect x="7" y="12" width="2" height="2"/>
+</g>
+<g fill="#2a6c86">
+<rect x="4" y="3" width="2" height="2"/>
+</g>
+</symbol>
+<symbol id="i-chart" viewBox="0 0 16 16">
+<g fill="#5b8193">
+<rect x="2" y="2" width="1" height="12"/>
+<rect x="2" y="13" width="12" height="1"/>
+</g>
+<g fill="#1b86b8">
+<rect x="4" y="8" width="2" height="5"/>
+</g>
+<g fill="#1f9d6b">
+<rect x="7" y="5" width="2" height="8"/>
+</g>
+<g fill="#c8860c">
+<rect x="10" y="3" width="2" height="10"/>
+</g>
+<g fill="#e0603f">
+<rect x="13" y="7" width="1" height="6"/>
+</g>
+</symbol>
+<symbol id="i-flag" viewBox="0 0 16 16">
+<g fill="#2a6c86">
+<rect x="3" y="1" width="2" height="14"/>
+</g>
+<g fill="#d99326">
+<rect x="5" y="2" width="9" height="2"/>
+<rect x="5" y="4" width="7" height="2"/>
+</g>
+<g fill="#c8860c">
+<rect x="5" y="6" width="5" height="2"/>
+</g>
+<g fill="#a8641c">
+<rect x="5" y="8" width="3" height="2"/>
+</g>
+<g fill="#2f7089">
+<rect x="2" y="13" width="4" height="2"/>
+</g>
+</symbol>
+<symbol id="i-camera" viewBox="0 0 16 16">
+<g fill="#2f7089">
+<rect x="2" y="5" width="12" height="8"/>
+<rect x="5" y="3" width="5" height="2"/>
+</g>
+<g fill="#2b5d75">
+<rect x="3" y="6" width="10" height="6"/>
+</g>
+<g fill="#2a6c86">
+<rect x="11" y="4" width="2" height="1"/>
+</g>
+<g fill="#1b86b8">
+<rect x="7" y="6" width="1" height="1"/>
+<rect x="8" y="6" width="1" height="1"/>
+<rect x="9" y="6" width="1" height="1"/>
+<rect x="6" y="7" width="1" height="1"/>
+<rect x="7" y="7" width="1" height="1"/>
+<rect x="8" y="7" width="1" height="1"/>
+<rect x="9" y="7" width="1" height="1"/>
+<rect x="10" y="7" width="1" height="1"/>
+<rect x="5" y="8" width="1" height="1"/>
+<rect x="6" y="8" width="1" height="1"/>
+<rect x="7" y="8" width="1" height="1"/>
+<rect x="8" y="8" width="1" height="1"/>
+<rect x="9" y="8" width="1" height="1"/>
+<rect x="10" y="8" width="1" height="1"/>
+<rect x="11" y="8" width="1" height="1"/>
+<rect x="5" y="9" width="1" height="1"/>
+<rect x="6" y="9" width="1" height="1"/>
+<rect x="7" y="9" width="1" height="1"/>
+<rect x="8" y="9" width="1" height="1"/>
+<rect x="9" y="9" width="1" height="1"/>
+<rect x="10" y="9" width="1" height="1"/>
+<rect x="11" y="9" width="1" height="1"/>
+<rect x="5" y="10" width="1" height="1"/>
+<rect x="6" y="10" width="1" height="1"/>
+<rect x="7" y="10" width="1" height="1"/>
+<rect x="8" y="10" width="1" height="1"/>
+<rect x="9" y="10" width="1" height="1"/>
+<rect x="10" y="10" width="1" height="1"/>
+<rect x="11" y="10" width="1" height="1"/>
+<rect x="6" y="11" width="1" height="1"/>
+<rect x="7" y="11" width="1" height="1"/>
+<rect x="8" y="11" width="1" height="1"/>
+<rect x="9" y="11" width="1" height="1"/>
+<rect x="10" y="11" width="1" height="1"/>
+<rect x="7" y="12" width="1" height="1"/>
+<rect x="8" y="12" width="1" height="1"/>
+<rect x="9" y="12" width="1" height="1"/>
+</g>
+<g fill="#17384a">
+<rect x="7" y="7" width="1" height="1"/>
+<rect x="8" y="7" width="1" height="1"/>
+<rect x="9" y="7" width="1" height="1"/>
+<rect x="6" y="8" width="1" height="1"/>
+<rect x="7" y="8" width="1" height="1"/>
+<rect x="8" y="8" width="1" height="1"/>
+<rect x="9" y="8" width="1" height="1"/>
+<rect x="10" y="8" width="1" height="1"/>
+<rect x="6" y="9" width="1" height="1"/>
+<rect x="7" y="9" width="1" height="1"/>
+<rect x="8" y="9" width="1" height="1"/>
+<rect x="9" y="9" width="1" height="1"/>
+<rect x="10" y="9" width="1" height="1"/>
+<rect x="6" y="10" width="1" height="1"/>
+<rect x="7" y="10" width="1" height="1"/>
+<rect x="8" y="10" width="1" height="1"/>
+<rect x="9" y="10" width="1" height="1"/>
+<rect x="10" y="10" width="1" height="1"/>
+<rect x="7" y="11" width="1" height="1"/>
+<rect x="8" y="11" width="1" height="1"/>
+<rect x="9" y="11" width="1" height="1"/>
+</g>
+<g fill="#2a6c86">
+<rect x="8" y="8" width="1" height="1"/>
+</g>
+<g fill="#e0603f">
+<rect x="10" y="7" width="1" height="1"/>
+</g>
+</symbol>
+<symbol id="i-dumbbell" viewBox="0 0 16 16">
+<g fill="#2a6c86">
+<rect x="4" y="7" width="8" height="2"/>
+<rect x="2" y="5" width="1" height="1"/>
+<rect x="12" y="5" width="1" height="1"/>
+</g>
+<g fill="#e0603f">
+<rect x="2" y="5" width="2" height="6"/>
+<rect x="12" y="5" width="2" height="6"/>
+</g>
+<g fill="#d99326">
+<rect x="1" y="6" width="1" height="4"/>
+<rect x="14" y="6" width="1" height="4"/>
+</g>
+</symbol>
+<symbol id="i-mountain" viewBox="0 0 16 16">
+<g fill="#2a6c86">
+<rect x="7" y="2" width="2" height="2"/>
+<rect x="6" y="4" width="4" height="2"/>
+<rect x="11" y="7" width="2" height="2"/>
+</g>
+<g fill="#1f9d6b">
+<rect x="5" y="6" width="6" height="2"/>
+<rect x="4" y="8" width="8" height="3"/>
+</g>
+<g fill="#146b4a">
+<rect x="3" y="11" width="10" height="3"/>
+<rect x="2" y="13" width="12" height="1"/>
+</g>
+<g fill="#0d5f80">
+<rect x="10" y="9" width="4" height="2"/>
+<rect x="9" y="11" width="5" height="3"/>
+</g>
+<g fill="#c8860c">
+<rect x="12" y="3" width="2" height="2"/>
+</g>
+</symbol>
+<symbol id="i-pot" viewBox="0 0 16 16">
+<g fill="#2f7089">
+<rect x="4" y="6" width="8" height="6"/>
+<rect x="1" y="7" width="2" height="2"/>
+<rect x="13" y="7" width="2" height="2"/>
+</g>
+<g fill="#5b8193">
+<rect x="3" y="5" width="10" height="2"/>
+</g>
+<g fill="#e0603f">
+<rect x="7" y="4" width="2" height="1"/>
+</g>
+<g fill="#2b5d75">
+<rect x="5" y="8" width="1" height="3"/>
+<rect x="10" y="8" width="1" height="3"/>
+</g>
+<g fill="#2a6c86">
+<rect x="6" y="2" width="1" height="2"/>
+<rect x="9" y="1" width="1" height="2"/>
+</g>
+</symbol>
+<symbol id="i-work" viewBox="0 0 16 16">
+<g fill="#6a55cc">
+<rect x="5" y="2" width="6" height="1"/>
+<rect x="4" y="3" width="2" height="2"/>
+<rect x="10" y="3" width="2" height="2"/>
+<rect x="1" y="5" width="14" height="9"/>
+</g>
+<g fill="#c8860c">
+<rect x="1" y="5" width="14" height="1"/>
+<rect x="2" y="9" width="12" height="1"/>
+<rect x="6" y="7" width="4" height="3"/>
+</g>
+<g fill="#4a3566">
+<rect x="1" y="13" width="14" height="1"/>
+</g>
+<g fill="#2a6c86">
+<rect x="7" y="8" width="2" height="1"/>
+</g>
+</symbol>
+<symbol id="i-crest" viewBox="0 0 16 16">
+<g fill="#c8860c">
+<rect x="3" y="1" width="10" height="1"/>
+<rect x="2" y="2" width="12" height="1"/>
+<rect x="1" y="3" width="14" height="6"/>
+<rect x="2" y="9" width="12" height="1"/>
+<rect x="3" y="10" width="10" height="1"/>
+<rect x="4" y="11" width="8" height="1"/>
+<rect x="5" y="12" width="6" height="1"/>
+<rect x="6" y="13" width="4" height="1"/>
+<rect x="7" y="14" width="2" height="1"/>
+<rect x="7" y="3" width="1" height="1"/>
+<rect x="8" y="3" width="1" height="1"/>
+<rect x="6" y="4" width="1" height="1"/>
+<rect x="9" y="4" width="1" height="1"/>
+</g>
+<g fill="#0d5f80">
+<rect x="2" y="3" width="12" height="6"/>
+<rect x="3" y="9" width="10" height="1"/>
+<rect x="4" y="10" width="8" height="1"/>
+<rect x="5" y="11" width="6" height="1"/>
+<rect x="6" y="12" width="4" height="1"/>
+<rect x="7" y="13" width="2" height="1"/>
+</g>
+<g fill="#2a6c86">
+<rect x="5" y="6" width="3" height="4"/>
+<rect x="8" y="6" width="3" height="4"/>
+</g>
+<g fill="#a8641c">
+<rect x="7" y="6" width="1" height="4"/>
+<rect x="8" y="6" width="1" height="4"/>
+</g>
+<g fill="#d99326">
+<rect x="5" y="8" width="3" height="1"/>
+<rect x="8" y="8" width="3" height="1"/>
+</g>
+</symbol>
+<symbol id="i-flip" viewBox="0 0 16 16">
+<g fill="#1b86b8">
+<rect x="3" y="4" width="9" height="2"/>
+<rect x="12" y="3" width="1" height="1"/>
+<rect x="12" y="4" width="1" height="1"/>
+<rect x="13" y="4" width="1" height="1"/>
+<rect x="12" y="5" width="1" height="1"/>
+<rect x="13" y="5" width="1" height="1"/>
+<rect x="12" y="6" width="1" height="1"/>
+</g>
+<g fill="#c8860c">
+<rect x="4" y="10" width="9" height="2"/>
+<rect x="3" y="9" width="1" height="1"/>
+<rect x="3" y="10" width="1" height="1"/>
+<rect x="2" y="10" width="1" height="1"/>
+<rect x="3" y="11" width="1" height="1"/>
+<rect x="2" y="11" width="1" height="1"/>
+<rect x="3" y="12" width="1" height="1"/>
+</g>
+</symbol>
+</svg>
+  <script src="app.js" defer></script>
+</body>
+</html>
