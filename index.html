@@ -49,6 +49,7 @@
       </div>
 
       <div class="topbar__actions">
+        <a class="mini-btn mini-btn--lang" type="button" href="index-zh.html" data-lang-switch data-lang-href="index-zh.html" aria-label="Switch to Chinese version"><span>中文</span></a>
         <button class="mini-btn js-sfx" type="button" aria-pressed="true" aria-label="Toggle sound effects">
           <svg class="ico" aria-hidden="true"><use href="#i-sound"/></svg>
           <span class="js-sfx-label">SFX ON</span>
@@ -138,9 +139,11 @@
             <button class="map-pin" type="button" data-go="education" style="--x:17.3%;--y:24.1%" aria-label="Room 01: Education">01</button>
             <button class="map-pin" type="button" data-go="research" style="--x:47.7%;--y:24.1%" aria-label="Room 02: Research">02</button>
             <button class="map-pin" type="button" data-go="work" style="--x:80.5%;--y:24.1%" aria-label="Room 03: Work Experience">03</button>
-            <button class="map-pin" type="button" data-go="competition" style="--x:16.4%;--y:71.4%" aria-label="Room 04: Competition">04</button>
-            <button class="map-pin" type="button" data-go="quests" style="--x:47.3%;--y:71.4%" aria-label="Room 05: Extracurricular">05</button>
-            <button class="map-pin" type="button" data-go="skills" style="--x:80.5%;--y:71.4%" aria-label="Room 06: Skills">06</button>
+            <button class="map-pin" type="button" data-go="portfolio" style="--x:32.0%;--y:71.4%" aria-label="Room 04: Portfolio">04</button>
+            <button class="map-pin" type="button" data-go="competition" style="--x:16.4%;--y:71.4%" aria-label="Room 05: Competition">05</button>
+            <button class="map-pin" type="button" data-go="quests" style="--x:47.3%;--y:71.4%" aria-label="Room 06: Extracurricular">06</button>
+            <button class="map-pin" type="button" data-go="skills" style="--x:80.5%;--y:71.4%" aria-label="Room 07: Skills">07</button>
+
           </div>
           <nav class="room-list" aria-label="Resume sections">
             <button class="room-item" type="button" data-go="education">
@@ -161,20 +164,26 @@
               <span class="room-item__name">WORK EXPERIENCE<small>实习经历</small></span>
               <svg class="ico room-item__tick" aria-hidden="true"><use href="#i-check"/></svg>
             </button>
-            <button class="room-item" type="button" data-go="competition">
+            <button class="room-item" type="button" data-go="portfolio">
               <span class="room-item__num">04</span>
+              <svg class="ico" aria-hidden="true"><use href="#i-flag"/></svg>
+              <span class="room-item__name">PORTFOLIO<small>作品集</small></span>
+              <svg class="ico room-item__tick" aria-hidden="true"><use href="#i-check"/></svg>
+            </button>
+            <button class="room-item" type="button" data-go="competition">
+              <span class="room-item__num">05</span>
               <svg class="ico" aria-hidden="true"><use href="#i-trophy"/></svg>
               <span class="room-item__name">COMPETITION<small>竞赛角斗场</small></span>
               <svg class="ico room-item__tick" aria-hidden="true"><use href="#i-check"/></svg>
             </button>
             <button class="room-item" type="button" data-go="quests">
-              <span class="room-item__num">05</span>
+              <span class="room-item__num">06</span>
               <svg class="ico" aria-hidden="true"><use href="#i-quests"/></svg>
               <span class="room-item__name">EXTRACURRICULAR<small>支线任务</small></span>
               <svg class="ico room-item__tick" aria-hidden="true"><use href="#i-check"/></svg>
             </button>
             <button class="room-item" type="button" data-go="skills">
-              <span class="room-item__num">06</span>
+              <span class="room-item__num">07</span>
               <svg class="ico" aria-hidden="true"><use href="#i-skills"/></svg>
               <span class="room-item__name">SKILLS<small>装备栏</small></span>
               <svg class="ico room-item__tick" aria-hidden="true"><use href="#i-check"/></svg>
@@ -185,7 +194,7 @@
         <section class="panel quest-panel">
           <div class="panel__head">
             <span>MAIN QUEST / 主线任务</span>
-            <span class="panel__code js-room-frac">01 / 06</span>
+            <span class="panel__code js-room-frac">01 / 07</span>
           </div>
           <div class="quest-body">
             <div class="quest-top">
@@ -226,7 +235,7 @@
           <!-- ================= ROOM 01 · EDUCATION ================= -->
           <section class="room" data-room="education" data-accent="#8f5600" aria-labelledby="title-education">
             <div class="room-bar">
-              <span><b>ROOM 01</b> / 06 · EDUCATION</span>
+              <span><b>ROOM 01</b> / 07 · EDUCATION</span>
               <span class="room-bar__state"><i></i>QUEST ACTIVE</span>
             </div>
             <div class="content-scroll">
@@ -234,17 +243,12 @@
                 <div class="room-head__copy">
                   <p class="room-eyebrow">ACADEMIC BASE / 教学楼</p>
                   <h1 class="room-title" id="title-education">EDUCATION</h1>
-                  <p class="room-lede">Two campuses, one throughline: understanding people through data, media and strategy.</p>
                   <div class="head-tags">
                     <span class="tag">2 DEGREES</span>
                     <span class="tag">GPA 4.15 / 4 · HKU</span>
                     <span class="tag">GPA 91 / 100 · TONGJI</span>
                   </div>
                 </div>
-                <figure class="room-art">
-                  <img src="assets/art/room-education.svg" alt="Pixel-art lecture hall with a chalkboard showing A+ and GPA, a podium and a graduation cap." width="88" height="56">
-                  <figcaption><span>ROOM 01</span><span>ACADEMIC BASE</span></figcaption>
-                </figure>
               </header>
 
               <div class="mobile-stats" aria-label="Key facts">
@@ -326,7 +330,7 @@
                   <svg class="ico" aria-hidden="true"><use href="#i-left"/></svg>
                   <span><small>PREV ROOM</small><b>SKILLS</b></span>
                 </button>
-                <span class="room-foot__mid">ROOM 01 / 06</span>
+                <span class="room-foot__mid">ROOM 01 / 07</span>
                 <button class="nav-btn nav-btn--next js-next" type="button" data-go="research">
                   <span><small>NEXT ROOM</small><b>RESEARCH</b></span>
                   <svg class="ico" aria-hidden="true"><use href="#i-right"/></svg>
@@ -338,7 +342,7 @@
           <!-- ================= ROOM 02 · RESEARCH ================= -->
           <section class="room" data-room="research" data-accent="#0a5f8a" aria-labelledby="title-research" hidden>
             <div class="room-bar">
-              <span><b>ROOM 02</b> / 06 · RESEARCH</span>
+              <span><b>ROOM 02</b> / 07 · RESEARCH</span>
               <span class="room-bar__state"><i></i>QUEST ACTIVE</span>
             </div>
             <div class="content-scroll">
@@ -346,17 +350,12 @@
                 <div class="room-head__copy">
                   <p class="room-eyebrow">RESEARCH LAB / 研究实验室</p>
                   <h1 class="room-title" id="title-research">RESEARCH</h1>
-                  <p class="room-lede">From topic-vibration patterns to satellite imagery: asking questions that can be tested, mapped and told.</p>
                   <div class="head-tags">
                     <span class="tag">CSSCI · UNDER REVIEW</span>
                     <span class="tag">2 RESEARCH PROJECTS</span>
                     <span class="tag">CAMBRIDGE SOCIAL DATA SCHOOL</span>
                   </div>
                 </div>
-                <figure class="room-art">
-                  <img src="assets/art/room-research.svg" alt="Pixel-art data lab with a network graph on a wall screen, server racks and a desk with a laptop." width="88" height="56">
-                  <figcaption><span>ROOM 02</span><span>RESEARCH LAB</span></figcaption>
-                </figure>
               </header>
 
               <div class="mobile-stats" aria-label="Key facts">
@@ -425,7 +424,7 @@
                   <svg class="ico" aria-hidden="true"><use href="#i-left"/></svg>
                   <span><small>PREV ROOM</small><b>EDUCATION</b></span>
                 </button>
-                <span class="room-foot__mid">ROOM 02 / 06</span>
+                <span class="room-foot__mid">ROOM 02 / 07</span>
                 <button class="nav-btn nav-btn--next js-next" type="button" data-go="work">
                   <span><small>NEXT ROOM</small><b>WORK EXPERIENCE</b></span>
                   <svg class="ico" aria-hidden="true"><use href="#i-right"/></svg>
@@ -437,7 +436,7 @@
           <!-- ================= ROOM 03 · WORK EXPERIENCE ================= -->
           <section class="room" data-room="work" data-accent="#5138b8" aria-labelledby="title-work" hidden>
             <div class="room-bar">
-              <span><b>ROOM 03</b> / 06 · WORK EXPERIENCE</span>
+              <span><b>ROOM 03</b> / 07 · WORK EXPERIENCE</span>
               <span class="room-bar__state"><i></i>QUEST ACTIVE</span>
             </div>
             <div class="content-scroll">
@@ -445,17 +444,12 @@
                 <div class="room-head__copy">
                   <p class="room-eyebrow">WORK EXPERIENCE / 实习经历</p>
                   <h1 class="room-title room-title--sm" id="title-work">WORK EXPERIENCE</h1>
-                  <p class="room-lede">Four internships across ad tech, travel, fashion and QSR — turning data into spend, growth and repeatable playbooks.</p>
                   <div class="head-tags">
                     <span class="tag">4 INTERNSHIPS</span>
                     <span class="tag">$1.5M+ PEAK MONTHLY SPEND</span>
                     <span class="tag">+42% SPEND QOQ</span>
                   </div>
                 </div>
-                <figure class="room-art">
-                  <img src="assets/art/room-work.svg" alt="Pixel-art marketing operations office: a wall dashboard reading $1.5M with rising bars and a trend line, an AI plaque, dual monitors, a briefcase and a plant." width="88" height="56">
-                  <figcaption><span>ROOM 03</span><span>WORK EXPERIENCE</span></figcaption>
-                </figure>
               </header>
 
               <div class="mobile-stats" aria-label="Key facts">
@@ -467,7 +461,8 @@
               <div class="room-body">
                 <article class="entry" style="--i:0">
                   <div class="entry__head">
-                    <div>
+                    <div class="has-logo">
+                      <img class="entry__logo" src="assets/logos/logo-kuaishou.png" alt="Kuaishou logo">
                       <h3 class="entry__title">Kuaishou Technology <span class="entry__tag">Most Recent</span></h3>
                       <p class="entry__org">Commercial Operations Intern (New Media)</p>
                     </div>
@@ -494,7 +489,8 @@
 
                 <article class="entry" style="--i:1">
                   <div class="entry__head">
-                    <div>
+                    <div class="has-logo">
+                      <img class="entry__logo" src="assets/logos/logo-trip.png" alt="Trip.com logo">
                       <h3 class="entry__title">Trip.com Group</h3>
                       <p class="entry__org">Internet Marketing Intern (New Media)</p>
                     </div>
@@ -513,7 +509,8 @@
 
                 <article class="entry" style="--i:2">
                   <div class="entry__head">
-                    <div>
+                    <div class="has-logo">
+                      <img class="entry__logo" src="assets/logos/logo-katespade.png" alt="kate spade new york logo">
                       <h3 class="entry__title">Kate Spade China, Tapestry Group</h3>
                       <p class="entry__org">Marketing Intern – Event Operations</p>
                     </div>
@@ -532,7 +529,8 @@
 
                 <article class="entry" style="--i:3">
                   <div class="entry__head">
-                    <div>
+                    <div class="has-logo">
+                      <img class="entry__logo" src="assets/logos/logo-dominos.png" alt="Domino's Pizza logo">
                       <h3 class="entry__title">Domino China</h3>
                       <p class="entry__org">Marketing Intern – Branding</p>
                     </div>
@@ -550,12 +548,107 @@
                 </article>
               </div>
 
-              <footer class="room-foot">
+          <footer class="room-foot">
                 <button class="nav-btn js-prev" type="button" data-go="research">
                   <svg class="ico" aria-hidden="true"><use href="#i-left"/></svg>
                   <span><small>PREV ROOM</small><b>RESEARCH</b></span>
                 </button>
-                <span class="room-foot__mid">ROOM 03 / 06</span>
+                <span class="room-foot__mid">ROOM 03 / 07</span>
+                <button class="nav-btn nav-btn--next js-next" type="button" data-go="portfolio">
+                  <span><small>NEXT ROOM</small><b>PORTFOLIO</b></span>
+                  <svg class="ico" aria-hidden="true"><use href="#i-right"/></svg>
+                </button>
+              </footer>
+            </div>
+          </section>
+
+          <!-- ================= ROOM 04 · PORTFOLIO ================= -->
+          <section class="room" data-room="portfolio" data-accent="#0a7f6a" aria-labelledby="title-portfolio" hidden>
+            <div class="room-bar">
+              <span><b>ROOM 04</b> / 07 · PORTFOLIO</span>
+              <span class="room-bar__state"><i></i>QUEST ACTIVE</span>
+            </div>
+            <div class="content-scroll">
+              <header class="room-head">
+                <div class="room-head__copy">
+                  <p class="room-eyebrow">PORTFOLIO / 作品集</p>
+                  <h1 class="room-title room-title--sm" id="title-portfolio">PORTFOLIO</h1>
+                </div>
+              </header>
+              <div class="room-body">
+<section class="portfolio" id="portfolio" aria-label="Internship portfolio">
+<section class="portfolio__group" data-company="trip">
+            <div class="portfolio__group-head">
+              <img class="portfolio__logo" src="assets/logos/logo-trip.png" alt="Trip.com logo">
+              <div>
+                <h3>Trip.com · Social content & campaigns</h3>
+              </div>
+            </div>
+            <div class="portfolio__grid">
+              <figure class="portfolio__item">
+                <a href="assets/portfolio/trip-social.jpg" target="_blank" rel="noopener" aria-label="Open image: Top 5 UK Christmas Markets"><img src="assets/portfolio/trip-social.jpg" alt="Top 5 UK Christmas Markets" loading="lazy"></a>
+                <figcaption>Top 5 UK Christmas Markets</figcaption>
+              </figure>
+              <figure class="portfolio__item">
+                <a href="assets/portfolio/trip-social3.jpg" target="_blank" rel="noopener" aria-label="Open image: Black Friday · 8% off"><img src="assets/portfolio/trip-social3.jpg" alt="Black Friday · 8% off" loading="lazy"></a>
+                <figcaption>Black Friday · 8% off</figcaption>
+              </figure>
+              <figure class="portfolio__item">
+                <a href="assets/portfolio/trip-social5.jpg" target="_blank" rel="noopener" aria-label="Open image: Black Friday giveaway · £10 vouchers"><img src="assets/portfolio/trip-social5.jpg" alt="Black Friday giveaway · £10 vouchers" loading="lazy"></a>
+                <figcaption>Black Friday giveaway · £10 vouchers</figcaption>
+              </figure>
+              <figure class="portfolio__item">
+                <a href="assets/portfolio/trip-social6.jpg" target="_blank" rel="noopener" aria-label="Open image: Routes from £5 · weekly drops"><img src="assets/portfolio/trip-social6.jpg" alt="Routes from £5 · weekly drops" loading="lazy"></a>
+                <figcaption>Routes from £5 · weekly drops</figcaption>
+              </figure>
+              <figure class="portfolio__item portfolio__item--video">
+                <video src="assets/portfolio/trip-social-video.mp4" poster="assets/portfolio/trip-social3.jpg" controls preload="metadata" playsinline></video>
+                <figcaption>Social video cut · train travel promo</figcaption>
+              </figure>
+            </div>
+          </section>
+          <section class="portfolio__group" data-company="dominos">
+            <div class="portfolio__group-head">
+              <img class="portfolio__logo" src="assets/logos/logo-dominos.png" alt="Domino's Pizza logo">
+              <div>
+                <h3>Domino's China · Campaign artwork & in-store visuals</h3>
+              </div>
+            </div>
+            <div class="portfolio__grid">
+              <figure class="portfolio__item">
+                <a href="assets/portfolio/domino-volcano-1.webp" target="_blank" rel="noopener" aria-label="Open image: Volcano is roaring! · key poster"><img src="assets/portfolio/domino-volcano-1.webp" alt="Volcano is roaring! · key poster" loading="lazy"></a>
+                <figcaption>Volcano is roaring! · key poster</figcaption>
+              </figure>
+              <figure class="portfolio__item">
+                <a href="assets/portfolio/domino-volcano-2.webp" target="_blank" rel="noopener" aria-label="Open image: Volcano launch · in-store display"><img src="assets/portfolio/domino-volcano-2.webp" alt="Volcano launch · in-store display" loading="lazy"></a>
+                <figcaption>Volcano launch · in-store display</figcaption>
+              </figure>
+              <figure class="portfolio__item">
+                <a href="assets/portfolio/domino-volcano-3.webp" target="_blank" rel="noopener" aria-label="Open image: Volcano pizza · product poster"><img src="assets/portfolio/domino-volcano-3.webp" alt="Volcano pizza · product poster" loading="lazy"></a>
+                <figcaption>Volcano pizza · product poster</figcaption>
+              </figure>
+              <figure class="portfolio__item">
+                <a href="assets/portfolio/domino-bogo-1.jpg" target="_blank" rel="noopener" aria-label="Open image: BOGO · metro lightbox"><img src="assets/portfolio/domino-bogo-1.jpg" alt="BOGO · metro lightbox" loading="lazy"></a>
+                <figcaption>BOGO · metro lightbox</figcaption>
+              </figure>
+              <figure class="portfolio__item">
+                <a href="assets/portfolio/domino-bogo-2.jpg" target="_blank" rel="noopener" aria-label="Open image: BOGO · storefront poster"><img src="assets/portfolio/domino-bogo-2.jpg" alt="BOGO · storefront poster" loading="lazy"></a>
+                <figcaption>BOGO · storefront poster</figcaption>
+              </figure>
+              <figure class="portfolio__item">
+                <a href="assets/portfolio/domino-hello-kitty.webp" target="_blank" rel="noopener" aria-label="Open image: Hello Kitty keyring blind box"><img src="assets/portfolio/domino-hello-kitty.webp" alt="Hello Kitty keyring blind box" loading="lazy"></a>
+                <figcaption>Hello Kitty keyring blind box</figcaption>
+              </figure>
+            </div>
+          </section>
+          </section>
+              </div>
+              <footer class="room-foot">
+                <button class="nav-btn js-prev" type="button" data-go="work">
+                  <svg class="ico" aria-hidden="true"><use href="#i-left"/></svg>
+                  <span><small>PREV ROOM</small><b>WORK EXPERIENCE</b></span>
+                </button>
+                <span class="room-foot__mid">ROOM 04 / 07</span>
                 <button class="nav-btn nav-btn--next js-next" type="button" data-go="competition">
                   <span><small>NEXT ROOM</small><b>COMPETITION</b></span>
                   <svg class="ico" aria-hidden="true"><use href="#i-right"/></svg>
@@ -564,10 +657,9 @@
             </div>
           </section>
 
-          <!-- ================= ROOM 04 · COMPETITION ================= -->
-          <section class="room" data-room="competition" data-accent="#b03a22" aria-labelledby="title-competition" hidden>
+<section class="room" data-room="competition" data-accent="#b03a22" aria-labelledby="title-competition" hidden>
             <div class="room-bar">
-              <span><b>ROOM 04</b> / 06 · COMPETITION</span>
+              <span><b>ROOM 05</b> / 07 · COMPETITION</span>
               <span class="room-bar__state"><i></i>QUEST ACTIVE</span>
             </div>
             <div class="content-scroll">
@@ -575,17 +667,12 @@
                 <div class="room-head__copy">
                   <p class="room-eyebrow">KAGGLE ARENA / 竞赛角斗场</p>
                   <h1 class="room-title" id="title-competition">COMPETITION</h1>
-                  <p class="room-lede">A live leaderboard, a messy Dota 2 dataset, and a top 3% finish.</p>
                   <div class="head-tags">
                     <span class="tag">#304 GLOBAL</span>
                     <span class="tag">TOP 3%</span>
                     <span class="tag">+15% MODEL LIFT</span>
                   </div>
                 </div>
-                <figure class="room-art">
-                  <img src="assets/art/room-competition.svg" alt="Pixel-art arena with a golden trophy, a scoreboard reading RANK #304 and a TOP 3% plaque." width="88" height="56">
-                  <figcaption><span>ROOM 04</span><span>KAGGLE ARENA</span></figcaption>
-                </figure>
               </header>
 
               <div class="mobile-stats" aria-label="Key facts">
@@ -638,11 +725,11 @@
               </div>
 
               <footer class="room-foot">
-                <button class="nav-btn js-prev" type="button" data-go="work">
+                <button class="nav-btn js-prev" type="button" data-go="portfolio">
                   <svg class="ico" aria-hidden="true"><use href="#i-left"/></svg>
-                  <span><small>PREV ROOM</small><b>WORK EXPERIENCE</b></span>
+                  <span><small>PREV ROOM</small><b>PORTFOLIO</b></span>
                 </button>
-                <span class="room-foot__mid">ROOM 04 / 06</span>
+                <span class="room-foot__mid">ROOM 05 / 07</span>
                 <button class="nav-btn nav-btn--next js-next" type="button" data-go="quests">
                   <span><small>NEXT ROOM</small><b>EXTRACURRICULAR</b></span>
                   <svg class="ico" aria-hidden="true"><use href="#i-right"/></svg>
@@ -651,10 +738,10 @@
             </div>
           </section>
 
-          <!-- ================= ROOM 05 · EXTRACURRICULAR ================= -->
+          <!-- ================= ROOM 06 · EXTRACURRICULAR ================= -->
           <section class="room" data-room="quests" data-accent="#a52a61" aria-labelledby="title-quests" hidden>
             <div class="room-bar">
-              <span><b>ROOM 05</b> / 06 · EXTRACURRICULAR</span>
+              <span><b>ROOM 06</b> / 07 · EXTRACURRICULAR</span>
               <span class="room-bar__state"><i></i>QUEST ACTIVE</span>
             </div>
             <div class="content-scroll">
@@ -662,17 +749,12 @@
                 <div class="room-head__copy">
                   <p class="room-eyebrow">SIDE QUESTS / 支线任务</p>
                   <h1 class="room-title room-title--sm" id="title-quests">EXTRACURRICULAR</h1>
-                  <p class="room-lede">Where technology meets care, culture and collaboration.</p>
                   <div class="head-tags">
                     <span class="tag">2 SIDE QUESTS</span>
                     <span class="tag">+200% ENGAGEMENT</span>
                     <span class="tag">TONGJI × CAMBRIDGE</span>
                   </div>
                 </div>
-                <figure class="room-art">
-                  <img src="assets/art/room-quests.svg" alt="Pixel-art art studio with an easel, a heart monitor reading 200%, a palette and musical notes." width="88" height="56">
-                  <figcaption><span>ROOM 05</span><span>SIDE QUESTS</span></figcaption>
-                </figure>
               </header>
 
               <div class="mobile-stats" aria-label="Key facts">
@@ -735,7 +817,7 @@
                   <svg class="ico" aria-hidden="true"><use href="#i-left"/></svg>
                   <span><small>PREV ROOM</small><b>COMPETITION</b></span>
                 </button>
-                <span class="room-foot__mid">ROOM 05 / 06</span>
+                <span class="room-foot__mid">ROOM 06 / 07</span>
                 <button class="nav-btn nav-btn--next js-next" type="button" data-go="skills">
                   <span><small>NEXT ROOM</small><b>SKILLS</b></span>
                   <svg class="ico" aria-hidden="true"><use href="#i-right"/></svg>
@@ -744,10 +826,10 @@
             </div>
           </section>
 
-          <!-- ================= ROOM 06 · SKILLS ================= -->
+          <!-- ================= ROOM 07 · SKILLS ================= -->
           <section class="room" data-room="skills" data-accent="#0c6e4e" aria-label="Skills — collectible skill cards" hidden>
             <div class="room-bar">
-              <span><b>ROOM 06</b> / 06 · SKILLS</span>
+              <span><b>ROOM 07</b> / 07 · SKILLS</span>
               <span class="room-bar__state"><i></i>QUEST ACTIVE</span>
             </div>
             <div class="content-scroll">
@@ -1069,7 +1151,7 @@
                   <svg class="ico" aria-hidden="true"><use href="#i-left"/></svg>
                   <span><small>PREV ROOM</small><b>EXTRACURRICULAR</b></span>
                 </button>
-                <span class="room-foot__mid">ROOM 06 / 06</span>
+                <span class="room-foot__mid">ROOM 07 / 07</span>
                 <button class="nav-btn nav-btn--next js-next" type="button" data-go="education">
                   <span><small>BACK TO START</small><b>EDUCATION</b></span>
                   <svg class="ico" aria-hidden="true"><use href="#i-right"/></svg>
@@ -1187,18 +1269,23 @@
           <svg class="ico slot__ico" aria-hidden="true"><use href="#i-work"/></svg>
           <span class="slot__text"><span class="slot__name">WORK</span><span class="slot__short">WORK</span><span class="slot__cn">实习经历</span></span>
         </button>
-        <button class="slot" type="button" data-go="competition" aria-label="Room 4: Competition">
+        <button class="slot" type="button" data-go="portfolio" aria-label="Room 4: Portfolio">
           <span class="slot__key">4</span>
+          <svg class="ico slot__ico" aria-hidden="true"><use href="#i-flag"/></svg>
+          <span class="slot__text"><span class="slot__name">PORTFOLIO</span><span class="slot__short">PORTFOLIO</span><span class="slot__cn">作品集</span></span>
+        </button>
+        <button class="slot" type="button" data-go="competition" aria-label="Room 5: Competition">
+          <span class="slot__key">5</span>
           <svg class="ico slot__ico" aria-hidden="true"><use href="#i-trophy"/></svg>
           <span class="slot__text"><span class="slot__name">COMPETITION</span><span class="slot__short">KAGGLE</span><span class="slot__cn">竞赛角斗场</span></span>
         </button>
-        <button class="slot" type="button" data-go="quests" aria-label="Room 5: Extracurricular">
-          <span class="slot__key">5</span>
+        <button class="slot" type="button" data-go="quests" aria-label="Room 6: Extracurricular">
+          <span class="slot__key">6</span>
           <svg class="ico slot__ico" aria-hidden="true"><use href="#i-quests"/></svg>
           <span class="slot__text"><span class="slot__name">EXTRACURRICULAR</span><span class="slot__short">QUESTS</span><span class="slot__cn">支线任务</span></span>
         </button>
-        <button class="slot" type="button" data-go="skills" aria-label="Room 6: Skills">
-          <span class="slot__key">6</span>
+        <button class="slot" type="button" data-go="skills" aria-label="Room 7: Skills">
+          <span class="slot__key">7</span>
           <svg class="ico slot__ico" aria-hidden="true"><use href="#i-skills"/></svg>
           <span class="slot__text"><span class="slot__name">SKILLS</span><span class="slot__short">SKILLS</span><span class="slot__cn">装备栏</span></span>
         </button>
@@ -1244,14 +1331,14 @@
           <section class="ex-panel ex-map" aria-label="Campus minimap">
             <div class="ex-panel__bar"><span><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg>CAMPUS / 全局地图</span><span>HKU</span></div>
             <div class="ex-map__wrap"><canvas id="exMinimap" width="160" height="105"></canvas></div>
-            <div class="ex-map__foot"><span><i class="ex-dot ex-dot--you"></i>YOU</span><span><i class="ex-dot ex-dot--place"></i>6 PLACES</span></div>
+            <div class="ex-map__foot"><span><i class="ex-dot ex-dot--you"></i>YOU</span><span><i class="ex-dot ex-dot--place"></i>7 PLACES</span></div>
           </section>
           <section class="ex-panel ex-quest" aria-label="Main quest">
             <div class="ex-panel__bar"><span><svg class="ico" aria-hidden="true"><use href="#i-quests"/></svg>MAIN QUEST / 主线任务</span></div>
             <div class="ex-quest__body">
               <b class="ex-quest__title">Explore the campus</b>
               <p class="ex-quest__obj">Walk up to a building and press <kbd>E</kbd> to step inside — each one is a section of my resume.</p>
-              <div class="ex-quest__row"><span>PLACES FOUND</span><span><b id="exFound">0</b> / 6</span></div>
+              <div class="ex-quest__row"><span>PLACES FOUND</span><span><b id="exFound">0</b> / 7</span></div>
               <div class="ex-bar"><i id="exBar"></i></div>
               <p class="ex-quest__near" id="exNear" hidden></p>
             </div>
@@ -1292,7 +1379,7 @@
         <div class="ex-hints" aria-hidden="true">
           <span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> / <kbd>↑</kbd><kbd>↓</kbd><kbd>←</kbd><kbd>→</kbd> Walk</span>
           <span><kbd>E</kbd> Enter</span>
-          <span><kbd>1</kbd>–<kbd>6</kbd> Fast travel</span>
+          <span><kbd>1</kbd>–<kbd>7</kbd> Fast travel</span>
           <span><kbd>V</kbd> Text view</span>
           <span><kbd>ESC</kbd> Pause</span>
         </div>
@@ -1301,9 +1388,10 @@
           <button class="ex-slot" type="button" data-start="education" data-room-id="education" style="--c:#8f5600"><span class="ex-slot__key">1</span><svg class="ico" aria-hidden="true"><use href="#i-edu"/></svg><span class="ex-slot__name">EDUCATION</span><span class="ex-slot__short">EDU</span></button>
           <button class="ex-slot" type="button" data-start="research" data-room-id="research" style="--c:#0a5f8a"><span class="ex-slot__key">2</span><svg class="ico" aria-hidden="true"><use href="#i-research"/></svg><span class="ex-slot__name">RESEARCH</span><span class="ex-slot__short">RESEARCH</span></button>
           <button class="ex-slot" type="button" data-start="work" data-room-id="work" style="--c:#5138b8"><span class="ex-slot__key">3</span><svg class="ico" aria-hidden="true"><use href="#i-work"/></svg><span class="ex-slot__name">WORK</span><span class="ex-slot__short">WORK</span></button>
-          <button class="ex-slot" type="button" data-start="competition" data-room-id="competition" style="--c:#b03a22"><span class="ex-slot__key">4</span><svg class="ico" aria-hidden="true"><use href="#i-trophy"/></svg><span class="ex-slot__name">KAGGLE</span><span class="ex-slot__short">KAGGLE</span></button>
-          <button class="ex-slot" type="button" data-start="quests" data-room-id="quests" style="--c:#a52a61"><span class="ex-slot__key">5</span><svg class="ico" aria-hidden="true"><use href="#i-quests"/></svg><span class="ex-slot__name">QUESTS</span><span class="ex-slot__short">QUESTS</span></button>
-          <button class="ex-slot" type="button" data-start="skills" data-room-id="skills" style="--c:#0c6e4e"><span class="ex-slot__key">6</span><svg class="ico" aria-hidden="true"><use href="#i-skills"/></svg><span class="ex-slot__name">SKILLS</span><span class="ex-slot__short">SKILLS</span></button>
+          <button class="ex-slot" type="button" data-start="portfolio" data-room-id="portfolio" style="--c:#0a7f6a"><span class="ex-slot__key">4</span><svg class="ico" aria-hidden="true"><use href="#i-flag"/></svg><span class="ex-slot__name">PORTFOLIO</span><span class="ex-slot__short">PORTFOLIO</span></button>
+          <button class="ex-slot" type="button" data-start="competition" data-room-id="competition" style="--c:#b03a22"><span class="ex-slot__key">5</span><svg class="ico" aria-hidden="true"><use href="#i-trophy"/></svg><span class="ex-slot__name">KAGGLE</span><span class="ex-slot__short">KAGGLE</span></button>
+          <button class="ex-slot" type="button" data-start="quests" data-room-id="quests" style="--c:#a52a61"><span class="ex-slot__key">6</span><svg class="ico" aria-hidden="true"><use href="#i-quests"/></svg><span class="ex-slot__name">QUESTS</span><span class="ex-slot__short">QUESTS</span></button>
+          <button class="ex-slot" type="button" data-start="skills" data-room-id="skills" style="--c:#0c6e4e"><span class="ex-slot__key">7</span><svg class="ico" aria-hidden="true"><use href="#i-skills"/></svg><span class="ex-slot__name">SKILLS</span><span class="ex-slot__short">SKILLS</span></button>
           <button class="ex-slot ex-slot--book" type="button" data-modal-open="contactModal" aria-label="Open contact notebook"><svg class="ico" aria-hidden="true"><use href="#i-notebook"/></svg><span class="ex-slot__name">NOTES</span></button>
         </nav>
 
@@ -1326,7 +1414,13 @@
               <p class="ex-eyebrow">MSc MARKETING @ HKU · CLASS OF 2027</p>
               <h1 class="ex-title__name" id="introTitle">JIAQI HE</h1>
               <p class="ex-sub">MARKETING <i>×</i> DATA <i>×</i> STORYTELLING</p>
-              <p class="ex-desc">Film-school storyteller turned marketing analyst. This is my campus — six buildings, six sections of my resume. Walk around and step inside.</p>
+              <p class="ex-desc ex-desc--keywords" aria-label="Key themes">
+                <span class="ex-kw">Broadcasting &amp; TV Directing</span>
+                <span class="ex-kw">Quantitative Marketing</span>
+                <span class="ex-kw">Internet Commercialization</span>
+                <span class="ex-kw">Computational Communication Research</span>
+              </p>
+              <p class="ex-welcome">Welcome to my world — step inside and get to know me.</p>
               <div class="ex-title__actions">
                 <button class="btn btn--primary btn--start" id="startBtn" type="button">
                   <span class="btn__play" aria-hidden="true">▶</span> START EXPLORING
@@ -1334,11 +1428,12 @@
                 <button class="btn btn--ghost" type="button" data-modal-open="contactModal">
                   <svg class="ico" aria-hidden="true"><use href="#i-notebook"/></svg> CONTACT
                 </button>
+                <a class="btn btn--ghost" href="index-zh.html" data-lang-switch data-lang-href="index-zh.html" aria-label="Switch to Chinese version"><svg class="ico" aria-hidden="true"><use href="#i-sparkle"/></svg> 中文版</a>
               </div>
               <div class="ex-title__keys">
                 <span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> / <kbd>↑</kbd><kbd>↓</kbd><kbd>←</kbd><kbd>→</kbd> Walk</span>
                 <span><kbd>E</kbd> Enter a building</span>
-                <span><kbd>1</kbd>–<kbd>6</kbd> Fast travel</span>
+                <span><kbd>1</kbd>–<kbd>7</kbd> Fast travel</span>
                 <span><kbd>V</kbd> Text view</span>
               </div>
             </div>
@@ -1352,7 +1447,7 @@
       <div class="intro-text__sheet">
         <p class="intro-text__notice">
           <svg class="ico" aria-hidden="true"><use href="#i-notebook"/></svg>
-          <span>This page is a pixel-art world you can explore — six rooms, one player. The text below is the same content without the game. <button class="link-btn" type="button" data-intro-view="game">Back to the game →</button></span>
+          <span>This page is a pixel-art world you can explore — seven rooms, one player. The text below is the same content without the game. <button class="link-btn" type="button" data-intro-view="game">Back to the game →</button> <a class="link-btn" href="index-zh.html" data-lang-switch data-lang-href="index-zh.html">中文版 →</a></span>
         </p>
         <p class="intro-text__eyebrow">THE UNIVERSITY OF HONG KONG · MSc MARKETING '27</p>
         <h2 class="intro-text__title">Jiaqi He — Marketing × Data × Storytelling</h2>
@@ -1362,9 +1457,10 @@
           <button type="button" data-start="education"><b>01</b><span>Education</span><i>→</i></button>
           <button type="button" data-start="research"><b>02</b><span>Research</span><i>→</i></button>
           <button type="button" data-start="work"><b>03</b><span>Work Experience</span><i>→</i></button>
-          <button type="button" data-start="competition"><b>04</b><span>Competition</span><i>→</i></button>
-          <button type="button" data-start="quests"><b>05</b><span>Extracurricular</span><i>→</i></button>
-          <button type="button" data-start="skills"><b>06</b><span>Skills</span><i>→</i></button>
+          <button type="button" data-start="portfolio"><b>04</b><span>Portfolio</span><i>→</i></button>
+          <button type="button" data-start="competition"><b>05</b><span>Competition</span><i>→</i></button>
+          <button type="button" data-start="quests"><b>06</b><span>Extracurricular</span><i>→</i></button>
+          <button type="button" data-start="skills"><b>07</b><span>Skills</span><i>→</i></button>
         </nav>
 
         <section class="intro-text__sec">
@@ -1388,20 +1484,25 @@
           <p><b>Kate Spade China, Tapestry Group</b> — Marketing Intern, Event Operations, Shanghai, Feb 2025 – Apr 2025. Holiday campaign KPIs, gift allocation and cross-border store events.</p>
           <p><b>Domino China</b> — Marketing Intern, Branding, Shanghai, Jul 2024 – Sept 2024. Python forecasting with event effects; Excel macros for POP reporting (+200% efficiency); Hello Kitty and BOGO campaigns.</p>
         </section>
+        <section class="intro-text__sec">
+          <h3><span>04</span>Portfolio</h3>
+          <p><b>Trip.com</b> — social images and a short promo video for the overseas train business across the UK, Italy, Spain and Hong Kong, China.</p>
+          <p><b>Domino's China</b> — Volcano Pizza, BOGO and Hello Kitty campaign artwork: posters, metro lightboxes and in-store materials.</p>
+        </section>
 
         <section class="intro-text__sec">
-          <h3><span>04</span>Competition</h3>
+          <h3><span>05</span>Competition</h3>
           <p><b>Kaggle Dota 2 Winner Prediction Competition</b>, Oct 2024 — ranked 304th globally (Top 3%). Hero-encoding, draft synergy and cross-team difference features lifted model performance by 15% over the baseline.</p>
         </section>
 
         <section class="intro-text__sec">
-          <h3><span>05</span>Extracurricular</h3>
+          <h3><span>06</span>Extracurricular</h3>
           <p><b>AI-Driven Human–Machine Communication for Art Therapy</b> — Shanghai University Student Innovation and Entrepreneurship Program, Jan 2025 – Present. Emotional painting, music and interactive storytelling for psychological well-being; 200% increase in engagement.</p>
           <p><b>Tongji–Cambridge Summer Program “Digital Intelligence Innovation and the AI Future”</b>, Aug 2025 — AI innovation, digital manufacturing and sustainable industry ecosystems; led paper writing for the group research project.</p>
         </section>
 
         <section class="intro-text__sec">
-          <h3><span>06</span>Skills</h3>
+          <h3><span>07</span>Skills</h3>
           <p><b>Languages:</b> Chinese (native), English (IELTS 7.5), Korean (TOPIK II).</p>
           <p><b>Technical:</b> Python (pandas, numpy), SPSS, UCINET, MS Office, VB; Photoshop, Premiere Pro, Illustrator, CapCut, Midjourney.</p>
           <p><b>Hobbies:</b> Photography, Fitness, Hiking, Cooking.</p>
@@ -1473,12 +1574,12 @@
       </div>
       <div class="modal__body">
         <p class="modal__eyebrow">A 2-MINUTE RESUME QUEST</p>
-        <h2 class="modal__title modal__title--sm" id="helpTitle">SIX BUILDINGS, ONE PLAYER</h2>
-        <p class="modal__lede">Start on the HKU campus, walk up to one of the six buildings and step inside — each one is a section of my resume. The quest panel and the bottom dock track where you have been.</p>
+        <h2 class="modal__title modal__title--sm" id="helpTitle">SEVEN BUILDINGS, ONE PLAYER</h2>
+        <p class="modal__lede">Start on the HKU campus, walk up to one of the seven buildings and step inside — each one is a section of my resume. The quest panel and the bottom dock track where you have been.</p>
         <div class="help-grid">
           <div class="help-item"><span class="help-keys"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></span><div><b>Walk around campus</b><small>Or use the arrow keys, tap the ground to walk there, or use the on-screen pad on touch screens.</small></div></div>
           <div class="help-item"><span class="help-keys"><kbd>E</kbd></span><div><b>Enter a building</b><small>Stand at the door until the ENTER prompt appears, then press E to open that resume room.</small></div></div>
-          <div class="help-item"><span class="help-keys"><kbd>1</kbd><kbd>2</kbd><kbd>3</kbd><kbd>4</kbd><kbd>5</kbd><kbd>6</kbd></span><div><b>Fast travel to a room</b><small>Education, Research, Work Experience, Competition, Extracurricular, Skills.</small></div></div>
+          <div class="help-item"><span class="help-keys"><kbd>1</kbd><kbd>2</kbd><kbd>3</kbd><kbd>4</kbd><kbd>5</kbd><kbd>6</kbd><kbd>7</kbd></span><div><b>Fast travel to a room</b><small>Education, Research, Work Experience, Portfolio, Competition, Extracurricular, Skills.</small></div></div>
           <div class="help-item"><span class="help-keys"><kbd>←</kbd><kbd>→</kbd></span><div><b>Move between rooms</b><small>Inside a room, loops around so you never hit a dead end.</small></div></div>
           <div class="help-item"><span class="help-keys"><kbd>ESC</kbd></span><div><b>Pause / close a pop-up</b><small>On campus, ESC brings back the title card. In a pop-up, ESC closes it.</small></div></div>
           <div class="help-item"><span class="help-keys"><kbd>N</kbd></span><div><b>Open the notebook</b><small>Email, phone numbers and a CV download.</small></div></div>

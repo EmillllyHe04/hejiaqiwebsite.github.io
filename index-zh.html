@@ -1,0 +1,2595 @@
+<!DOCTYPE html>
+<!DOCTYPE html><html lang="zh-CN"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#cdebf2">
+  <meta name="description" content="Resume quest of Jiaqi He — MSc Marketing at HKU, BA Film/TV &amp; Media Art at Tongji, four internships across ad ops, travel, fashion and QSR, plus research in data and communication. Built as a pixel-art game world.">
+  <title>何嘉琪 · 简历大冒险 27</title>
+  <link rel="icon" href="assets/art/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/fonts/fonts-embedded.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-screen="intro">
+  <!-- ============================================================
+       BACKGROUND LAYERS
+  ============================================================ -->
+  <div class="bg" aria-hidden="true">
+    <div class="bg__glow"></div>
+    <div class="bg__grid"></div>
+    <img class="bg__campus" src="assets/art/campus-day.svg" alt="">
+    <div class="bg__pixels">
+      <i style="--x:6%;--d:0s;--t:15s"></i>
+      <i style="--x:17%;--d:4s;--t:19s"></i>
+      <i style="--x:29%;--d:8s;--t:17s"></i>
+      <i style="--x:41%;--d:2s;--t:21s"></i>
+      <i style="--x:55%;--d:11s;--t:16s"></i>
+      <i style="--x:68%;--d:6s;--t:20s"></i>
+      <i style="--x:79%;--d:13s;--t:18s"></i>
+      <i style="--x:92%;--d:9s;--t:22s"></i>
+    </div>
+  </div>
+  <div class="fx-scanlines" aria-hidden="true"></div>
+
+  <!-- ============================================================
+       APP SHELL (game HUD + resume rooms)
+  ============================================================ -->
+  <div class="app" id="app" data-section="education" aria-hidden="true" style="--accent: #8f5600;">
+    <header class="topbar">
+      <button class="brand" type="button" data-go="education" aria-label="何嘉琪 — 前往教育经历房间">
+        <span class="brand__badge" aria-hidden="true"><span>何</span></span>
+        <span class="brand__text">
+          <span class="brand__name">何嘉琪</span>
+          <span class="brand__sub">简历大冒险 '27</span>
+        </span>
+      </button>
+
+      <div class="topbar__trail" aria-hidden="true">
+        <span>港大</span><i></i><span>上海</span><i></i><span>北京</span><i></i><span>剑桥</span><i></i><span>竞赛</span>
+      </div>
+
+      <div class="topbar__actions">
+        <a class="mini-btn mini-btn--lang" type="button" href="index.html" data-lang-switch="" data-lang-href="index.html" aria-label="Switch to English version">EN</a>
+        <button class="mini-btn js-sfx" type="button" aria-pressed="true" aria-label="切换音效">
+          <svg class="ico" aria-hidden="true"><use href="#i-sound"></use></svg>
+          <span class="js-sfx-label">音效开</span>
+        </button>
+        <a class="mini-btn mini-btn--cv" href="assets/Jiaqi_He_Resume_CN_2027.pdf" download="">下载简历 PDF</a>
+        <button class="mini-btn mini-btn--contact" type="button" data-modal-open="contactModal">
+          <svg class="ico" aria-hidden="true"><use href="#i-notebook"></use></svg>
+          <span>联系我</span><kbd>N</kbd>
+        </button>
+      </div>
+    </header>
+
+    <div class="hud-grid">
+      <!-- LEFT HUD: minimap + room index + main quest -->
+      <aside class="col-left" aria-label="简历地图与当前任务">
+        <section class="panel map-panel">
+          <div class="panel__head">
+            <span>校园 / 简历地图</span>
+            <span class="panel__code">地图 01</span>
+          </div>
+          <div class="minimap">
+            <svg viewBox="0 0 220 112" preserveAspectRatio="none" shape-rendering="crispEdges" aria-hidden="true">
+              <rect width="220" height="112" fill="#e3f2f5"></rect>
+              <g fill="#cbe7ed">
+                <rect x="8" y="8" width="60" height="38"></rect>
+                <rect x="76" y="8" width="58" height="38"></rect>
+                <rect x="142" y="8" width="70" height="38"></rect>
+                <rect x="8" y="56" width="60" height="48"></rect>
+                <rect x="76" y="56" width="58" height="48"></rect>
+                <rect x="142" y="56" width="70" height="48"></rect>
+              </g>
+              <g fill="#b6dce5">
+                <rect x="14" y="14" width="20" height="4"></rect>
+                <rect x="14" y="22" width="12" height="4"></rect>
+                <rect x="40" y="14" width="22" height="4"></rect>
+                <rect x="40" y="22" width="14" height="4"></rect>
+                <rect x="82" y="14" width="26" height="4"></rect>
+                <rect x="82" y="22" width="16" height="4"></rect>
+                <rect x="114" y="14" width="14" height="4"></rect>
+                <rect x="148" y="14" width="24" height="4"></rect>
+                <rect x="148" y="22" width="14" height="4"></rect>
+                <rect x="180" y="14" width="26" height="4"></rect>
+                <rect x="180" y="22" width="18" height="4"></rect>
+                <rect x="14" y="64" width="18" height="4"></rect>
+                <rect x="14" y="72" width="28" height="4"></rect>
+                <rect x="82" y="64" width="22" height="4"></rect>
+                <rect x="82" y="72" width="14" height="4"></rect>
+                <rect x="112" y="64" width="16" height="4"></rect>
+                <rect x="148" y="64" width="24" height="4"></rect>
+                <rect x="148" y="72" width="16" height="4"></rect>
+                <rect x="180" y="64" width="24" height="4"></rect>
+                <rect x="180" y="72" width="14" height="4"></rect>
+              </g>
+              <g fill="#f7fcfd">
+                <rect x="0" y="46" width="220" height="10"></rect>
+                <rect x="68" y="0" width="8" height="112"></rect>
+                <rect x="134" y="0" width="8" height="112"></rect>
+              </g>
+              <g fill="#a9d4de">
+                <rect x="6" y="50" width="10" height="2"></rect><rect x="24" y="50" width="10" height="2"></rect>
+                <rect x="42" y="50" width="10" height="2"></rect><rect x="60" y="50" width="6" height="2"></rect>
+                <rect x="78" y="50" width="10" height="2"></rect><rect x="96" y="50" width="10" height="2"></rect>
+                <rect x="114" y="50" width="10" height="2"></rect><rect x="132" y="50" width="6" height="2"></rect>
+                <rect x="144" y="50" width="10" height="2"></rect><rect x="162" y="50" width="10" height="2"></rect>
+                <rect x="180" y="50" width="10" height="2"></rect><rect x="198" y="50" width="10" height="2"></rect>
+                <rect x="71" y="6" width="2" height="10"></rect><rect x="71" y="24" width="2" height="10"></rect>
+                <rect x="71" y="42" width="2" height="6"></rect><rect x="71" y="58" width="2" height="10"></rect>
+                <rect x="71" y="76" width="2" height="10"></rect><rect x="71" y="94" width="2" height="10"></rect>
+                <rect x="137" y="6" width="2" height="10"></rect><rect x="137" y="24" width="2" height="10"></rect>
+                <rect x="137" y="42" width="2" height="6"></rect><rect x="137" y="58" width="2" height="10"></rect>
+                <rect x="137" y="76" width="2" height="10"></rect><rect x="137" y="94" width="2" height="10"></rect>
+              </g>
+              <g fill="#7dbfa6">
+                <rect x="52" y="34" width="5" height="5"></rect><rect x="60" y="30" width="4" height="4"></rect>
+                <rect x="120" y="34" width="5" height="5"></rect><rect x="150" y="32" width="5" height="5"></rect>
+                <rect x="196" y="84" width="6" height="6"></rect><rect x="18" y="86" width="6" height="6"></rect>
+              </g>
+              <g fill="#c8860c" opacity=".75">
+                <rect x="34" y="34" width="2" height="2"></rect><rect x="100" y="32" width="2" height="2"></rect>
+                <rect x="168" y="34" width="2" height="2"></rect><rect x="60" y="84" width="2" height="2"></rect>
+                <rect x="118" y="86" width="2" height="2"></rect><rect x="164" y="86" width="2" height="2"></rect>
+              </g>
+            </svg>
+            <button class="map-pin" type="button" data-go="education" style="--x:17.3%;--y:24.1%" aria-label="Room 01: Education">01</button>
+            <button class="map-pin" type="button" data-go="research" style="--x:47.7%;--y:24.1%" aria-label="Room 02: Research">02</button>
+            <button class="map-pin" type="button" data-go="work" style="--x:80.5%;--y:24.1%" aria-label="Room 03: Work Experience">03</button>
+            <button class="map-pin" type="button" data-go="portfolio" style="--x:32.0%;--y:71.4%" aria-label="Room 04: Portfolio">04</button>
+            <button class="map-pin" type="button" data-go="competition" style="--x:16.4%;--y:71.4%" aria-label="Room 05: Competition">05</button>
+            <button class="map-pin" type="button" data-go="quests" style="--x:47.3%;--y:71.4%" aria-label="Room 06: Extracurricular">06</button>
+            <button class="map-pin" type="button" data-go="skills" style="--x:80.5%;--y:71.4%" aria-label="Room 07: Skills">07</button>
+
+          </div>
+          <nav class="room-list" aria-label="Resume sections">
+            <button class="room-item" type="button" data-go="education">
+              <span class="room-item__num">01</span>
+              <svg class="ico" aria-hidden="true"><use href="#i-edu"/></svg>
+              <span class="room-item__name">教育<small>教学楼</small></span>
+              <svg class="ico room-item__tick" aria-hidden="true"><use href="#i-check"/></svg>
+            </button>
+            <button class="room-item" type="button" data-go="research">
+              <span class="room-item__num">02</span>
+              <svg class="ico" aria-hidden="true"><use href="#i-research"/></svg>
+              <span class="room-item__name">研究<small>研究实验室</small></span>
+              <svg class="ico room-item__tick" aria-hidden="true"><use href="#i-check"/></svg>
+            </button>
+            <button class="room-item" type="button" data-go="work">
+              <span class="room-item__num">03</span>
+              <svg class="ico" aria-hidden="true"><use href="#i-work"/></svg>
+              <span class="room-item__name">实习经历<small>实习经历</small></span>
+              <svg class="ico room-item__tick" aria-hidden="true"><use href="#i-check"/></svg>
+            </button>
+            <button class="room-item" type="button" data-go="portfolio">
+              <span class="room-item__num">04</span>
+              <svg class="ico" aria-hidden="true"><use href="#i-flag"/></svg>
+              <span class="room-item__name">作品集<small>作品集</small></span>
+              <svg class="ico room-item__tick" aria-hidden="true"><use href="#i-check"/></svg>
+            </button>
+            <button class="room-item" type="button" data-go="competition">
+              <span class="room-item__num">05</span>
+              <svg class="ico" aria-hidden="true"><use href="#i-trophy"/></svg>
+              <span class="room-item__name">竞赛<small>竞赛角斗场</small></span>
+              <svg class="ico room-item__tick" aria-hidden="true"><use href="#i-check"/></svg>
+            </button>
+            <button class="room-item" type="button" data-go="quests">
+              <span class="room-item__num">06</span>
+              <svg class="ico" aria-hidden="true"><use href="#i-quests"/></svg>
+              <span class="room-item__name">课外活动<small>支线任务</small></span>
+              <svg class="ico room-item__tick" aria-hidden="true"><use href="#i-check"/></svg>
+            </button>
+            <button class="room-item" type="button" data-go="skills">
+              <span class="room-item__num">07</span>
+              <svg class="ico" aria-hidden="true"><use href="#i-skills"/></svg>
+              <span class="room-item__name">技能卡册<small>装备栏</small></span>
+              <svg class="ico room-item__tick" aria-hidden="true"><use href="#i-check"/></svg>
+            </button>
+          </nav>
+        </section>
+
+        <section class="panel quest-panel">
+          <div class="panel__head">
+            <span>主线任务 / MAIN QUEST</span>
+            <span class="panel__code js-room-frac">01 / 07</span>
+          </div>
+          <div class="quest-body">
+            <div class="quest-top">
+              <span class="quest-index js-quest-index">01</span>
+              <span class="quest-status"><i></i>当前房间</span>
+            </div>
+            <h2 class="quest-title js-quest-title">学术基地</h2>
+            <p class="quest-objective js-quest-objective">探索学术起点：香港大学市场营销硕士与同济大学广播电视编导本科。</p>
+            <div class="quest-progress">
+              <div class="quest-progress__row"><span>已探索</span><strong><span class="js-explored-count">1</span> / <span class="js-explored-total">6</span></strong></div>
+              <div class="bar"><i class="js-explored-bar" style="width: 16.6667%;"></i></div>
+            </div>
+            <div class="quest-meta">
+              <span class="quest-clock"><svg class="ico" aria-hidden="true"><use href="#i-clock"></use></svg> 香港 <b id="hkClock">16:56:57</b></span>
+              <span class="quest-keys"><kbd>←</kbd><kbd>→</kbd> 移动</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel key-panel" aria-label="Keyboard controls">
+          <div class="panel__head">
+            <span>操作 / CONTROLS</span>
+            <span class="panel__code">按键</span>
+          </div>
+          <div class="key-grid">
+            <span><kbd>1</kbd><kbd>–</kbd><kbd>6</kbd> 房间</span>
+            <span><kbd>←</kbd><kbd>→</kbd> 移动</span>
+            <span><kbd>N</kbd> 联系方式</span>
+            <span><kbd>ESC</kbd> 关闭</span>
+          </div>
+        </section>
+      </aside>
+
+      <!-- CENTER: resume rooms -->
+      <main class="col-center">
+        <div class="panel content-panel">
+
+          <!-- ================= ROOM 01 · EDUCATION ================= -->
+          <section class="room is-entering" data-room="education" data-accent="#8f5600" aria-labelledby="title-education">
+            <div class="room-bar">
+              <span><b>房间 01</b> / 07 · 教育经历</span>
+              <span class="room-bar__state"><i></i>任务进行中</span>
+            </div>
+            <div class="content-scroll">
+              <header class="room-head">
+                <div class="room-head__copy">
+                  <p class="room-eyebrow">学术基地 / 教学楼</p>
+                  <h1 class="room-title" id="title-education">教育</h1>
+                  <div class="head-tags">
+                    <span class="tag">2 个学位</span>
+                    <span class="tag">GPA 4.15 / 4 · 港大</span>
+                    <span class="tag">GPA 91 / 100 · 同济</span>
+                  </div>
+                </div>
+              </header>
+
+              <div class="mobile-stats" aria-label="关键信息">
+                <div class="mstat"><b>4.15<span>/4</span></b><small>港大 GPA</small></div>
+                <div class="mstat"><b>91<span>/100</span></b><small>同济 GPA</small></div>
+                <div class="mstat"><b>2024.10</b><small>KAGGLE · 竞赛</small></div>
+              </div>
+
+              <div class="room-body">
+                <article class="entry" style="--i:0">
+                  <div class="entry__head">
+                    <div>
+                      <h3 class="entry__title">香港大学</h3>
+                      <p class="entry__org">市场营销（量化营销）·理学硕士</p>
+                    </div>
+                    <span class="entry__date">2026.09 – 2027.06 · 预计</span>
+                  </div>
+                  <div class="entry__meta">
+                    <span class="pill pill--accent">市场营销硕士</span>
+                    <span class="pill pill--strong">GPA 4.15 / 4</span>
+                    <span class="loc"><svg class="ico" aria-hidden="true"><use href="#i-pin"></use></svg>中国香港</span>
+                  </div>
+                  <div class="entry__block">
+                    <span class="label">相关课程</span>
+                    <div class="chips">
+                      <span class="chip">数字营销 <b>A</b></span>
+                      <span class="chip">营销管理 <b>A+</b></span>
+                      <span class="chip">营销量化基础</span>
+                      <span class="chip">品牌策略</span>
+                      <span class="chip">AI、算法与在线市场</span>
+                    </div>
+                  </div>
+                  <div class="callout callout--gold">
+                    <svg class="ico callout__icon" aria-hidden="true"><use href="#i-star"></use></svg>
+                    <div>
+                      <span class="callout__label">其他 Offer</span>
+                      <p>剑桥大学数字人文、香港科技大学市场营销、UCL 社会学与数据科学等</p>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="entry" style="--i:1">
+                  <div class="entry__head">
+                    <div>
+                      <h3 class="entry__title">同济大学 <span class="entry__tag">985 工程</span></h3>
+                      <p class="entry__org">广播电视编导·本科</p>
+                    </div>
+                    <span class="entry__date">2022.09 – 2026.06</span>
+                  </div>
+                  <div class="entry__meta">
+                    <span class="pill pill--accent">广播电视编导</span>
+                    <span class="pill pill--strong">GPA 91 / 100</span>
+                    <span class="loc"><svg class="ico" aria-hidden="true"><use href="#i-pin"></use></svg>中国 · 上海</span>
+                  </div>
+                  <div class="entry__block">
+                    <span class="label">主修课程</span>
+                    <div class="chips">
+                      <span class="chip">计算图文设计</span>
+                      <span class="chip">传播学原理</span>
+                      <span class="chip">影视编剧</span>
+                      <span class="chip">管理学概论</span>
+                      <span class="chip">数据挖掘</span>
+                      <span class="chip">Python 程序设计</span>
+                      <span class="chip">高等数学</span>
+                    </div>
+                  </div>
+                  <div class="callout callout--green">
+                    <svg class="ico callout__icon" aria-hidden="true"><use href="#i-trophy"></use></svg>
+                    <div>
+                      <span class="callout__label">所获奖项</span>
+                      <p>同济大学优秀本科生奖学金（连续3年）；2024中国品牌大赛品牌吉祥物设计赛道一等奖；2023全国高校大学生传播设计创意大赛优秀设计奖；2025大学生广告艺术大赛上海赛区三等奖</p>
+                    </div>
+                  </div>
+                </article>
+              </div>
+
+              <footer class="room-foot">
+                <button class="nav-btn js-prev" type="button" data-go="skills">
+                  <svg class="ico" aria-hidden="true"><use href="#i-left"></use></svg>
+                  <span><small>上一房间</small><b>技能卡册</b></span>
+                </button>
+                <span class="room-foot__mid">房间 01 / 07</span>
+                <button class="nav-btn nav-btn--next js-next" type="button" data-go="research">
+                  <span><small>下一房间</small><b>研究</b></span>
+                  <svg class="ico" aria-hidden="true"><use href="#i-right"></use></svg>
+                </button>
+              </footer>
+            </div>
+          </section>
+
+          <!-- ================= ROOM 02 · RESEARCH ================= -->
+          <section class="room" data-room="research" data-accent="#0a5f8a" aria-labelledby="title-research" hidden="">
+            <div class="room-bar">
+              <span><b>房间 02</b> / 07 · 研究探索</span>
+              <span class="room-bar__state"><i></i>任务进行中</span>
+            </div>
+            <div class="content-scroll">
+              <header class="room-head">
+                <div class="room-head__copy">
+                  <p class="room-eyebrow">研究实验室</p>
+                  <h1 class="room-title" id="title-research">研究</h1>
+                  <div class="head-tags">
+                    <span class="tag">CSSCI · 投稿中</span>
+                    <span class="tag">2 个研究项目</span>
+                    <span class="tag">剑桥社会数据学校</span>
+                  </div>
+                </div>
+              </header>
+
+              <div class="mobile-stats" aria-label="关键信息">
+                <div class="mstat"><b>4.15<span>/4</span></b><small>港大 GPA</small></div>
+                <div class="mstat"><b>91<span>/100</span></b><small>同济 GPA</small></div>
+                <div class="mstat"><b>2024.10</b><small>KAGGLE · 竞赛</small></div>
+              </div>
+
+              <div class="room-body">
+                <article class="entry" style="--i:0">
+                  <div class="entry__head">
+                    <div>
+                      <h3 class="entry__title">网络话题共振模式及其对热度的影响 <span class="entry__tag">论文</span></h3>
+                      <p class="entry__org">徐昕、何嘉琪 · 第二作者 · 投稿中</p>
+                    </div>
+                    <span class="entry__date">投稿中</span>
+                  </div>
+                  <div class="callout callout--info">
+                    <svg class="ico callout__icon" aria-hidden="true"><use href="#i-research"></use></svg>
+                    <div>
+                      <span class="callout__label">论文 · 会议 · 奖项</span>
+                      <p>投稿于《东北大学学报（社会科学版）》[CSSCI] · 在第 9 届网络空间治理与媒体法治建设论坛及「何微新闻奖」学术论坛报告 · 获研究生组二等奖</p>
+                    </div>
+                  </div>
+                  <ul class="bullets">
+                    <li>运用聚类分析、小波分析与结构化网络建模（核心—边缘、PageRank、凝聚子群识别），并结合 t 检验、Pearson 相关与方差分析考察话题动态。</li>
+                    <li>发现话题共振模式相似度与内容热度显著负相关，揭示信息扩散中的「底部趋同」效应。</li>
+                    <li>负责论文的理论框架、实证验证与学术写作。</li>
+                  </ul>
+                </article>
+
+                <article class="entry" style="--i:1">
+                  <div class="entry__head">
+                    <div>
+                      <h3 class="entry__title">研究助理 <span class="entry__sub">（周期性与话题演化）</span></h3>
+                      <p class="entry__org">指导教师：徐昕教授 · 同济大学 · 中国上海</p>
+                    </div>
+                    <span class="entry__date">2024 – 2026</span>
+                  </div>
+                  <ul class="bullets">
+                    <li>系统梳理话题周期性、共振动力学与跨话题触发的文献，整理变量定义、实证框架与核心结论，支撑研究设计与论文写作。</li>
+                    <li>用 Python（pandas、numpy）搭建可复现的数据清洗与预处理流程，处理时间序列与研究数据集的去重、缺失值、异常值、变量标准化与时间对齐。</li>
+                    <li>完成描述统计、分布检验、回归分析与稳健性检验，产出可直接用于论文的表格与可视化，支持多轮修改。</li>
+                  </ul>
+                </article>
+
+                <article class="entry" style="--i:2">
+                  <div class="entry__head">
+                    <div>
+                      <h3 class="entry__title">谁在杀死内伊湖？</h3>
+                      <p class="entry__org">剑桥社会数据学校小组项目 · 线上</p>
+                    </div>
+                    <span class="entry__date">2025.06 – 2025.07</span>
+                  </div>
+                  <ul class="bullets">
+                    <li>通过分析藻华、鱼类衰减与鸟类死亡，结合畜牧业扩张与潜在污水排放，研究内伊湖生态危机。</li>
+                    <li>使用 Google Earth Pro、EarthIndex 与历史卫星影像识别大型养殖场，追踪 1970 年代以来农场分布的空间变化。</li>
+                    <li>基于 50 年农业数据，用线性回归与增长率比较评估「Going for Growth」政策，发现其仅带来有限影响，并未根本加速畜牧业长期增长。</li>
+                    <li>结合空间制图与农业数据识别牛群集中度和潜在污染风险，并与 Watershed Investigations 合作完成可视化分析。</li>
+                  </ul>
+                </article>
+              </div>
+
+              <footer class="room-foot">
+                <button class="nav-btn js-prev" type="button" data-go="education">
+                  <svg class="ico" aria-hidden="true"><use href="#i-left"></use></svg>
+                  <span><small>上一房间</small><b>教育</b></span>
+                </button>
+                <span class="room-foot__mid">房间 02 / 07</span>
+                <button class="nav-btn nav-btn--next js-next" type="button" data-go="work">
+                  <span><small>下一房间</small><b>实习经历</b></span>
+                  <svg class="ico" aria-hidden="true"><use href="#i-right"></use></svg>
+                </button>
+              </footer>
+            </div>
+          </section>
+
+          <!-- ================= ROOM 03 · WORK EXPERIENCE ================= -->
+          <section class="room" data-room="work" data-accent="#5138b8" aria-labelledby="title-work" hidden="">
+            <div class="room-bar">
+              <span><b>房间 03</b> / 07 · 实习经历</span>
+              <span class="room-bar__state"><i></i>任务进行中</span>
+            </div>
+            <div class="content-scroll">
+              <header class="room-head">
+                <div class="room-head__copy">
+                  <p class="room-eyebrow">实习经历 / WORK</p>
+                  <h1 class="room-title room-title--sm" id="title-work">实习经历</h1>
+                  <div class="head-tags">
+                    <span class="tag">4 段实习</span>
+                    <span class="tag">30+ 投放优化方案</span>
+                    <span class="tag">6 个 AI 工具</span>
+                  </div>
+                </div>
+              </header>
+
+              <div class="mobile-stats" aria-label="关键信息">
+                <div class="mstat"><b>4.15<span>/4</span></b><small>港大 GPA</small></div>
+                <div class="mstat"><b>91<span>/100</span></b><small>同济 GPA</small></div>
+                <div class="mstat"><b>2024.10</b><small>KAGGLE · 竞赛</small></div>
+              </div>
+
+              <div class="room-body">
+                <article class="entry" style="--i:0">
+                  <div class="entry__head">
+                    <div class="has-logo">
+                      <img class="entry__logo" src="assets/logos/logo-kuaishou.png" alt="快手 Logo">
+                      <h3 class="entry__title">快手</h3>
+                      <p class="entry__org">小游戏&amp;短剧网赚行业·海外商业化运营（CST）实习生</p>
+                    </div>
+                    <span class="entry__date">2026.04 – 2026.07</span>
+                  </div>
+                  <div class="entry__meta">
+                    <span class="pill pill--accent">广告投放&amp;行业运营&amp;客户运营</span>
+                    <span class="pill">出海国家：巴西、印度尼西亚</span>
+                    <span class="loc"><svg class="ico" aria-hidden="true"><use href="#i-pin"></use></svg>中国 · 北京</span>
+                  </div>
+                  <ul class="bullets">
+                    <li><strong class="kw">广告账户检测与投放问题发现：</strong>精准定位账户不起量、掉量、转化成本高等问题，结合客户业态输出定制化投放优化方案，涵盖调价、人群定向、素材、投放版位多维调优。累计落地30+优化方案，成功盘活多组低效、掉量账户。</li>
+                    <li><strong class="kw">账户扶持、保底消耗与打折策略：</strong>为特定账户配置Bonus流量扶持与保底消耗方案，帮助20+新户平稳度过冷启动阶段、低耗账户恢复日常跑量；结合客户预算与ROI目标制定差异化打折策略，有效提升某账户消耗增加40%。</li>
+                    <li><strong class="kw">行业指南撰写：</strong>提炼大盘热门素材及热门游戏玩法，指导低消耗客户提升素材质量；对行业客户投放效果进行分析。</li>
+                    <li><strong class="kw">AI商业化运营Skill开发：</strong>随团队开发行业指南AI、掉量原因定位等Skill；针对运营工作痛点，独立开发6个AI Skill工具，实现掉量分析、拒审提醒、扶持分配等功能，累计被3个工作组使用，日均节省2小时人力；拒审提醒工具帮助挽回客户消耗20%。</li>
+                  </ul>
+                </article>
+
+                <article class="entry" style="--i:1">
+                  <div class="entry__head">
+                    <div class="has-logo">
+                      <img class="entry__logo" src="assets/logos/logo-trip.png" alt="Trip.com Logo">
+                      <h3 class="entry__title">携程（Trip.com）</h3>
+                      <p class="entry__org">整合营销实习生</p>
+                    </div>
+                    <span class="entry__date">2025.09 – 2025.12</span>
+                  </div>
+                  <div class="entry__meta">
+                    <span class="pill pill--accent">海外达人营销&amp;社媒运营</span>
+                    <span class="pill">AI达人审稿+文案合规工作流开发</span>
+                    <span class="loc"><svg class="ico" aria-hidden="true"><use href="#i-pin"></use></svg>出海国家/地区：英国、西班牙、意大利、中国香港</span>
+                  </div>
+                  <ul class="bullets">
+                    <li><strong class="kw">海外社媒运营：</strong>负责Trip.com火车票业务全球社媒账号（TikTok / Instagram / X / YouTube / WhatsApp / 小红书）全链路运营，策划创意营销活动（抽奖、指定线路超低价），累计带动内容曝光3000万+，提升海外品牌声量与用户触达。</li>
+                    <li><strong class="kw">达人营销与投流：</strong>完成英、意、西、港、中国大陆等国家地区6000+ KOC审核；联合代理商完成200+ 海外达人Brief对接与内容统筹，整体带动曝光300万+，完善海外内容供给体系；对效果好的达人作品进行流量投放，提升曝光。</li>
+                    <li><strong class="kw">数据分析与策略复盘：</strong>通过ArtNova及内部平台完成多平台效果监控与数据复盘10+次，反哺内容策略迭代和达人策略迭代。</li>
+                    <li><strong class="kw">AI工作流开发与效率提升：</strong>开发5个工作流，撰写5个SOP并仍在使用：利用ChatGPT原创开发小语种达人审稿工作流、创意文案视频生产工作流，帮助提效100%；开发稿件合规工作流和法律风险点检查文档，降低稿件退回率。</li>
+                  </ul>
+                </article>
+
+                <article class="entry" style="--i:2">
+                  <div class="entry__head">
+                    <div class="has-logo">
+                      <img class="entry__logo" src="assets/logos/logo-katespade.png" alt="kate spade new york Logo">
+                      <h3 class="entry__title">Kate Spade 中国（Tapestry（原 Coach）集团）</h3>
+                      <p class="entry__org">市场营销实习生 · 活动策划与执行</p>
+                    </div>
+                    <span class="entry__date">2025.02 – 2025.04</span>
+                  </div>
+                  <div class="entry__meta">
+                    <span class="pill pill--accent">活动策划与执行</span>
+                    <span class="loc"><svg class="ico" aria-hidden="true"><use href="#i-pin"></use></svg>中国 · 上海</span>
+                  </div>
+                  <ul class="bullets">
+                    <li><strong class="kw">活动策划与执行：</strong>落地1场新店开业活动与10余场门店活动，并与比斯特、久光百货等20多家商场合作跟进10场门店活动全流程，确保活动执行完成率100%；调研活动形式与奖励机制，提出3种新型活动方案，设计5类礼赠品。</li>
+                    <li><strong class="kw">数据分析：</strong>整理和对比历年节庆日活动数据，拟定零售门店拉新KPI、GWP发放量，测算预计活动人数与实际活动人数误差在5%内，帮助拉新同比提升25%；通过社交媒体检索和往届数据，分析协助新活动的选品。</li>
+                  </ul>
+                </article>
+
+                <article class="entry" style="--i:3">
+                  <div class="entry__head">
+                    <div class="has-logo">
+                      <img class="entry__logo" src="assets/logos/logo-dominos.png" alt="达美乐比萨 Logo">
+                      <h3 class="entry__title">达美乐中国</h3>
+                      <p class="entry__org">市场营销实习生</p>
+                    </div>
+                    <span class="entry__date">2024.07 – 2024.09</span>
+                  </div>
+                  <div class="entry__meta">
+                    <span class="pill pill--accent">竞品分析&amp;海报设计&amp;文案撰写&amp;数据分析</span>
+                    <span class="loc"><svg class="ico" aria-hidden="true"><use href="#i-pin"></use></svg>中国 · 上海</span>
+                  </div>
+                  <ul class="bullets">
+                    <li><strong class="kw">竞品活动整理与行业分析：</strong>长期跟踪与深入研究竞争公司的新品推出、活动形式、折扣力度、联名品类、宣传形式，每周撰写当周竞品分析报告发送至公司全体员工邮箱，为公司制定市场策略提供内容与数据支持。</li>
+                    <li><strong class="kw">新品上市与大促活动支持：</strong>①海报延展与设计：延展凯蒂猫联名、买一送一等系列海报周边，设计夜宵窗贴和国庆促销海报，覆盖10+宣传渠道；②工作流编程与优化：发现数据收集流程中的效率瓶颈，通过Excel宏编程和样表模板制定优化POP收量表格，帮助数据收集效率提升约200%；③文案撰写：撰写咖啡系列Slogan「Fresh brewed for you」。</li>
+                    <li><strong class="kw">数据分析：</strong>整理活动数据，计算折扣率、SR%、AWTC等；运用Python建模，预测国庆SR%及套餐售卖量。</li>
+                  </ul>
+                </article>
+              </div>
+
+          <footer class="room-foot">
+                <button class="nav-btn js-prev" type="button" data-go="research">
+                  <svg class="ico" aria-hidden="true"><use href="#i-left"></use></svg>
+                  <span><small>上一房间</small><b>研究</b></span>
+                </button>
+                <span class="room-foot__mid">房间 03 / 07</span>
+                <button class="nav-btn nav-btn--next js-next" type="button" data-go="portfolio">
+                  <span><small>下一房间</small><b>作品集</b></span>
+                  <svg class="ico" aria-hidden="true"><use href="#i-right"></use></svg>
+                </button>
+              </footer>
+            </div>
+          </section>
+
+          <!-- ================= ROOM 04 · PORTFOLIO ================= -->
+          <section class="room" data-room="portfolio" data-accent="#0a7f6a" aria-labelledby="title-portfolio" hidden>
+            <div class="room-bar">
+              <span><b>房间 04</b> / 07 · 作品集</span>
+              <span class="room-bar__state"><i></i>任务进行中</span>
+            </div>
+            <div class="content-scroll">
+              <header class="room-head">
+                <div class="room-head__copy">
+                  <p class="room-eyebrow">PORTFOLIO / 作品集</p>
+                  <h1 class="room-title room-title--sm" id="title-portfolio">作品集</h1>
+                </div>
+              </header>
+              <div class="room-body">
+<section class="portfolio" id="portfolio" aria-label="实习作品集">
+<section class="portfolio__group" data-company="trip">
+            <div class="portfolio__group-head">
+              <img class="portfolio__logo" src="assets/logos/logo-trip.png" alt="Trip.com logo">
+              <div>
+                <h3>携程 · 社媒内容与活动视觉</h3>
+              </div>
+            </div>
+            <div class="portfolio__grid">
+              <figure class="portfolio__item">
+                <a href="assets/portfolio/trip-social.jpg" target="_blank" rel="noopener" aria-label="Open image: 圣诞市集 TOP 5 图文"><img src="assets/portfolio/trip-social.jpg" alt="圣诞市集 TOP 5 图文" loading="lazy"></a>
+                <figcaption>圣诞市集 TOP 5 图文</figcaption>
+              </figure>
+              <figure class="portfolio__item">
+                <a href="assets/portfolio/trip-social3.jpg" target="_blank" rel="noopener" aria-label="Open image: 黑五 8% 折扣主视觉"><img src="assets/portfolio/trip-social3.jpg" alt="黑五 8% 折扣主视觉" loading="lazy"></a>
+                <figcaption>黑五 8% 折扣主视觉</figcaption>
+              </figure>
+              <figure class="portfolio__item">
+                <a href="assets/portfolio/trip-social5.jpg" target="_blank" rel="noopener" aria-label="Open image: 黑五抽奖 · £10 火车券"><img src="assets/portfolio/trip-social5.jpg" alt="黑五抽奖 · £10 火车券" loading="lazy"></a>
+                <figcaption>黑五抽奖 · £10 火车券</figcaption>
+              </figure>
+              <figure class="portfolio__item">
+                <a href="assets/portfolio/trip-social6.jpg" target="_blank" rel="noopener" aria-label="Open image: £5 起线路周更新"><img src="assets/portfolio/trip-social6.jpg" alt="£5 起线路周更新" loading="lazy"></a>
+                <figcaption>£5 起线路周更新</figcaption>
+              </figure>
+              <figure class="portfolio__item portfolio__item--video">
+                <video src="assets/portfolio/trip-social-video.mp4" poster="assets/portfolio/trip-social3.jpg" controls preload="metadata" playsinline></video>
+                <figcaption>社媒短视频 · 火车出行促销</figcaption>
+              </figure>
+            </div>
+          </section>
+          <section class="portfolio__group" data-company="dominos">
+            <div class="portfolio__group-head">
+              <img class="portfolio__logo" src="assets/logos/logo-dominos.png" alt="Domino's Pizza logo">
+              <div>
+                <h3>达美乐 · 活动海报延展与门店物料</h3>
+              </div>
+            </div>
+            <div class="portfolio__grid">
+              <figure class="portfolio__item">
+                <a href="assets/portfolio/domino-volcano-1.webp" target="_blank" rel="noopener" aria-label="Open image: 火山来袭 · 主视觉海报"><img src="assets/portfolio/domino-volcano-1.webp" alt="火山来袭 · 主视觉海报" loading="lazy"></a>
+                <figcaption>火山来袭 · 主视觉海报</figcaption>
+              </figure>
+              <figure class="portfolio__item">
+                <a href="assets/portfolio/domino-volcano-2.webp" target="_blank" rel="noopener" aria-label="Open image: 火山披萨 · 门店陈列延展"><img src="assets/portfolio/domino-volcano-2.webp" alt="火山披萨 · 门店陈列延展" loading="lazy"></a>
+                <figcaption>火山披萨 · 门店陈列延展</figcaption>
+              </figure>
+              <figure class="portfolio__item">
+                <a href="assets/portfolio/domino-volcano-3.webp" target="_blank" rel="noopener" aria-label="Open image: 火山披萨 · 产品海报"><img src="assets/portfolio/domino-volcano-3.webp" alt="火山披萨 · 产品海报" loading="lazy"></a>
+                <figcaption>火山披萨 · 产品海报</figcaption>
+              </figure>
+              <figure class="portfolio__item">
+                <a href="assets/portfolio/domino-bogo-1.jpg" target="_blank" rel="noopener" aria-label="Open image: 买一送一 · 地铁灯箱"><img src="assets/portfolio/domino-bogo-1.jpg" alt="买一送一 · 地铁灯箱" loading="lazy"></a>
+                <figcaption>买一送一 · 地铁灯箱</figcaption>
+              </figure>
+              <figure class="portfolio__item">
+                <a href="assets/portfolio/domino-bogo-2.jpg" target="_blank" rel="noopener" aria-label="Open image: 买一送一 · 门店海报"><img src="assets/portfolio/domino-bogo-2.jpg" alt="买一送一 · 门店海报" loading="lazy"></a>
+                <figcaption>买一送一 · 门店海报</figcaption>
+              </figure>
+              <figure class="portfolio__item">
+                <a href="assets/portfolio/domino-hello-kitty.webp" target="_blank" rel="noopener" aria-label="Open image: Hello Kitty 联名钥匙扣盲盒"><img src="assets/portfolio/domino-hello-kitty.webp" alt="Hello Kitty 联名钥匙扣盲盒" loading="lazy"></a>
+                <figcaption>Hello Kitty 联名钥匙扣盲盒</figcaption>
+              </figure>
+            </div>
+          </section>
+          </section>
+              </div>
+              <footer class="room-foot">
+                <button class="nav-btn js-prev" type="button" data-go="work">
+                  <svg class="ico" aria-hidden="true"><use href="#i-left"/></svg>
+                  <span><small>上一房间</small><b>实习经历</b></span>
+                </button>
+                <span class="room-foot__mid">房间 04 / 07</span>
+                <button class="nav-btn nav-btn--next js-next" type="button" data-go="competition">
+                  <span><small>下一房间</small><b>竞赛</b></span>
+                  <svg class="ico" aria-hidden="true"><use href="#i-right"/></svg>
+                </button>
+              </footer>
+            </div>
+          </section>
+
+<section class="room" data-room="competition" data-accent="#b03a22" aria-labelledby="title-competition" hidden="">
+            <div class="room-bar">
+              <span><b>房间 05</b> / 07 · 竞赛</span>
+              <span class="room-bar__state"><i></i>任务进行中</span>
+            </div>
+            <div class="content-scroll">
+              <header class="room-head">
+                <div class="room-head__copy">
+                  <p class="room-eyebrow">Kaggle 竞技场 / 竞赛</p>
+                  <h1 class="room-title" id="title-competition">竞赛</h1>
+                  <div class="head-tags">
+                    <span class="tag">DOTA 2</span>
+                    <span class="tag">2024.10</span>
+                    <span class="tag">2 阶段建模</span>
+                  </div>
+                </div>
+              </header>
+
+              <div class="mobile-stats" aria-label="关键信息">
+                <div class="mstat"><b>4.15<span>/4</span></b><small>港大 GPA</small></div>
+                <div class="mstat"><b>91<span>/100</span></b><small>同济 GPA</small></div>
+                <div class="mstat"><b>2024.10</b><small>KAGGLE · 竞赛</small></div>
+              </div>
+
+              <div class="room-body">
+                <div class="stat-row stat-row--4" aria-label="竞赛结果">
+                  <div class="stat-card">
+                    <span class="stat-card__num">DOTA 2</span>
+                    <span class="stat-card__label">竞赛项目</span>
+                  </div>
+                  <div class="stat-card">
+                    <span class="stat-card__num">2024.10</span>
+                    <span class="stat-card__label">参赛时间</span>
+                  </div>
+                  <div class="stat-card">
+                    <span class="stat-card__num">2</span>
+                    <span class="stat-card__label">建模阶段</span>
+                  </div>
+                  <div class="stat-card">
+                    <span class="stat-card__num">KAGGLE</span>
+                    <span class="stat-card__label">平台</span>
+                  </div>
+                </div>
+
+                <article class="entry" style="--i:1">
+                  <div class="entry__head">
+                    <div>
+                      <h3 class="entry__title">Kaggle Dota 2 冠军预测竞赛</h3>
+                      <p class="entry__org">2024.10 – 2024.12</p>
+                    </div>
+                    <span class="entry__date">2024.10 – 2024.12</span>
+                  </div>
+                  <ul class="bullets">
+                    <li><strong class="kw">1.数据清洗与数据预处理：</strong>从网页下载数据，进行异常值检测、空值检测，并进行对应处理[对数变化（异常值偏右)、 上下阈值截断、缺失值填补]，根据随机森林和LightGBM 模型要求和数据特征做适配模型的数据。</li>
+                    <li><strong class="kw">2.特征工程：</strong>从原始数据里提取特征树结构，据特征的含义、类型和游戏体验结论，初步进行特征选择和初步特征组合，构建核心转化指标与对局状态多维特征，强化模型对动态场景的拟合与表征能力。</li>
+                  </ul>
+                </article>
+              </div>
+
+              <footer class="room-foot">
+                <button class="nav-btn js-prev" type="button" data-go="portfolio">
+                  <svg class="ico" aria-hidden="true"><use href="#i-left"></use></svg>
+                  <span><small>上一房间</small><b>作品集</b></span>
+                </button>
+                <span class="room-foot__mid">房间 05 / 07</span>
+                <button class="nav-btn nav-btn--next js-next" type="button" data-go="quests">
+                  <span><small>下一房间</small><b>课外活动</b></span>
+                  <svg class="ico" aria-hidden="true"><use href="#i-right"></use></svg>
+                </button>
+              </footer>
+            </div>
+          </section>
+
+          <!-- ================= ROOM 05 · EXTRACURRICULAR ================= -->
+          <section class="room" data-room="quests" data-accent="#a52a61" aria-labelledby="title-quests" hidden="">
+            <div class="room-bar">
+              <span><b>房间 06</b> / 07 · 课外活动</span>
+              <span class="room-bar__state"><i></i>任务进行中</span>
+            </div>
+            <div class="content-scroll">
+              <header class="room-head">
+                <div class="room-head__copy">
+                  <p class="room-eyebrow">支线任务 / SIDE QUESTS</p>
+                  <h1 class="room-title room-title--sm" id="title-quests">课外活动</h1>
+                  <div class="head-tags">
+                    <span class="tag">2 个支线任务</span>
+                    <span class="tag">200% 互动提升</span>
+                    <span class="tag">同济 × 剑桥</span>
+                  </div>
+                </div>
+              </header>
+
+              <div class="mobile-stats" aria-label="关键信息">
+                <div class="mstat"><b>4.15<span>/4</span></b><small>港大 GPA</small></div>
+                <div class="mstat"><b>91<span>/100</span></b><small>同济 GPA</small></div>
+                <div class="mstat"><b>2024.10</b><small>KAGGLE · 竞赛</small></div>
+              </div>
+
+              <div class="room-body">
+                <article class="entry" style="--i:0">
+                  <div class="entry__head">
+                    <div>
+                      <h3 class="entry__title">AI 驱动的艺术治疗人机交互</h3>
+                      <p class="entry__org">上海市大学生创新创业训练计划 · 中国上海</p>
+                    </div>
+                    <span class="entry__date">2025.01 – 至今</span>
+                  </div>
+                  <div class="entry__meta">
+                    <span class="pill pill--accent">AI × 艺术治疗</span>
+                    <span class="pill">人机交互</span>
+                  </div>
+                  <ul class="bullets">
+                    <li>开发基于 AI 的艺术治疗系统，融合情绪绘画、音乐与互动叙事，支持心理福祉。</li>
+                    <li>开展用户研究与社区工作坊，互动提升 200%，并产出获奖的 AI 生成疗愈作品。</li>
+                  </ul>
+                  <div class="callout callout--pink">
+                    <svg class="ico callout__icon" aria-hidden="true"><use href="#i-heart"></use></svg>
+                    <div>
+                      <span class="callout__label">任务奖励</span>
+                      <p><strong>+200%</strong> 互动提升 · 获奖 AI 疗愈作品 · 同济 × 剑桥暑期项目。</p>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="entry" style="--i:1">
+                  <div class="entry__head">
+                    <div>
+                      <h3 class="entry__title">同济—剑桥暑期项目 <span class="entry__sub">·「数智创新与 AI 未来」</span></h3>
+                      <p class="entry__org">同济大学 &amp; 剑桥大学制造研究所</p>
+                    </div>
+                    <span class="entry__date">2025.08</span>
+                  </div>
+                  <div class="entry__block">
+                    <span class="label">核心课程</span>
+                    <div class="chips">
+                      <span class="chip">AI 创新与产业转型</span>
+                      <span class="chip">数字化制造</span>
+                      <span class="chip">可持续产业生态</span>
+                      <span class="chip">跨文化交流</span>
+                    </div>
+                  </div>
+                  <ul class="bullets">
+                    <li>完成小组研究项目《从技术嵌入到生态重构：心理健康行业的 AI 转型策略》，负责论文写作与小组报告。</li>
+                  </ul>
+                </article>
+              </div>
+
+              <footer class="room-foot">
+                <button class="nav-btn js-prev" type="button" data-go="competition">
+                  <svg class="ico" aria-hidden="true"><use href="#i-left"></use></svg>
+                  <span><small>上一房间</small><b>竞赛</b></span>
+                </button>
+                <span class="room-foot__mid">房间 06 / 07</span>
+                <button class="nav-btn nav-btn--next js-next" type="button" data-go="skills">
+                  <span><small>下一房间</small><b>技能卡册</b></span>
+                  <svg class="ico" aria-hidden="true"><use href="#i-right"></use></svg>
+                </button>
+              </footer>
+            </div>
+          </section>
+
+          <!-- ================= ROOM 06 · SKILLS ================= -->
+          <section class="room" data-room="skills" data-accent="#0c6e4e" aria-label="Skills — collectible skill cards" hidden="">
+            <div class="room-bar">
+              <span><b>房间 07</b> / 07 · 技能卡册</span>
+              <span class="room-bar__state"><i></i>任务进行中</span>
+            </div>
+            <div class="content-scroll">
+              <div class="room-body">
+              <div class="deck" id="skillDeck">
+                <div class="card-grid">
+              <button class="skill-card" type="button" data-cat="language" data-card="chinese" aria-pressed="false" style="--c1:#e0a23a;--c2:#9a5a00">
+                <span class="skill-card__inner">
+                  <span class="skill-card__face skill-card__front">
+                    <span class="skill-card__top"><span class="skill-card__no">第 01 张</span><span class="skill-card__holo">正品认证</span></span>
+                    <span class="skill-card__art"><span class="skill-card__emblem">ZH</span></span>
+                    <span class="skill-card__name">中文</span>
+                    <span class="skill-card__sub">母语</span>
+                    <span class="skill-card__meter"><span class="pips" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="skill-card__lv">母语</span></span>
+                    <span class="skill-card__foot"><span class="skill-card__slot">语言</span><span class="skill-card__flip">翻面 <svg class="ico" aria-hidden="true"><use href="#i-flip"></use></svg></span></span>
+                  </span>
+                  <span class="skill-card__face skill-card__back">
+                    <span class="skill-card__backhead"><span class="skill-card__no">第 01 张 · 语言</span><span class="skill-card__name">中文</span></span>
+                    <span class="skill-card__about">母语水平——课程、论文与沪京港三地日常工作语言。</span>
+                    <span class="skill-card__used"><span class="skill-card__usedlabel">用于</span><span class="skill-card__tags"><i>全部板块</i></span></span>
+                    <span class="skill-card__backfoot">点击翻回 ↻</span>
+                  </span>
+                </span>
+              </button>
+              <button class="skill-card" type="button" data-cat="language" data-card="english" aria-pressed="false" style="--c1:#4aa8d8;--c2:#0a5f8a">
+                <span class="skill-card__inner">
+                  <span class="skill-card__face skill-card__front">
+                    <span class="skill-card__top"><span class="skill-card__no">第 02 张</span><span class="skill-card__holo">正品认证</span></span>
+                    <span class="skill-card__art"><span class="skill-card__emblem">EN</span></span>
+                    <span class="skill-card__name">英语</span>
+                    <span class="skill-card__sub">雅思（7.5）·大学英语六级</span>
+                    <span class="skill-card__meter"><span class="pips" aria-hidden="true"><i></i><i></i><i></i><i></i><i class="is-off"></i></span><span class="skill-card__lv">流利</span></span>
+                    <span class="skill-card__foot"><span class="skill-card__slot">语言</span><span class="skill-card__flip">翻面 <svg class="ico" aria-hidden="true"><use href="#i-flip"></use></svg></span></span>
+                  </span>
+                  <span class="skill-card__face skill-card__back">
+                    <span class="skill-card__backhead"><span class="skill-card__no">第 02 张 · 语言</span><span class="skill-card__name">英语</span></span>
+                    <span class="skill-card__about">雅思（7.5）·大学英语六级</span>
+                    <span class="skill-card__used"><span class="skill-card__usedlabel">用于</span><span class="skill-card__tags"><i>研究</i><i>剑桥项目</i><i>实习</i></span></span>
+                    <span class="skill-card__backfoot">点击翻回 ↻</span>
+                  </span>
+                </span>
+              </button>
+              <button class="skill-card" type="button" data-cat="language" data-card="korean" aria-pressed="false" style="--c1:#e07ab0;--c2:#a52a61">
+                <span class="skill-card__inner">
+                  <span class="skill-card__face skill-card__front">
+                    <span class="skill-card__top"><span class="skill-card__no">第 03 张</span><span class="skill-card__holo">正品认证</span></span>
+                    <span class="skill-card__art"><span class="skill-card__emblem">KO</span></span>
+                    <span class="skill-card__name">韩语</span>
+                    <span class="skill-card__sub">TOPIK 二级水平</span>
+                    <span class="skill-card__meter"><span class="pips" aria-hidden="true"><i></i><i></i><i></i><i class="is-off"></i><i class="is-off"></i></span><span class="skill-card__lv">中级</span></span>
+                    <span class="skill-card__foot"><span class="skill-card__slot">语言</span><span class="skill-card__flip">翻面 <svg class="ico" aria-hidden="true"><use href="#i-flip"></use></svg></span></span>
+                  </span>
+                  <span class="skill-card__face skill-card__back">
+                    <span class="skill-card__backhead"><span class="skill-card__no">第 03 张 · 语言</span><span class="skill-card__name">韩语</span></span>
+                    <span class="skill-card__about">韩语（TOPIK 二级水平）</span>
+                    <span class="skill-card__used"><span class="skill-card__usedlabel">用于</span><span class="skill-card__tags"><i>语言能力</i></span></span>
+                    <span class="skill-card__backfoot">点击翻回 ↻</span>
+                  </span>
+                </span>
+              </button>
+              <button class="skill-card" type="button" data-cat="data" data-card="python" aria-pressed="false" style="--c1:#3f9fd0;--c2:#0a5f8a">
+                <span class="skill-card__inner">
+                  <span class="skill-card__face skill-card__front">
+                    <span class="skill-card__top"><span class="skill-card__no">第 04 张</span><span class="skill-card__holo">正品认证</span></span>
+                    <span class="skill-card__art"><span class="skill-card__emblem">Py</span></span>
+                    <span class="skill-card__name">Python</span>
+                    <span class="skill-card__sub">pandas · numpy</span>
+                    <span class="skill-card__meter"><span class="pips" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="skill-card__lv">进阶</span></span>
+                    <span class="skill-card__foot"><span class="skill-card__slot">工具</span><span class="skill-card__flip">翻面 <svg class="ico" aria-hidden="true"><use href="#i-flip"></use></svg></span></span>
+                  </span>
+                  <span class="skill-card__face skill-card__back">
+                    <span class="skill-card__backhead"><span class="skill-card__no">第 04 张 · 数据与代码</span><span class="skill-card__name">Python</span></span>
+                    <span class="skill-card__about">用于研究数据清洗、时间序列准备与回归建模；Kaggle 特征工程提升模型表现。</span>
+                    <span class="skill-card__used"><span class="skill-card__usedlabel">用于</span><span class="skill-card__tags"><i>研究</i><i>竞赛</i><i>达美乐实习</i></span></span>
+                    <span class="skill-card__backfoot">点击翻回 ↻</span>
+                  </span>
+                </span>
+              </button>
+              <button class="skill-card" type="button" data-cat="data" data-card="spss" aria-pressed="false" style="--c1:#3fb58a;--c2:#0c6e4e">
+                <span class="skill-card__inner">
+                  <span class="skill-card__face skill-card__front">
+                    <span class="skill-card__top"><span class="skill-card__no">第 05 张</span><span class="skill-card__holo">正品认证</span></span>
+                    <span class="skill-card__art"><span class="skill-card__emblem">SP</span></span>
+                    <span class="skill-card__name">SPSS</span>
+                    <span class="skill-card__sub">统计分析</span>
+                    <span class="skill-card__meter"><span class="pips" aria-hidden="true"><i></i><i></i><i></i><i></i><i class="is-off"></i></span><span class="skill-card__lv">熟练</span></span>
+                    <span class="skill-card__foot"><span class="skill-card__slot">工具</span><span class="skill-card__flip">翻面 <svg class="ico" aria-hidden="true"><use href="#i-flip"></use></svg></span></span>
+                  </span>
+                  <span class="skill-card__face skill-card__back">
+                    <span class="skill-card__backhead"><span class="skill-card__no">第 05 张 · 数据与代码</span><span class="skill-card__name">SPSS</span></span>
+                    <span class="skill-card__about">描述统计、分布检验与 t 检验、相关分析、方差分析，服务于投稿论文。</span>
+                    <span class="skill-card__used"><span class="skill-card__usedlabel">用于</span><span class="skill-card__tags"><i>研究</i><i>教育</i></span></span>
+                    <span class="skill-card__backfoot">点击翻回 ↻</span>
+                  </span>
+                </span>
+              </button>
+              <button class="skill-card" type="button" data-cat="data" data-card="ucinet" aria-pressed="false" style="--c1:#e0a23a;--c2:#8f5600">
+                <span class="skill-card__inner">
+                  <span class="skill-card__face skill-card__front">
+                    <span class="skill-card__top"><span class="skill-card__no">第 06 张</span><span class="skill-card__holo">正品认证</span></span>
+                    <span class="skill-card__art"><span class="skill-card__emblem">SQL</span></span>
+                    <span class="skill-card__name">SQL</span>
+                    <span class="skill-card__sub">网络分析</span>
+                    <span class="skill-card__meter"><span class="pips" aria-hidden="true"><i></i><i></i><i></i><i></i><i class="is-off"></i></span><span class="skill-card__lv">熟练</span></span>
+                    <span class="skill-card__foot"><span class="skill-card__slot">工具</span><span class="skill-card__flip">翻面 <svg class="ico" aria-hidden="true"><use href="#i-flip"></use></svg></span></span>
+                  </span>
+                  <span class="skill-card__face skill-card__back">
+                    <span class="skill-card__backhead"><span class="skill-card__no">第 06 张 · 数据与代码</span><span class="skill-card__name">SQL</span></span>
+                    <span class="skill-card__about">核心—边缘、PageRank 与凝聚子群识别，用于话题共振论文。</span>
+                    <span class="skill-card__used"><span class="skill-card__usedlabel">用于</span><span class="skill-card__tags"><i>研究</i></span></span>
+                    <span class="skill-card__backfoot">点击翻回 ↻</span>
+                  </span>
+                </span>
+              </button>
+              <button class="skill-card" type="button" data-cat="data" data-card="office" aria-pressed="false" style="--c1:#e07a58;--c2:#b03a22">
+                <span class="skill-card__inner">
+                  <span class="skill-card__face skill-card__front">
+                    <span class="skill-card__top"><span class="skill-card__no">第 07 张</span><span class="skill-card__holo">正品认证</span></span>
+                    <span class="skill-card__art"><span class="skill-card__emblem">XL</span></span>
+                    <span class="skill-card__name">Office</span>
+                    <span class="skill-card__sub">办公软件</span>
+                    <span class="skill-card__meter"><span class="pips" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="skill-card__lv">进阶</span></span>
+                    <span class="skill-card__foot"><span class="skill-card__slot">工具</span><span class="skill-card__flip">翻面 <svg class="ico" aria-hidden="true"><use href="#i-flip"></use></svg></span></span>
+                  </span>
+                  <span class="skill-card__face skill-card__back">
+                    <span class="skill-card__backhead"><span class="skill-card__no">第 07 张 · 数据与代码</span><span class="skill-card__name">Office</span></span>
+                    <span class="skill-card__about">建模、报表与演示；Excel 宏使 POP 报表效率提升约 200%。</span>
+                    <span class="skill-card__used"><span class="skill-card__usedlabel">用于</span><span class="skill-card__tags"><i>达美乐实习</i><i>活动策划</i><i>快手实习</i></span></span>
+                    <span class="skill-card__backfoot">点击翻回 ↻</span>
+                  </span>
+                </span>
+              </button>
+              <button class="skill-card" type="button" data-cat="data" data-card="vb" aria-pressed="false" style="--c1:#8a74e6;--c2:#5138b8">
+                <span class="skill-card__inner">
+                  <span class="skill-card__face skill-card__front">
+                    <span class="skill-card__top"><span class="skill-card__no">第 08 张</span><span class="skill-card__holo">正品认证</span></span>
+                    <span class="skill-card__art"><span class="skill-card__emblem">VB</span></span>
+                    <span class="skill-card__name">VB</span>
+                    <span class="skill-card__sub">宏与自动化</span>
+                    <span class="skill-card__meter"><span class="pips" aria-hidden="true"><i></i><i></i><i></i><i></i><i class="is-off"></i></span><span class="skill-card__lv">熟练</span></span>
+                    <span class="skill-card__foot"><span class="skill-card__slot">工具</span><span class="skill-card__flip">翻面 <svg class="ico" aria-hidden="true"><use href="#i-flip"></use></svg></span></span>
+                  </span>
+                  <span class="skill-card__face skill-card__back">
+                    <span class="skill-card__backhead"><span class="skill-card__no">第 08 张 · 数据与代码</span><span class="skill-card__name">VB</span></span>
+                    <span class="skill-card__about">Visual Basic 宏，将重复报表变成一键任务。</span>
+                    <span class="skill-card__used"><span class="skill-card__usedlabel">用于</span><span class="skill-card__tags"><i>达美乐实习</i></span></span>
+                    <span class="skill-card__backfoot">点击翻回 ↻</span>
+                  </span>
+                </span>
+              </button>
+              <button class="skill-card" type="button" data-cat="creative" data-card="photoshop" aria-pressed="false" style="--c1:#2a8fd0;--c2:#0b4f7a">
+                <span class="skill-card__inner">
+                  <span class="skill-card__face skill-card__front">
+                    <span class="skill-card__top"><span class="skill-card__no">第 09 张</span><span class="skill-card__holo">正品认证</span></span>
+                    <span class="skill-card__art"><span class="skill-card__emblem">Ps</span></span>
+                    <span class="skill-card__name">Photoshop</span>
+                    <span class="skill-card__sub">修图与合成</span>
+                    <span class="skill-card__meter"><span class="pips" aria-hidden="true"><i></i><i></i><i></i><i></i><i class="is-off"></i></span><span class="skill-card__lv">进阶</span></span>
+                    <span class="skill-card__foot"><span class="skill-card__slot">工具</span><span class="skill-card__flip">翻面 <svg class="ico" aria-hidden="true"><use href="#i-flip"></use></svg></span></span>
+                  </span>
+                  <span class="skill-card__face skill-card__back">
+                    <span class="skill-card__backhead"><span class="skill-card__no">第 09 张 · 创意工具</span><span class="skill-card__name">Photoshop</span></span>
+                    <span class="skill-card__about">海报、主视觉与修图——从影视设计到门店与活动物料。</span>
+                    <span class="skill-card__used"><span class="skill-card__usedlabel">用于</span><span class="skill-card__tags"><i>教育</i><i>课外活动</i></span></span>
+                    <span class="skill-card__backfoot">点击翻回 ↻</span>
+                  </span>
+                </span>
+              </button>
+              <button class="skill-card" type="button" data-cat="creative" data-card="premiere" aria-pressed="false" style="--c1:#c06ad0;--c2:#7a2a86">
+                <span class="skill-card__inner">
+                  <span class="skill-card__face skill-card__front">
+                    <span class="skill-card__top"><span class="skill-card__no">第 10 张</span><span class="skill-card__holo">正品认证</span></span>
+                    <span class="skill-card__art"><span class="skill-card__emblem">Pr</span></span>
+                    <span class="skill-card__name">Premiere Pro</span>
+                    <span class="skill-card__sub">视频剪辑</span>
+                    <span class="skill-card__meter"><span class="pips" aria-hidden="true"><i></i><i></i><i></i><i></i><i class="is-off"></i></span><span class="skill-card__lv">进阶</span></span>
+                    <span class="skill-card__foot"><span class="skill-card__slot">工具</span><span class="skill-card__flip">翻面 <svg class="ico" aria-hidden="true"><use href="#i-flip"></use></svg></span></span>
+                  </span>
+                  <span class="skill-card__face skill-card__back">
+                    <span class="skill-card__backhead"><span class="skill-card__no">第 10 张 · 创意工具</span><span class="skill-card__name">Premiere Pro</span></span>
+                    <span class="skill-card__about">剪辑、调色与节奏控制——广播电视编导专业的实践延伸。</span>
+                    <span class="skill-card__used"><span class="skill-card__usedlabel">用于</span><span class="skill-card__tags"><i>教育</i><i>课外活动</i></span></span>
+                    <span class="skill-card__backfoot">点击翻回 ↻</span>
+                  </span>
+                </span>
+              </button>
+              <button class="skill-card" type="button" data-cat="creative" data-card="illustrator" aria-pressed="false" style="--c1:#f0962e;--c2:#a34e00">
+                <span class="skill-card__inner">
+                  <span class="skill-card__face skill-card__front">
+                    <span class="skill-card__top"><span class="skill-card__no">第 11 张</span><span class="skill-card__holo">正品认证</span></span>
+                    <span class="skill-card__art"><span class="skill-card__emblem">Ai</span></span>
+                    <span class="skill-card__name">Illustrator</span>
+                    <span class="skill-card__sub">矢量与品牌图形</span>
+                    <span class="skill-card__meter"><span class="pips" aria-hidden="true"><i></i><i></i><i></i><i></i><i class="is-off"></i></span><span class="skill-card__lv">熟练</span></span>
+                    <span class="skill-card__foot"><span class="skill-card__slot">工具</span><span class="skill-card__flip">翻面 <svg class="ico" aria-hidden="true"><use href="#i-flip"></use></svg></span></span>
+                  </span>
+                  <span class="skill-card__face skill-card__back">
+                    <span class="skill-card__backhead"><span class="skill-card__no">第 11 张 · 创意工具</span><span class="skill-card__name">Illustrator</span></span>
+                    <span class="skill-card__about">矢量排版与品牌图形，包括凯蒂猫联名与买一送一活动物料。</span>
+                    <span class="skill-card__used"><span class="skill-card__usedlabel">用于</span><span class="skill-card__tags"><i>达美乐实习</i><i>课外活动</i></span></span>
+                    <span class="skill-card__backfoot">点击翻回 ↻</span>
+                  </span>
+                </span>
+              </button>
+              <button class="skill-card" type="button" data-cat="creative" data-card="capcut" aria-pressed="false" style="--c1:#3f7288;--c2:#15394b">
+                <span class="skill-card__inner">
+                  <span class="skill-card__face skill-card__front">
+                    <span class="skill-card__top"><span class="skill-card__no">第 12 张</span><span class="skill-card__holo">正品认证</span></span>
+                    <span class="skill-card__art"><span class="skill-card__emblem">CC</span></span>
+                    <span class="skill-card__name">剪映</span>
+                    <span class="skill-card__sub">短视频</span>
+                    <span class="skill-card__meter"><span class="pips" aria-hidden="true"><i></i><i></i><i></i><i></i><i class="is-off"></i></span><span class="skill-card__lv">进阶</span></span>
+                    <span class="skill-card__foot"><span class="skill-card__slot">工具</span><span class="skill-card__flip">翻面 <svg class="ico" aria-hidden="true"><use href="#i-flip"></use></svg></span></span>
+                  </span>
+                  <span class="skill-card__face skill-card__back">
+                    <span class="skill-card__backhead"><span class="skill-card__no">第 12 张 · 创意工具</span><span class="skill-card__name">剪映</span></span>
+                    <span class="skill-card__about">移动端短视频剪辑与字幕，是新媒体运营的日常语言。</span>
+                    <span class="skill-card__used"><span class="skill-card__usedlabel">用于</span><span class="skill-card__tags"><i>实习</i><i>课外活动</i></span></span>
+                    <span class="skill-card__backfoot">点击翻回 ↻</span>
+                  </span>
+                </span>
+              </button>
+              <button class="skill-card" type="button" data-cat="creative" data-card="midjourney" aria-pressed="false" style="--c1:#7f6be0;--c2:#3c2a8f">
+                <span class="skill-card__inner">
+                  <span class="skill-card__face skill-card__front">
+                    <span class="skill-card__top"><span class="skill-card__no">第 13 张</span><span class="skill-card__holo">正品认证</span></span>
+                    <span class="skill-card__art"><span class="skill-card__emblem">MJ</span></span>
+                    <span class="skill-card__name">Midjourney</span>
+                    <span class="skill-card__sub">AI 图像生成</span>
+                    <span class="skill-card__meter"><span class="pips" aria-hidden="true"><i></i><i></i><i></i><i></i><i class="is-off"></i></span><span class="skill-card__lv">熟练</span></span>
+                    <span class="skill-card__foot"><span class="skill-card__slot">工具</span><span class="skill-card__flip">翻面 <svg class="ico" aria-hidden="true"><use href="#i-flip"></use></svg></span></span>
+                  </span>
+                  <span class="skill-card__face skill-card__back">
+                    <span class="skill-card__backhead"><span class="skill-card__no">第 13 张 · 创意工具</span><span class="skill-card__name">Midjourney</span></span>
+                    <span class="skill-card__about">为艺术治疗项目生成概念视觉与疗愈作品。</span>
+                    <span class="skill-card__used"><span class="skill-card__usedlabel">用于</span><span class="skill-card__tags"><i>课外活动</i></span></span>
+                    <span class="skill-card__backfoot">点击翻回 ↻</span>
+                  </span>
+                </span>
+              </button>
+              <button class="skill-card" type="button" data-cat="hobby" data-card="photography" aria-pressed="false" style="--c1:#4bb58a;--c2:#0c6e4e">
+                <span class="skill-card__inner">
+                  <span class="skill-card__face skill-card__front">
+                    <span class="skill-card__top"><span class="skill-card__no">第 14 张</span><span class="skill-card__holo">正品认证</span></span>
+                    <span class="skill-card__art"><span class="skill-card__emblem"><svg class="ico skill-card__ico" aria-hidden="true"><use href="#i-camera"></use></svg></span></span>
+                    <span class="skill-card__name">摄影</span>
+                    <span class="skill-card__sub">记录生活</span>
+                    <span class="skill-card__meter"><span class="pips" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="skill-card__lv">线下</span></span>
+                    <span class="skill-card__foot"><span class="skill-card__slot">爱好</span><span class="skill-card__flip">翻面 <svg class="ico" aria-hidden="true"><use href="#i-flip"></use></svg></span></span>
+                  </span>
+                  <span class="skill-card__face skill-card__back">
+                    <span class="skill-card__backhead"><span class="skill-card__no">第 14 张 · 爱好</span><span class="skill-card__name">摄影</span></span>
+                    <span class="skill-card__about">街头与旅行摄影——让我愿意从屏幕前抬起头。</span>
+                    <span class="skill-card__used"><span class="skill-card__usedlabel">用于</span><span class="skill-card__tags"><i>线下</i></span></span>
+                    <span class="skill-card__backfoot">点击翻回 ↻</span>
+                  </span>
+                </span>
+              </button>
+              <button class="skill-card" type="button" data-cat="hobby" data-card="fitness" aria-pressed="false" style="--c1:#e87a5c;--c2:#b03a22">
+                <span class="skill-card__inner">
+                  <span class="skill-card__face skill-card__front">
+                    <span class="skill-card__top"><span class="skill-card__no">第 15 张</span><span class="skill-card__holo">正品认证</span></span>
+                    <span class="skill-card__art"><span class="skill-card__emblem"><svg class="ico skill-card__ico" aria-hidden="true"><use href="#i-dumbbell"></use></svg></span></span>
+                    <span class="skill-card__name">健身</span>
+                    <span class="skill-card__sub">保持运动</span>
+                    <span class="skill-card__meter"><span class="pips" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="skill-card__lv">线下</span></span>
+                    <span class="skill-card__foot"><span class="skill-card__slot">爱好</span><span class="skill-card__flip">翻面 <svg class="ico" aria-hidden="true"><use href="#i-flip"></use></svg></span></span>
+                  </span>
+                  <span class="skill-card__face skill-card__back">
+                    <span class="skill-card__backhead"><span class="skill-card__no">第 15 张 · 爱好</span><span class="skill-card__name">健身</span></span>
+                    <span class="skill-card__about">规律健身，让自己在截止日期和漫长学期里保持电量。</span>
+                    <span class="skill-card__used"><span class="skill-card__usedlabel">用于</span><span class="skill-card__tags"><i>线下</i></span></span>
+                    <span class="skill-card__backfoot">点击翻回 ↻</span>
+                  </span>
+                </span>
+              </button>
+              <button class="skill-card" type="button" data-cat="hobby" data-card="hiking" aria-pressed="false" style="--c1:#6fb04a;--c2:#2f6b1f">
+                <span class="skill-card__inner">
+                  <span class="skill-card__face skill-card__front">
+                    <span class="skill-card__top"><span class="skill-card__no">第 16 张</span><span class="skill-card__holo">正品认证</span></span>
+                    <span class="skill-card__art"><span class="skill-card__emblem"><svg class="ico skill-card__ico" aria-hidden="true"><use href="#i-mountain"></use></svg></span></span>
+                    <span class="skill-card__name">徒步</span>
+                    <span class="skill-card__sub">徒步（高级道）</span>
+                    <span class="skill-card__meter"><span class="pips" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="skill-card__lv">线下</span></span>
+                    <span class="skill-card__foot"><span class="skill-card__slot">爱好</span><span class="skill-card__flip">翻面 <svg class="ico" aria-hidden="true"><use href="#i-flip"></use></svg></span></span>
+                  </span>
+                  <span class="skill-card__face skill-card__back">
+                    <span class="skill-card__backhead"><span class="skill-card__no">第 16 张 · 爱好</span><span class="skill-card__name">徒步</span></span>
+                    <span class="skill-card__about">长距离徒步与山地路线——学期之间最好的重启方式。</span>
+                    <span class="skill-card__used"><span class="skill-card__usedlabel">用于</span><span class="skill-card__tags"><i>线下</i></span></span>
+                    <span class="skill-card__backfoot">点击翻回 ↻</span>
+                  </span>
+                </span>
+              </button>
+              <button class="skill-card" type="button" data-cat="hobby" data-card="cooking" aria-pressed="false" style="--c1:#e8a04a;--c2:#a35a12">
+                <span class="skill-card__inner">
+                  <span class="skill-card__face skill-card__front">
+                    <span class="skill-card__top"><span class="skill-card__no">第 17 张</span><span class="skill-card__holo">正品认证</span></span>
+                    <span class="skill-card__art"><span class="skill-card__emblem"><svg class="ico skill-card__ico" aria-hidden="true"><use href="#i-pot"></use></svg></span></span>
+                    <span class="skill-card__name">烹饪</span>
+                    <span class="skill-card__sub">为朋友下厨</span>
+                    <span class="skill-card__meter"><span class="pips" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="skill-card__lv">线下</span></span>
+                    <span class="skill-card__foot"><span class="skill-card__slot">爱好</span><span class="skill-card__flip">翻面 <svg class="ico" aria-hidden="true"><use href="#i-flip"></use></svg></span></span>
+                  </span>
+                  <span class="skill-card__face skill-card__back">
+                    <span class="skill-card__backhead"><span class="skill-card__no">第 17 张 · 爱好</span><span class="skill-card__name">烹饪</span></span>
+                    <span class="skill-card__about">为朋友做饭是最早的活动统筹——菜单、节奏和一桌人。</span>
+                    <span class="skill-card__used"><span class="skill-card__usedlabel">用于</span><span class="skill-card__tags"><i>线下</i></span></span>
+                    <span class="skill-card__backfoot">点击翻回 ↻</span>
+                  </span>
+                </span>
+              </button>
+                </div>
+              </div>
+              </div>
+
+              <footer class="room-foot">
+                <button class="nav-btn js-prev" type="button" data-go="quests">
+                  <svg class="ico" aria-hidden="true"><use href="#i-left"></use></svg>
+                  <span><small>上一房间</small><b>课外活动</b></span>
+                </button>
+                <span class="room-foot__mid">房间 07 / 07</span>
+                <button class="nav-btn nav-btn--next js-next" type="button" data-go="education">
+                  <span><small>返回起点</small><b>教育</b></span>
+                  <svg class="ico" aria-hidden="true"><use href="#i-right"></use></svg>
+                </button>
+              </footer>
+            </div>
+          </section>
+
+        </div>
+      </main>
+
+      <!-- RIGHT HUD: candidate monitor + loadout -->
+      <aside class="col-right" aria-label="Candidate stats and toolkit">
+        <section class="panel monitor-panel">
+          <div class="panel__head">
+            <span>候选人档案</span>
+            <span class="panel__live"><i></i>实时</span>
+          </div>
+          <div class="monitor-body">
+            <div class="monitor-hero">
+              <div>
+                <span class="monitor-hero__label">港大 GPA</span>
+                <div class="monitor-hero__big">4.15<span>/4</span></div>
+              </div>
+              <div class="monitor-hero__side">
+                <span>硕士</span>
+                <b>市场营销</b>
+                <small>2027 届</small>
+              </div>
+            </div>
+            <div class="monitor-row">
+              <span>港大硕士 GPA</span><b>4.15 / 4</b>
+            </div>
+            <div class="bar"><i style="width:96%"></i></div>
+            <div class="monitor-row">
+              <span>同济本科 GPA</span><b>91 / 100</b>
+            </div>
+            <div class="bar bar--green"><i style="width:91%"></i></div>
+            <div class="monitor-row">
+              <span>英语 · 雅思</span><b>7.5 / 9</b>
+            </div>
+            <div class="bar bar--cyan"><i style="width:83%"></i></div>
+
+            <div class="monitor-badges">
+              <div class="mbadge">
+                <span class="mbadge__num">4</span>
+                <small>实习</small>
+              </div>
+              <div class="mbadge">
+                <span class="mbadge__num">DOTA 2</span>
+                <small>KAGGLE 竞赛</small>
+              </div>
+              <div class="mbadge">
+                <span class="mbadge__num">2024.10</span>
+                <small>DOTA 2 预测</small>
+              </div>
+            </div>
+
+            <ul class="monitor-status">
+              <li><svg class="ico" aria-hidden="true"><use href="#i-check"></use></svg><span>港大市场营销硕士 · 2027</span></li>
+              <li><svg class="ico" aria-hidden="true"><use href="#i-sparkle"></use></svg><span>4 段实习 · 投放到品牌</span></li>
+              <li><svg class="ico" aria-hidden="true"><use href="#i-pin"></use></svg><span>香港 · 上海</span></li>
+            </ul>
+
+            <div class="monitor-actions">
+              <a class="tiny-btn" href="mailto:hejiaqi04@connect.hku.hk"><svg class="ico" aria-hidden="true"><use href="#i-mail"></use></svg>邮箱</a>
+              <button class="tiny-btn" type="button" data-copy="emilyjqhe2004@163.com"><svg class="ico" aria-hidden="true"><use href="#i-copy"></use></svg>复制</button>
+              <a class="tiny-btn" href="assets/Jiaqi_He_Resume_CN_2027.pdf" download="">下载简历 PDF</a>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel loadout-panel">
+          <div class="panel__head">
+            <span>技能清单 / 装备栏</span>
+            <span class="panel__code">13 项技能</span>
+          </div>
+          <div class="loadout-body">
+            <div class="loadout-grid">
+              <div class="loadout-slot"><span class="loadout-slot__abbr" style="--c:#1b86b8">Py</span><span>Python</span></div>
+              <div class="loadout-slot"><span class="loadout-slot__abbr" style="--c:#1f9d6b">SP</span><span>SPSS</span></div>
+              <div class="loadout-slot"><span class="loadout-slot__abbr" style="--c:#c8860c">SQL</span><span>SQL</span></div>
+              <div class="loadout-slot"><span class="loadout-slot__abbr" style="--c:#d99326">XL</span><span>Office</span></div>
+              <div class="loadout-slot"><span class="loadout-slot__abbr" style="--c:#6a55cc">VB</span><span>Visual Basic</span></div>
+              <div class="loadout-slot"><span class="loadout-slot__abbr" style="--c:#1b86b8">Ps</span><span>Photoshop</span></div>
+              <div class="loadout-slot"><span class="loadout-slot__abbr" style="--c:#d24a8a">Pr</span><span>Premiere Pro</span></div>
+              <div class="loadout-slot"><span class="loadout-slot__abbr" style="--c:#d99326">Ai</span><span>Illustrator</span></div>
+              <div class="loadout-slot"><span class="loadout-slot__abbr" style="--c:#2a6c86">CC</span><span>剪映</span></div>
+              <div class="loadout-slot"><span class="loadout-slot__abbr" style="--c:#6a55cc">MJ</span><span>Midjourney</span></div>
+            </div>
+            <div class="loadout-foot">
+              <span><svg class="ico" aria-hidden="true"><use href="#i-user"></use></svg>语言能力</span>
+              <b>中文 · 英语 7.5 · 韩语二级</b>
+            </div>
+          </div>
+        </section>
+      </aside>
+    </div>
+
+    <!-- BOTTOM DOCK: section quick slots + notebook -->
+    <footer class="dock" aria-label="Quick navigation">
+      <nav class="dock__slots" aria-label="Resume rooms">
+        <button class="slot" type="button" data-go="education" aria-label="Room 1: 教育">
+          <span class="slot__key">1</span>
+          <svg class="ico slot__ico" aria-hidden="true"><use href="#i-edu"/></svg>
+          <span class="slot__text"><span class="slot__name">教育</span><span class="slot__short">教育</span><span class="slot__cn">教学楼</span></span>
+        </button>
+        <button class="slot" type="button" data-go="research" aria-label="Room 2: 研究">
+          <span class="slot__key">2</span>
+          <svg class="ico slot__ico" aria-hidden="true"><use href="#i-research"/></svg>
+          <span class="slot__text"><span class="slot__name">研究</span><span class="slot__short">研究</span><span class="slot__cn">研究实验室</span></span>
+        </button>
+        <button class="slot" type="button" data-go="work" aria-label="Room 3: 实习经历">
+          <span class="slot__key">3</span>
+          <svg class="ico slot__ico" aria-hidden="true"><use href="#i-work"/></svg>
+          <span class="slot__text"><span class="slot__name">实习</span><span class="slot__short">实习</span><span class="slot__cn">实习经历</span></span>
+        </button>
+        <button class="slot" type="button" data-go="portfolio" aria-label="Room 4: 作品集">
+          <span class="slot__key">4</span>
+          <svg class="ico slot__ico" aria-hidden="true"><use href="#i-flag"/></svg>
+          <span class="slot__text"><span class="slot__name">作品集</span><span class="slot__short">作品</span><span class="slot__cn">作品集</span></span>
+        </button>
+        <button class="slot" type="button" data-go="competition" aria-label="Room 5: 竞赛">
+          <span class="slot__key">5</span>
+          <svg class="ico slot__ico" aria-hidden="true"><use href="#i-trophy"/></svg>
+          <span class="slot__text"><span class="slot__name">竞赛</span><span class="slot__short">竞赛</span><span class="slot__cn">竞赛角斗场</span></span>
+        </button>
+        <button class="slot" type="button" data-go="quests" aria-label="Room 6: 课外活动">
+          <span class="slot__key">6</span>
+          <svg class="ico slot__ico" aria-hidden="true"><use href="#i-quests"/></svg>
+          <span class="slot__text"><span class="slot__name">课外活动</span><span class="slot__short">活动</span><span class="slot__cn">支线任务</span></span>
+        </button>
+        <button class="slot" type="button" data-go="skills" aria-label="Room 7: 技能">
+          <span class="slot__key">7</span>
+          <svg class="ico slot__ico" aria-hidden="true"><use href="#i-skills"/></svg>
+          <span class="slot__text"><span class="slot__name">技能卡册</span><span class="slot__short">技能</span><span class="slot__cn">装备栏</span></span>
+        </button>
+      </nav>
+      <button class="dock__notebook" type="button" data-modal-open="contactModal" aria-label="打开联系方式">
+        <svg class="ico dock__notebook-ico" aria-hidden="true"><use href="#i-notebook"></use></svg>
+        <span class="slot__text"><span class="slot__name">联系方式</span><span class="slot__cn">联系方式</span></span>
+        <kbd>N</kbd>
+        <i class="dock__dot" aria-hidden="true"></i>
+      </button>
+    </footer>
+  </div>
+
+  <!-- ============================================================
+       INTRO / TITLE SCREEN — "HKU · INTERMISSION"
+       A pixel-art HKU courtyard you can step into (game view) plus a
+       plain-text version of the same content (text view).
+  ============================================================ -->
+  <section class="intro" id="intro" data-view="game" aria-labelledby="introTitle">
+
+    <!-- ---------- GAME VIEW: explorable HKU campus ---------- -->
+    <div class="intro-game" id="introGame">
+      <div class="ex-stage" id="exStage" style="--ex-top-h: 68px;">
+        <canvas class="ex-canvas" id="exCanvas" width="427" height="240" aria-label="Pixel-art HKU campus. Walk with WASD or the arrow keys and press E at a building to step inside." style="width: 1280px; height: 720px;"></canvas>
+
+        <header class="ex-top">
+          <div class="ex-brand">
+            <svg class="ex-brand__badge" aria-hidden="true"><use href="#i-crest"></use></svg>
+            <span class="ex-brand__text">
+              <b>香港大学</b>
+              <small>港大校园探索 · 何嘉琪</small>
+            </span>
+          </div>
+          <div class="ex-top__right">
+            <span class="ex-term"><i></i>港大 / 中场休息</span>
+            <span class="ex-clock" title="Hong Kong time"><svg class="ico" aria-hidden="true"><use href="#i-clock"></use></svg><b id="introClock">16:56</b><span>香港时间</span></span>
+            <button class="chip-btn" type="button" data-intro-view="text"><svg class="ico" aria-hidden="true"><use href="#i-notebook"></use></svg>阅读文字版</button>
+            <a class="chip-btn chip-btn--gold" href="assets/Jiaqi_He_Resume_CN_2027.pdf" download="">下载简历 PDF</a>
+          </div>
+        </header>
+
+        <aside class="ex-left">
+          <section class="ex-panel ex-map" aria-label="Campus minimap">
+            <div class="ex-panel__bar"><span><svg class="ico" aria-hidden="true"><use href="#i-pin"></use></svg>校园 / 全局地图</span><span>港大</span></div>
+            <div class="ex-map__wrap"><canvas id="exMinimap" width="160" height="105"></canvas></div>
+            <div class="ex-map__foot"><span><i class="ex-dot ex-dot--you"></i>你</span><span><i class="ex-dot ex-dot--place"></i>6 栋建筑</span></div>
+          </section>
+          <section class="ex-panel ex-quest" aria-label="Main quest">
+            <div class="ex-panel__bar"><span><svg class="ico" aria-hidden="true"><use href="#i-quests"></use></svg>主线任务 / MAIN QUEST</span></div>
+            <div class="ex-quest__body">
+              <b class="ex-quest__title">探索校园</b>
+              <p class="ex-quest__obj">走到建筑门口，按 <kbd>E</kbd> 进入——每一栋都是简历的一个板块。</p>
+              <div class="ex-quest__row"><span>已找到地点</span><span><b id="exFound">0</b> / 7</span></div>
+              <div class="ex-bar"><i id="exBar" style="width: 0%;"></i></div>
+              <p class="ex-quest__near" id="exNear" hidden=""></p>
+            </div>
+          </section>
+        </aside>
+
+        <aside class="ex-panel ex-monitor" aria-label="Player file">
+          <div class="ex-panel__bar"><span><svg class="ico" aria-hidden="true"><use href="#i-user"></use></svg>候选人档案</span><span class="ex-live"><i></i>实时</span></div>
+          <div class="ex-monitor__body">
+            <p class="ex-eyebrow">港大市场营销硕士 · 2027 届</p>
+            <b class="ex-monitor__name">何嘉琪</b>
+            <p class="ex-monitor__sub">市场营销 <i>×</i> 数据 <i>×</i> 叙事表达</p>
+            <div class="ex-stats">
+              <div><b>4.15<span>/4</span></b><small>港大 GPA</small></div>
+              <div><b>91<span>/100</span></b><small>同济 GPA</small></div>
+              <div><b>4</b><small>实习</small></div>
+              <div><b>2024.10</b><small>竞赛</small></div>
+            </div>
+            <div class="ex-monitor__actions">
+              <button class="mini-btn js-sfx" type="button" aria-pressed="true" aria-label="切换音效"><svg class="ico" aria-hidden="true"><use href="#i-sound"></use></svg><span class="js-sfx-label">音效开</span></button>
+              <button class="mini-btn" type="button" data-modal-open="helpModal"><svg class="ico" aria-hidden="true"><use href="#i-gamepad"></use></svg>操作说明</button>
+              <button class="mini-btn mini-btn--contact" type="button" data-modal-open="contactModal"><svg class="ico" aria-hidden="true"><use href="#i-notebook"></use></svg>联系我</button>
+            </div>
+          </div>
+        </aside>
+
+        <div class="ex-travel" id="exTravel" hidden="" aria-hidden="true">
+          <span class="ex-travel__label"><svg class="ico" aria-hidden="true"><use href="#i-sparkle"></use></svg> 快速传送</span>
+          <b id="exTravelText">01 教育 → 02 研究</b>
+          <span class="ex-travel__bar"><i id="exTravelBar"></i></span>
+        </div>
+
+        <button class="ex-prompt" id="exPrompt" type="button" hidden="">
+          <kbd>E</kbd>
+          <span class="ex-prompt__text"><b id="exPromptName">进入</b><small id="exPromptSub">教育</small></span>
+        </button>
+
+        <div class="ex-hints" aria-hidden="true">
+          <span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> / <kbd>↑</kbd><kbd>↓</kbd><kbd>←</kbd><kbd>→</kbd> 移动</span>
+          <span><kbd>E</kbd> 进入</span>
+          <span><kbd>1</kbd>–<kbd>6</kbd> 快速传送</span>
+          <span><kbd>V</kbd> 文字版</span>
+          <span><kbd>ESC</kbd> 暂停</span>
+        </div>
+
+        <nav class="ex-dock" aria-label="Rooms — fast travel">
+          <button class="ex-slot" type="button" data-start="education" data-room-id="education" style="--c:#8f5600"><span class="ex-slot__key">1</span><svg class="ico" aria-hidden="true"><use href="#i-edu"/></svg><span class="ex-slot__name">教育</span><span class="ex-slot__short">教育</span></button>
+          <button class="ex-slot" type="button" data-start="research" data-room-id="research" style="--c:#0a5f8a"><span class="ex-slot__key">2</span><svg class="ico" aria-hidden="true"><use href="#i-research"/></svg><span class="ex-slot__name">研究</span><span class="ex-slot__short">研究</span></button>
+          <button class="ex-slot" type="button" data-start="work" data-room-id="work" style="--c:#5138b8"><span class="ex-slot__key">3</span><svg class="ico" aria-hidden="true"><use href="#i-work"/></svg><span class="ex-slot__name">实习</span><span class="ex-slot__short">实习</span></button>
+          <button class="ex-slot" type="button" data-start="portfolio" data-room-id="portfolio" style="--c:#0a7f6a"><span class="ex-slot__key">4</span><svg class="ico" aria-hidden="true"><use href="#i-flag"/></svg><span class="ex-slot__name">作品集</span><span class="ex-slot__short">作品</span></button>
+          <button class="ex-slot" type="button" data-start="competition" data-room-id="competition" style="--c:#b03a22"><span class="ex-slot__key">5</span><svg class="ico" aria-hidden="true"><use href="#i-trophy"/></svg><span class="ex-slot__name">竞赛</span><span class="ex-slot__short">竞赛</span></button>
+          <button class="ex-slot" type="button" data-start="quests" data-room-id="quests" style="--c:#a52a61"><span class="ex-slot__key">6</span><svg class="ico" aria-hidden="true"><use href="#i-quests"/></svg><span class="ex-slot__name">活动</span><span class="ex-slot__short">活动</span></button>
+          <button class="ex-slot" type="button" data-start="skills" data-room-id="skills" style="--c:#0c6e4e"><span class="ex-slot__key">7</span><svg class="ico" aria-hidden="true"><use href="#i-skills"/></svg><span class="ex-slot__name">技能卡册</span><span class="ex-slot__short">技能</span></button>
+          <button class="ex-slot ex-slot--book" type="button" data-modal-open="contactModal" aria-label="打开联系方式"><svg class="ico" aria-hidden="true"><use href="#i-notebook"/></svg><span class="ex-slot__name">联系</span></button>
+        </nav>
+
+        <div class="ex-joy" id="exJoy" aria-hidden="true">
+          <button type="button" data-dir="up" aria-label="Walk up">▲</button>
+          <button type="button" data-dir="left" aria-label="Walk left">◀</button>
+          <button type="button" data-dir="right" aria-label="Walk right">▶</button>
+          <button type="button" data-dir="down" aria-label="Walk down">▼</button>
+        </div>
+        <button class="ex-act" id="exAct" type="button" aria-label="Enter building"><kbd>E</kbd><span>进入</span></button>
+
+        <!-- start / pause card -->
+        <div class="ex-title" id="exTitle">
+          <div class="ex-title__card pixel-panel" role="dialog" aria-modal="false" aria-labelledby="introTitle">
+            <div class="ex-title__bar">
+              <span class="ex-title__file"><svg class="ico" aria-hidden="true"><use href="#i-sparkle"></use></svg>玩家档案 01 // 港大校园探索</span>
+              <button class="chip-btn" type="button" data-intro-view="text"><svg class="ico" aria-hidden="true"><use href="#i-notebook"></use></svg>阅读文字版</button>
+            </div>
+            <div class="ex-title__body">
+              <p class="ex-eyebrow">港大市场营销硕士 · 2027 届</p>
+              <h1 class="ex-title__name" id="introTitle">何嘉琪</h1>
+              <p class="ex-sub">市场营销 <i>×</i> 数据 <i>×</i> 叙事表达</p>
+              <p class="ex-desc ex-desc--keywords" aria-label="关键词">
+                <span class="ex-kw">广播电视编导</span>
+                <span class="ex-kw">量化营销</span>
+                <span class="ex-kw">互联网商业化</span>
+                <span class="ex-kw">计算传播科研</span>
+              </p>
+              <p class="ex-welcome">欢迎来到我的世界，进来认识我。</p>
+              <div class="ex-title__actions">
+                <button class="btn btn--primary btn--start" id="startBtn" type="button">
+                  <span class="btn__play" aria-hidden="true">▶</span> 开始探索
+                </button>
+                <button class="btn btn--ghost" type="button" data-modal-open="contactModal">
+                  <svg class="ico" aria-hidden="true"><use href="#i-notebook"></use></svg> 联系我
+                </button>
+                <a class="btn btn--ghost" href="index.html" data-lang-switch="" data-lang-href="index.html" aria-label="Switch to English version">EN</a>
+              </div>
+              <div class="ex-title__keys">
+                <span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> / <kbd>↑</kbd><kbd>↓</kbd><kbd>←</kbd><kbd>→</kbd> 移动</span>
+                <span><kbd>E</kbd> 进入建筑</span>
+                <span><kbd>1</kbd>–<kbd>6</kbd> 快速传送</span>
+                <span><kbd>V</kbd> 文字版</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ---------- TEXT VIEW (the same content without the game) ---------- -->
+    <div class="intro-text" id="introText" hidden="">
+      <div class="intro-text__sheet">
+        <p class="intro-text__notice">
+          <svg class="ico" aria-hidden="true"><use href="#i-notebook"></use></svg>
+          <span>这是一个可探索的像素世界——七个房间，一位玩家。下方是去掉游戏外壳后的同样内容。 <button class="link-btn" type="button" data-intro-view="game">返回游戏 →</button> <a class="link-btn" href="index.html" data-lang-switch="" data-lang-href="index.html" aria-label="Switch to English version">EN →</a></span>
+        </p>
+        <p class="intro-text__eyebrow">香港大学 · 市场营销硕士 '27</p>
+        <h2 class="intro-text__title">何嘉琪 — 市场营销 × 数据 × 叙事</h2>
+        <p class="intro-text__lede">意向工作城市：北京/上海/深圳/香港。香港大学市场营销（量化营销）理学硕士，同济大学广播电视编导本科。</p>
+
+        <nav class="intro-text__toc" aria-label="Resume sections">
+          <button type="button" data-start="education"><b>01</b><span>教育</span><i>→</i></button>
+          <button type="button" data-start="research"><b>02</b><span>研究</span><i>→</i></button>
+          <button type="button" data-start="work"><b>03</b><span>实习经历</span><i>→</i></button>
+          <button type="button" data-start="portfolio"><b>04</b><span>作品集</span><i>→</i></button>
+          <button type="button" data-start="competition"><b>05</b><span>竞赛</span><i>→</i></button>
+          <button type="button" data-start="quests"><b>06</b><span>课外活动</span><i>→</i></button>
+          <button type="button" data-start="skills"><b>07</b><span>技能</span><i>→</i></button>
+        </nav>
+
+        <section class="intro-text__sec">
+          <h3><span>01</span>教育</h3>
+          <p><b>香港大学·市场营销（量化营销）·理学硕士</b>　2026.09-2027.06(预计)。其他Offer：剑桥大学数字人文、香港科技大学市场营销、UCL社会学与数据科学等。</p>
+          <p><b>同济大学·广播电视编导·本科</b>　2022.09-2026.06。主修课程：计算图文设计、传播学原理、影视编剧、管理学概论、数据挖掘、Python程序设计、高等数学。</p>
+          <p><b>所获奖项：</b>同济大学优秀本科生奖学金（连续3年）；2024中国品牌大赛品牌吉祥物设计赛道一等奖；2023全国高校大学生传播设计创意大赛优秀设计奖；2025大学生广告艺术大赛上海赛区三等奖。</p>
+        </section>
+
+        <section class="intro-text__sec">
+          <h3><span>02</span>研究</h3>
+          <p><b>论文（投稿中）：</b> 徐昕、何嘉琪《网络话题共振模式及其对热度的影响》。 <i>《东北大学学报（社会科学版）》</i> CSSCI 投稿，曾获研究生组二等奖。</p>
+          <p><b>研究助理（周期性与话题演化）</b> — 指导教师：徐昕教授，同济大学，2024 – 2026。用 Python 搭建可复现清洗流程，完成描述统计、回归分析与论文图表。</p>
+          <p><b>谁在杀死内伊湖？</b> — 剑桥社会数据学校小组项目，2025.06 – 07。用卫星影像与 50 年农业数据评估相关政策。</p>
+        </section>
+
+        <section class="intro-text__sec">
+          <h3><span>03</span>实习经历</h3>
+          <p><b>快手·小游戏&amp;短剧网赚行业·海外商业化运营（CST）实习生</b>　2026.04-2026.07。广告投放&amp;行业运营&amp;客户运营，参与快手海外商业化运营AI化工具开发项目；出海国家：巴西、印度尼西亚。累计落地30+优化方案，独立开发6个AI Skill工具，日均节省2小时人力。</p>
+          <p><b>携程（Trip.com）·整合营销实习生</b>　2025.09-2025.12。海外达人营销&amp;社媒运营、AI达人审稿+文案合规工作流开发；出海国家/地区：英国、西班牙、意大利、中国香港。内容曝光3000万+，6000+ KOC审核，开发5个工作流、撰写5个SOP。</p>
+          <p><b>Kate Spade 中国（Tapestry（原 Coach）集团）·市场营销实习生</b>　2025.02-2025.04。活动策划与执行：落地1场新店开业活动与10余场门店活动，执行完成率100%；拉新同比提升25%。</p>
+          <p><b>达美乐中国·市场营销实习生</b>　2024.07-2024.09。竞品分析&amp;海报设计&amp;文案撰写&amp;数据分析：每周撰写竞品分析报告，海报延展覆盖10+宣传渠道，Excel宏编程使数据收集效率提升约200%。</p>
+        </section>
+        <section class="intro-text__sec">
+          <h3><span>04</span>作品集</h3>
+          <p><b>携程</b> — 火车票业务海外社媒图文与促销短视频，覆盖英国、意大利、西班牙与中国香港市场。</p>
+          <p><b>达美乐中国</b> — 火山披萨、买一送一与 Hello Kitty 联名活动的海报延展、地铁灯箱与门店物料。</p>
+        </section>
+
+        <section class="intro-text__sec">
+          <h3><span>05</span>竞赛</h3>
+          <p><b>Kaggle Dota 2 冠军预测竞赛</b>　2024.10-2024.12。1.数据清洗与数据预处理：异常值检测、空值检测及对应处理，按随机森林和LightGBM模型要求做数据适配。2.特征工程：提取特征树结构，构建核心转化指标与对局状态多维特征。</p>
+        </section>
+
+        <section class="intro-text__sec">
+          <h3><span>06</span>课外活动</h3>
+          <p><b>AI 驱动的艺术治疗人机交互</b> — 上海市大学生创新创业训练计划，2025.01 – 至今。融合情绪绘画、音乐与互动叙事，互动提升 200%。</p>
+          <p><b>同济—剑桥暑期项目「数智创新与 AI 未来」</b>，2025.08 — AI 创新、数字制造与可持续产业生态，负责小组论文写作。</p>
+        </section>
+
+        <section class="intro-text__sec">
+          <h3><span>07</span>技能</h3>
+          <p><b>语言水平：</b>雅思（7.5）·大学英语六级 ·韩语（TOPIK 二级水平）</p>
+          <p><b>软件技能：</b>Office、Xmind、飞书·Excel、Python、VB、SPSS、SQL·PS、PR、Illustration、剪映</p>
+          <p><b>兴趣爱好：</b>健身、摄影、烹饪、啦啦操（浦东新区一等奖）、芭蕾（五级）、徒步（高级道）</p>
+        </section>
+
+        <div class="intro-text__contact">
+          <span><b>联系方式</b> 17821208911 | emilyjqhe2004@163.com | 微信：emilier04　·　意向工作城市：北京/上海/深圳/香港</span>
+          <span>意向城市：北京 / 上海 / 深圳 / 香港</span>
+        </div>
+
+        <div class="intro-text__actions">
+          <button class="btn btn--primary" type="button" data-start="education"><span class="btn__play" aria-hidden="true">▶</span> 开始探索</button>
+          <a class="btn btn--ghost" href="assets/Jiaqi_He_Resume_CN_2027.pdf" download="">下载简历 PDF</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       MODALS
+  ============================================================ -->
+  <div class="modal" id="contactModal" role="dialog" aria-modal="true" aria-labelledby="contactTitle" hidden="">
+    <div class="modal__card pixel-panel">
+      <div class="modal__bar">
+        <span><svg class="ico" aria-hidden="true"><use href="#i-notebook"></use></svg>玩家笔记本 / 联系方式</span>
+        <button class="icon-btn" type="button" data-modal-close="" aria-label="Close contact notebook"><svg class="ico" aria-hidden="true"><use href="#i-close"></use></svg></button>
+      </div>
+      <div class="modal__body">
+        <p class="modal__eyebrow">打个招呼 // 开启新任务</p>
+        <h2 class="modal__title" id="contactTitle">来聊聊</h2>
+        <p class="modal__lede">有合适的岗位、研究问题或值得讲述的故事？欢迎联系我。</p>
+
+        <div class="contact-list">
+          <div class="contact-item">
+            <span class="contact-item__ico"><svg class="ico" aria-hidden="true"><use href="#i-mail"></use></svg></span>
+            <div class="contact-item__text"><small>邮箱</small><a href="mailto:hejiaqi04@connect.hku.hk">emilyjqhe2004@163.com</a></div>
+            <button class="copy-btn" type="button" data-copy="emilyjqhe2004@163.com"><svg class="ico" aria-hidden="true"><use href="#i-copy"></use></svg>复制</button>
+          </div>
+          <div class="contact-item">
+            <span class="contact-item__ico"><svg class="ico" aria-hidden="true"><use href="#i-phone"></use></svg></span>
+            <div class="contact-item__text"><small>电话</small><a href="tel:+8617821208911">17821208911</a></div>
+            <button class="copy-btn" type="button" data-copy="17821208911"><svg class="ico" aria-hidden="true"><use href="#i-copy"></use></svg>复制</button>
+          </div>
+          <div class="contact-item">
+            <span class="contact-item__ico"><svg class="ico" aria-hidden="true"><use href="#i-phone"></use></svg></span>
+            <div class="contact-item__text"><small>微信</small><a href="tel:+8617821208911">emilier04</a></div>
+            <button class="copy-btn" type="button" data-copy="emilier04"><svg class="ico" aria-hidden="true"><use href="#i-copy"></use></svg>复制</button>
+          </div>
+          <div class="contact-item contact-item--static">
+            <span class="contact-item__ico"><svg class="ico" aria-hidden="true"><use href="#i-pin"></use></svg></span>
+            <div class="contact-item__text"><small>意向城市</small><span>香港 · 上海</span></div>
+          </div>
+        </div>
+
+        <div class="modal__actions">
+          <a class="btn btn--primary" href="mailto:hejiaqi04@connect.hku.hk"><svg class="ico" aria-hidden="true"><use href="#i-mail"></use></svg> 发邮件</a>
+          <a class="btn btn--ghost" href="assets/Jiaqi_He_Resume_CN_2027.pdf" download="">下载简历 PDF</a>
+        </div>
+        <p class="modal__foot"><i></i>当前：香港大学市场营销硕士 · 2026–2027（预计）</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal" id="helpModal" role="dialog" aria-modal="true" aria-labelledby="helpTitle" hidden="">
+    <div class="modal__card modal__card--help pixel-panel">
+      <div class="modal__bar">
+        <span><svg class="ico" aria-hidden="true"><use href="#i-gamepad"></use></svg>操作说明 / HOW TO PLAY</span>
+        <button class="icon-btn" type="button" data-modal-close="" aria-label="Close how to play"><svg class="ico" aria-hidden="true"><use href="#i-close"></use></svg></button>
+      </div>
+      <div class="modal__body">
+        <p class="modal__eyebrow">两分钟读懂一份简历</p>
+        <h2 class="modal__title modal__title--sm" id="helpTitle">七栋建筑，一位玩家</h2>
+        <p class="modal__lede">从港大校园出发，走到任意一栋建筑门口进入——每一栋都是简历的一个板块。任务栏和底部快捷槽会记录你的探索进度。</p>
+        <div class="help-grid">
+          <div class="help-item"><span class="help-keys"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></span><div><b>在校园里走动</b><small>也可以用方向键、点击地面，或触屏上的虚拟摇杆移动。</small></div></div>
+          <div class="help-item"><span class="help-keys"><kbd>E</kbd></span><div><b>进入建筑</b><small>站在门口直到出现 ENTER 提示，按 E 打开对应板块。</small></div></div>
+          <div class="help-item"><span class="help-keys"><kbd>1</kbd><kbd>2</kbd><kbd>3</kbd><kbd>4</kbd><kbd>5</kbd><kbd>6</kbd><kbd>7</kbd></span><div><b>快速传送到房间</b><small>教育、研究、实习、作品集、竞赛、课外活动、技能。</small></div></div>
+          <div class="help-item"><span class="help-keys"><kbd>←</kbd><kbd>→</kbd></span><div><b>切换房间</b><small>在房间内可循环切换，不会走进死胡同。</small></div></div>
+          <div class="help-item"><span class="help-keys"><kbd>ESC</kbd></span><div><b>暂停 / 关闭弹窗</b><small>在校园里按 ESC 回到标题卡；弹窗里按 ESC 关闭。</small></div></div>
+          <div class="help-item"><span class="help-keys"><kbd>N</kbd></span><div><b>打开联系方式</b><small>邮箱、电话与简历下载。</small></div></div>
+          <div class="help-item"><span class="help-keys"><kbd>V</kbd></span><div><b>游戏视图 / 文字视图</b><small>在标题页切换像素校园与纯文字版本。</small></div></div>
+          <div class="help-item"><span class="help-keys"><kbd>↻</kbd></span><div><b>翻转技能卡</b><small>在技能板块点击任意卡牌，查看技能来源。</small></div></div>
+        </div>
+        <div class="modal__actions">
+          <button class="btn btn--primary" type="button" data-modal-close=""><svg class="ico" aria-hidden="true"><use href="#i-gamepad"></use></svg> 知道了</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden">
+<symbol id="i-edu" viewBox="0 0 16 16">
+<g fill="#c8860c">
+<rect x="6" y="2" width="4" height="1"></rect>
+<rect x="4" y="3" width="8" height="1"></rect>
+<rect x="2" y="4" width="12" height="2"></rect>
+<rect x="5" y="11" width="6" height="1"></rect>
+<rect x="13" y="6" width="1" height="5"></rect>
+</g>
+<g fill="#d99326">
+<rect x="1" y="6" width="14" height="1"></rect>
+<rect x="4" y="9" width="8" height="2"></rect>
+</g>
+<g fill="#a8641c">
+<rect x="4" y="7" width="8" height="2"></rect>
+</g>
+<g fill="#e0603f">
+<rect x="12" y="11" width="3" height="2"></rect>
+</g>
+<g fill="#2f7089">
+<rect x="3" y="12" width="10" height="2"></rect>
+</g>
+<g fill="#2a6c86">
+<rect x="5" y="12" width="6" height="1"></rect>
+</g>
+</symbol>
+<symbol id="i-research" viewBox="0 0 16 16">
+<g fill="#1b86b8">
+<rect x="5" y="1" width="1" height="1"></rect>
+<rect x="6" y="1" width="1" height="1"></rect>
+<rect x="7" y="1" width="1" height="1"></rect>
+<rect x="3" y="2" width="1" height="1"></rect>
+<rect x="4" y="2" width="1" height="1"></rect>
+<rect x="5" y="2" width="1" height="1"></rect>
+<rect x="6" y="2" width="1" height="1"></rect>
+<rect x="7" y="2" width="1" height="1"></rect>
+<rect x="8" y="2" width="1" height="1"></rect>
+<rect x="9" y="2" width="1" height="1"></rect>
+<rect x="2" y="3" width="1" height="1"></rect>
+<rect x="3" y="3" width="1" height="1"></rect>
+<rect x="4" y="3" width="1" height="1"></rect>
+<rect x="5" y="3" width="1" height="1"></rect>
+<rect x="6" y="3" width="1" height="1"></rect>
+<rect x="7" y="3" width="1" height="1"></rect>
+<rect x="8" y="3" width="1" height="1"></rect>
+<rect x="9" y="3" width="1" height="1"></rect>
+<rect x="10" y="3" width="1" height="1"></rect>
+<rect x="2" y="4" width="1" height="1"></rect>
+<rect x="3" y="4" width="1" height="1"></rect>
+<rect x="4" y="4" width="1" height="1"></rect>
+<rect x="5" y="4" width="1" height="1"></rect>
+<rect x="6" y="4" width="1" height="1"></rect>
+<rect x="7" y="4" width="1" height="1"></rect>
+<rect x="8" y="4" width="1" height="1"></rect>
+<rect x="9" y="4" width="1" height="1"></rect>
+<rect x="10" y="4" width="1" height="1"></rect>
+<rect x="1" y="5" width="1" height="1"></rect>
+<rect x="2" y="5" width="1" height="1"></rect>
+<rect x="3" y="5" width="1" height="1"></rect>
+<rect x="4" y="5" width="1" height="1"></rect>
+<rect x="5" y="5" width="1" height="1"></rect>
+<rect x="6" y="5" width="1" height="1"></rect>
+<rect x="7" y="5" width="1" height="1"></rect>
+<rect x="8" y="5" width="1" height="1"></rect>
+<rect x="9" y="5" width="1" height="1"></rect>
+<rect x="10" y="5" width="1" height="1"></rect>
+<rect x="11" y="5" width="1" height="1"></rect>
+<rect x="1" y="6" width="1" height="1"></rect>
+<rect x="2" y="6" width="1" height="1"></rect>
+<rect x="3" y="6" width="1" height="1"></rect>
+<rect x="4" y="6" width="1" height="1"></rect>
+<rect x="5" y="6" width="1" height="1"></rect>
+<rect x="6" y="6" width="1" height="1"></rect>
+<rect x="7" y="6" width="1" height="1"></rect>
+<rect x="8" y="6" width="1" height="1"></rect>
+<rect x="9" y="6" width="1" height="1"></rect>
+<rect x="10" y="6" width="1" height="1"></rect>
+<rect x="11" y="6" width="1" height="1"></rect>
+<rect x="1" y="7" width="1" height="1"></rect>
+<rect x="2" y="7" width="1" height="1"></rect>
+<rect x="3" y="7" width="1" height="1"></rect>
+<rect x="4" y="7" width="1" height="1"></rect>
+<rect x="5" y="7" width="1" height="1"></rect>
+<rect x="6" y="7" width="1" height="1"></rect>
+<rect x="7" y="7" width="1" height="1"></rect>
+<rect x="8" y="7" width="1" height="1"></rect>
+<rect x="9" y="7" width="1" height="1"></rect>
+<rect x="10" y="7" width="1" height="1"></rect>
+<rect x="11" y="7" width="1" height="1"></rect>
+<rect x="2" y="8" width="1" height="1"></rect>
+<rect x="3" y="8" width="1" height="1"></rect>
+<rect x="4" y="8" width="1" height="1"></rect>
+<rect x="5" y="8" width="1" height="1"></rect>
+<rect x="6" y="8" width="1" height="1"></rect>
+<rect x="7" y="8" width="1" height="1"></rect>
+<rect x="8" y="8" width="1" height="1"></rect>
+<rect x="9" y="8" width="1" height="1"></rect>
+<rect x="10" y="8" width="1" height="1"></rect>
+<rect x="2" y="9" width="1" height="1"></rect>
+<rect x="3" y="9" width="1" height="1"></rect>
+<rect x="4" y="9" width="1" height="1"></rect>
+<rect x="5" y="9" width="1" height="1"></rect>
+<rect x="6" y="9" width="1" height="1"></rect>
+<rect x="7" y="9" width="1" height="1"></rect>
+<rect x="8" y="9" width="1" height="1"></rect>
+<rect x="9" y="9" width="1" height="1"></rect>
+<rect x="10" y="9" width="1" height="1"></rect>
+<rect x="3" y="10" width="1" height="1"></rect>
+<rect x="4" y="10" width="1" height="1"></rect>
+<rect x="5" y="10" width="1" height="1"></rect>
+<rect x="6" y="10" width="1" height="1"></rect>
+<rect x="7" y="10" width="1" height="1"></rect>
+<rect x="8" y="10" width="1" height="1"></rect>
+<rect x="9" y="10" width="1" height="1"></rect>
+<rect x="5" y="11" width="1" height="1"></rect>
+<rect x="6" y="11" width="1" height="1"></rect>
+<rect x="7" y="11" width="1" height="1"></rect>
+</g>
+<g fill="#17384a">
+<rect x="5" y="3" width="1" height="1"></rect>
+<rect x="6" y="3" width="1" height="1"></rect>
+<rect x="7" y="3" width="1" height="1"></rect>
+<rect x="4" y="4" width="1" height="1"></rect>
+<rect x="5" y="4" width="1" height="1"></rect>
+<rect x="6" y="4" width="1" height="1"></rect>
+<rect x="7" y="4" width="1" height="1"></rect>
+<rect x="8" y="4" width="1" height="1"></rect>
+<rect x="3" y="5" width="1" height="1"></rect>
+<rect x="4" y="5" width="1" height="1"></rect>
+<rect x="5" y="5" width="1" height="1"></rect>
+<rect x="6" y="5" width="1" height="1"></rect>
+<rect x="7" y="5" width="1" height="1"></rect>
+<rect x="8" y="5" width="1" height="1"></rect>
+<rect x="9" y="5" width="1" height="1"></rect>
+<rect x="3" y="6" width="1" height="1"></rect>
+<rect x="4" y="6" width="1" height="1"></rect>
+<rect x="5" y="6" width="1" height="1"></rect>
+<rect x="6" y="6" width="1" height="1"></rect>
+<rect x="7" y="6" width="1" height="1"></rect>
+<rect x="8" y="6" width="1" height="1"></rect>
+<rect x="9" y="6" width="1" height="1"></rect>
+<rect x="3" y="7" width="1" height="1"></rect>
+<rect x="4" y="7" width="1" height="1"></rect>
+<rect x="5" y="7" width="1" height="1"></rect>
+<rect x="6" y="7" width="1" height="1"></rect>
+<rect x="7" y="7" width="1" height="1"></rect>
+<rect x="8" y="7" width="1" height="1"></rect>
+<rect x="9" y="7" width="1" height="1"></rect>
+<rect x="4" y="8" width="1" height="1"></rect>
+<rect x="5" y="8" width="1" height="1"></rect>
+<rect x="6" y="8" width="1" height="1"></rect>
+<rect x="7" y="8" width="1" height="1"></rect>
+<rect x="8" y="8" width="1" height="1"></rect>
+<rect x="5" y="9" width="1" height="1"></rect>
+<rect x="6" y="9" width="1" height="1"></rect>
+<rect x="7" y="9" width="1" height="1"></rect>
+</g>
+<g fill="#1f9d6b">
+<rect x="5" y="4" width="2" height="2"></rect>
+</g>
+<g fill="#c8860c">
+<rect x="8" y="6" width="1" height="1"></rect>
+</g>
+<g fill="#e0603f">
+<rect x="4" y="7" width="1" height="1"></rect>
+</g>
+<g fill="#0d5f80">
+<rect x="7" y="7" width="1" height="1"></rect>
+<rect x="8" y="8" width="1" height="1"></rect>
+<rect x="4" y="6" width="1" height="1"></rect>
+<rect x="5" y="5" width="1" height="1"></rect>
+<rect x="5" y="8" width="1" height="1"></rect>
+<rect x="4" y="7" width="1" height="1"></rect>
+</g>
+<g fill="#2a6c86">
+<rect x="10" y="10" width="1" height="1"></rect>
+<rect x="11" y="11" width="1" height="1"></rect>
+<rect x="12" y="12" width="1" height="1"></rect>
+<rect x="13" y="13" width="1" height="1"></rect>
+<rect x="14" y="14" width="1" height="1"></rect>
+<rect x="11" y="10" width="1" height="1"></rect>
+<rect x="12" y="11" width="1" height="1"></rect>
+<rect x="13" y="12" width="1" height="1"></rect>
+<rect x="14" y="13" width="1" height="1"></rect>
+</g>
+<g fill="#2f7089">
+<rect x="9" y="9" width="2" height="2"></rect>
+</g>
+</symbol>
+<symbol id="i-trophy" viewBox="0 0 16 16">
+<g fill="#c8860c">
+<rect x="4" y="1" width="8" height="2"></rect>
+<rect x="4" y="3" width="8" height="6"></rect>
+<rect x="2" y="2" width="2" height="2"></rect>
+<rect x="1" y="4" width="2" height="4"></rect>
+<rect x="2" y="8" width="2" height="2"></rect>
+<rect x="12" y="2" width="2" height="2"></rect>
+<rect x="13" y="4" width="2" height="4"></rect>
+<rect x="12" y="8" width="2" height="2"></rect>
+<rect x="6" y="13" width="4" height="1"></rect>
+</g>
+<g fill="#a8641c">
+<rect x="9" y="3" width="3" height="6"></rect>
+<rect x="5" y="12" width="6" height="1"></rect>
+</g>
+<g fill="#2a6c86">
+<rect x="5" y="3" width="1" height="4"></rect>
+</g>
+<g fill="#d99326">
+<rect x="7" y="9" width="2" height="3"></rect>
+</g>
+<g fill="#b06a3a">
+<rect x="4" y="13" width="8" height="2"></rect>
+</g>
+</symbol>
+<symbol id="i-quests" viewBox="0 0 16 16">
+<g fill="#d24a8a">
+<rect x="5" y="2" width="6" height="1"></rect>
+<rect x="3" y="3" width="10" height="2"></rect>
+<rect x="2" y="5" width="12" height="6"></rect>
+<rect x="3" y="11" width="9" height="2"></rect>
+</g>
+<g fill="#e0603f">
+<rect x="4" y="13" width="5" height="1"></rect>
+<rect x="5" y="9" width="2" height="2"></rect>
+</g>
+<g fill="#1b86b8">
+<rect x="4" y="5" width="2" height="2"></rect>
+</g>
+<g fill="#c8860c">
+<rect x="8" y="4" width="2" height="2"></rect>
+</g>
+<g fill="#1f9d6b">
+<rect x="10" y="7" width="2" height="2"></rect>
+</g>
+<g fill="#131019">
+<rect x="8" y="10" width="3" height="3"></rect>
+</g>
+<g fill="#2a6c86">
+<rect x="8" y="8" width="1" height="1"></rect>
+</g>
+</symbol>
+<symbol id="i-skills" viewBox="0 0 16 16">
+<g fill="#1f9d6b">
+<rect x="5" y="1" width="6" height="1"></rect>
+<rect x="4" y="2" width="2" height="3"></rect>
+<rect x="10" y="2" width="2" height="3"></rect>
+<rect x="3" y="6" width="10" height="6"></rect>
+</g>
+<g fill="#146b4a">
+<rect x="2" y="5" width="12" height="8"></rect>
+<rect x="2" y="8" width="12" height="1"></rect>
+</g>
+<g fill="#c8860c">
+<rect x="7" y="7" width="2" height="3"></rect>
+</g>
+<g fill="#a8641c">
+<rect x="7" y="8" width="2" height="1"></rect>
+</g>
+<g fill="#2f7089">
+<rect x="3" y="13" width="2" height="2"></rect>
+<rect x="11" y="13" width="2" height="2"></rect>
+</g>
+</symbol>
+<symbol id="i-notebook" viewBox="0 0 16 16">
+<g fill="#a63e2c">
+<rect x="3" y="1" width="10" height="14"></rect>
+</g>
+<g fill="#e0603f">
+<rect x="4" y="2" width="8" height="12"></rect>
+</g>
+<g fill="#2a6c86">
+<rect x="5" y="2" width="1" height="12"></rect>
+<rect x="7" y="5" width="4" height="1"></rect>
+<rect x="7" y="8" width="4" height="1"></rect>
+<rect x="7" y="11" width="3" height="1"></rect>
+</g>
+<g fill="#c8860c">
+<rect x="10" y="1" width="2" height="4"></rect>
+</g>
+<g fill="#a8641c">
+<rect x="10" y="5" width="1" height="1"></rect>
+</g>
+</symbol>
+<symbol id="i-mail" viewBox="0 0 16 16">
+<g fill="#2a6c86">
+<rect x="1" y="3" width="14" height="10"></rect>
+<rect x="2" y="4" width="1" height="1"></rect>
+<rect x="3" y="5" width="1" height="1"></rect>
+<rect x="4" y="6" width="1" height="1"></rect>
+<rect x="5" y="6" width="1" height="1"></rect>
+<rect x="6" y="7" width="1" height="1"></rect>
+<rect x="7" y="8" width="1" height="1"></rect>
+<rect x="8" y="9" width="1" height="1"></rect>
+<rect x="13" y="4" width="1" height="1"></rect>
+<rect x="12" y="5" width="1" height="1"></rect>
+<rect x="11" y="6" width="1" height="1"></rect>
+<rect x="10" y="7" width="1" height="1"></rect>
+<rect x="9" y="8" width="1" height="1"></rect>
+<rect x="8" y="9" width="1" height="1"></rect>
+</g>
+<g fill="#1b86b8">
+<rect x="2" y="4" width="12" height="8"></rect>
+</g>
+<g fill="#2f7089">
+<rect x="2" y="11" width="1" height="1"></rect>
+<rect x="3" y="10" width="1" height="1"></rect>
+<rect x="4" y="10" width="1" height="1"></rect>
+<rect x="5" y="9" width="1" height="1"></rect>
+<rect x="6" y="8" width="1" height="1"></rect>
+<rect x="13" y="11" width="1" height="1"></rect>
+<rect x="12" y="10" width="1" height="1"></rect>
+<rect x="11" y="9" width="1" height="1"></rect>
+<rect x="10" y="8" width="1" height="1"></rect>
+</g>
+</symbol>
+<symbol id="i-phone" viewBox="0 0 16 16">
+<g fill="#2f7089">
+<rect x="4" y="1" width="8" height="14"></rect>
+</g>
+<g fill="#17384a">
+<rect x="5" y="2" width="6" height="12"></rect>
+</g>
+<g fill="#1b86b8">
+<rect x="6" y="3" width="4" height="1"></rect>
+<rect x="6" y="7" width="3" height="1"></rect>
+</g>
+<g fill="#1f9d6b">
+<rect x="6" y="5" width="4" height="1"></rect>
+</g>
+<g fill="#2a6c86">
+<rect x="7" y="12" width="2" height="1"></rect>
+</g>
+</symbol>
+<symbol id="i-pin" viewBox="0 0 16 16">
+<g fill="#e0603f">
+<rect x="5" y="1" width="6" height="1"></rect>
+<rect x="3" y="2" width="10" height="2"></rect>
+<rect x="2" y="4" width="12" height="4"></rect>
+</g>
+<g fill="#a63e2c">
+<rect x="3" y="8" width="10" height="2"></rect>
+<rect x="5" y="10" width="6" height="2"></rect>
+<rect x="7" y="12" width="2" height="3"></rect>
+<rect x="7" y="5" width="2" height="2"></rect>
+</g>
+<g fill="#2a6c86">
+<rect x="6" y="4" width="4" height="4"></rect>
+</g>
+</symbol>
+<symbol id="i-download" viewBox="0 0 16 16">
+<g fill="#1f9d6b">
+<rect x="7" y="1" width="2" height="8"></rect>
+<rect x="5" y="6" width="6" height="2"></rect>
+<rect x="4" y="8" width="8" height="1"></rect>
+</g>
+<g fill="#146b4a">
+<rect x="6" y="9" width="4" height="1"></rect>
+<rect x="7" y="10" width="2" height="1"></rect>
+</g>
+<g fill="#2a6c86">
+<rect x="2" y="12" width="12" height="2"></rect>
+<rect x="3" y="11" width="2" height="1"></rect>
+<rect x="11" y="11" width="2" height="1"></rect>
+</g>
+</symbol>
+<symbol id="i-copy" viewBox="0 0 16 16">
+<g fill="#2f7089">
+<rect x="2" y="2" width="8" height="9"></rect>
+</g>
+<g fill="#111f2b">
+<rect x="3" y="3" width="6" height="7"></rect>
+</g>
+<g fill="#2a6c86">
+<rect x="6" y="5" width="8" height="9"></rect>
+</g>
+<g fill="#d8d2bd">
+<rect x="7" y="6" width="6" height="7"></rect>
+</g>
+<g fill="#2b5d75">
+<rect x="8" y="8" width="4" height="1"></rect>
+<rect x="8" y="10" width="4" height="1"></rect>
+</g>
+</symbol>
+<symbol id="i-close" viewBox="0 0 16 16">
+<g fill="#e0603f">
+<rect x="3" y="3" width="2" height="2"></rect>
+<rect x="5" y="5" width="2" height="2"></rect>
+<rect x="7" y="7" width="2" height="2"></rect>
+<rect x="9" y="9" width="2" height="2"></rect>
+<rect x="11" y="11" width="2" height="2"></rect>
+<rect x="11" y="3" width="2" height="2"></rect>
+<rect x="9" y="5" width="2" height="2"></rect>
+<rect x="5" y="9" width="2" height="2"></rect>
+<rect x="3" y="11" width="2" height="2"></rect>
+</g>
+</symbol>
+<symbol id="i-left" viewBox="0 0 16 16">
+<g fill="#2a6c86">
+<rect x="2" y="7" width="12" height="2"></rect>
+<rect x="2" y="7" width="2" height="2"></rect>
+<rect x="2" y="8" width="2" height="2"></rect>
+<rect x="3" y="6" width="2" height="2"></rect>
+<rect x="3" y="9" width="2" height="2"></rect>
+<rect x="4" y="5" width="2" height="2"></rect>
+<rect x="4" y="10" width="2" height="2"></rect>
+<rect x="5" y="4" width="2" height="2"></rect>
+<rect x="5" y="11" width="2" height="2"></rect>
+<rect x="6" y="3" width="2" height="2"></rect>
+<rect x="6" y="12" width="2" height="2"></rect>
+</g>
+</symbol>
+<symbol id="i-right" viewBox="0 0 16 16">
+<g fill="#2a6c86">
+<rect x="2" y="7" width="12" height="2"></rect>
+<rect x="12" y="7" width="2" height="2"></rect>
+<rect x="12" y="8" width="2" height="2"></rect>
+<rect x="11" y="6" width="2" height="2"></rect>
+<rect x="11" y="9" width="2" height="2"></rect>
+<rect x="10" y="5" width="2" height="2"></rect>
+<rect x="10" y="10" width="2" height="2"></rect>
+<rect x="9" y="4" width="2" height="2"></rect>
+<rect x="9" y="11" width="2" height="2"></rect>
+<rect x="8" y="3" width="2" height="2"></rect>
+<rect x="8" y="12" width="2" height="2"></rect>
+</g>
+</symbol>
+<symbol id="i-check" viewBox="0 0 16 16">
+<g fill="#1f9d6b">
+<rect x="2" y="8" width="2" height="2"></rect>
+<rect x="4" y="10" width="2" height="2"></rect>
+<rect x="6" y="12" width="2" height="2"></rect>
+<rect x="6" y="10" width="2" height="2"></rect>
+<rect x="8" y="8" width="2" height="2"></rect>
+<rect x="10" y="6" width="2" height="2"></rect>
+<rect x="12" y="4" width="2" height="2"></rect>
+<rect x="14" y="2" width="2" height="2"></rect>
+</g>
+</symbol>
+<symbol id="i-star" viewBox="0 0 16 16">
+<g fill="#c8860c">
+<rect x="7" y="1" width="2" height="3"></rect>
+<rect x="6" y="4" width="4" height="2"></rect>
+<rect x="1" y="5" width="14" height="2"></rect>
+<rect x="3" y="7" width="10" height="2"></rect>
+</g>
+<g fill="#d99326">
+<rect x="4" y="9" width="8" height="2"></rect>
+<rect x="4" y="11" width="3" height="2"></rect>
+<rect x="9" y="11" width="3" height="2"></rect>
+</g>
+<g fill="#a8641c">
+<rect x="2" y="13" width="2" height="2"></rect>
+<rect x="12" y="13" width="2" height="2"></rect>
+</g>
+<g fill="#2a6c86">
+<rect x="6" y="5" width="2" height="2"></rect>
+</g>
+</symbol>
+<symbol id="i-clock" viewBox="0 0 16 16">
+<g fill="#2f7089">
+<rect x="7" y="2" width="1" height="1"></rect>
+<rect x="8" y="2" width="1" height="1"></rect>
+<rect x="9" y="2" width="1" height="1"></rect>
+<rect x="5" y="3" width="1" height="1"></rect>
+<rect x="6" y="3" width="1" height="1"></rect>
+<rect x="7" y="3" width="1" height="1"></rect>
+<rect x="8" y="3" width="1" height="1"></rect>
+<rect x="9" y="3" width="1" height="1"></rect>
+<rect x="10" y="3" width="1" height="1"></rect>
+<rect x="11" y="3" width="1" height="1"></rect>
+<rect x="4" y="4" width="1" height="1"></rect>
+<rect x="5" y="4" width="1" height="1"></rect>
+<rect x="6" y="4" width="1" height="1"></rect>
+<rect x="7" y="4" width="1" height="1"></rect>
+<rect x="8" y="4" width="1" height="1"></rect>
+<rect x="9" y="4" width="1" height="1"></rect>
+<rect x="10" y="4" width="1" height="1"></rect>
+<rect x="11" y="4" width="1" height="1"></rect>
+<rect x="12" y="4" width="1" height="1"></rect>
+<rect x="3" y="5" width="1" height="1"></rect>
+<rect x="4" y="5" width="1" height="1"></rect>
+<rect x="5" y="5" width="1" height="1"></rect>
+<rect x="6" y="5" width="1" height="1"></rect>
+<rect x="7" y="5" width="1" height="1"></rect>
+<rect x="8" y="5" width="1" height="1"></rect>
+<rect x="9" y="5" width="1" height="1"></rect>
+<rect x="10" y="5" width="1" height="1"></rect>
+<rect x="11" y="5" width="1" height="1"></rect>
+<rect x="12" y="5" width="1" height="1"></rect>
+<rect x="13" y="5" width="1" height="1"></rect>
+<rect x="3" y="6" width="1" height="1"></rect>
+<rect x="4" y="6" width="1" height="1"></rect>
+<rect x="5" y="6" width="1" height="1"></rect>
+<rect x="6" y="6" width="1" height="1"></rect>
+<rect x="7" y="6" width="1" height="1"></rect>
+<rect x="8" y="6" width="1" height="1"></rect>
+<rect x="9" y="6" width="1" height="1"></rect>
+<rect x="10" y="6" width="1" height="1"></rect>
+<rect x="11" y="6" width="1" height="1"></rect>
+<rect x="12" y="6" width="1" height="1"></rect>
+<rect x="13" y="6" width="1" height="1"></rect>
+<rect x="2" y="7" width="1" height="1"></rect>
+<rect x="3" y="7" width="1" height="1"></rect>
+<rect x="4" y="7" width="1" height="1"></rect>
+<rect x="5" y="7" width="1" height="1"></rect>
+<rect x="6" y="7" width="1" height="1"></rect>
+<rect x="7" y="7" width="1" height="1"></rect>
+<rect x="8" y="7" width="1" height="1"></rect>
+<rect x="9" y="7" width="1" height="1"></rect>
+<rect x="10" y="7" width="1" height="1"></rect>
+<rect x="11" y="7" width="1" height="1"></rect>
+<rect x="12" y="7" width="1" height="1"></rect>
+<rect x="13" y="7" width="1" height="1"></rect>
+<rect x="14" y="7" width="1" height="1"></rect>
+<rect x="2" y="8" width="1" height="1"></rect>
+<rect x="3" y="8" width="1" height="1"></rect>
+<rect x="4" y="8" width="1" height="1"></rect>
+<rect x="5" y="8" width="1" height="1"></rect>
+<rect x="6" y="8" width="1" height="1"></rect>
+<rect x="7" y="8" width="1" height="1"></rect>
+<rect x="8" y="8" width="1" height="1"></rect>
+<rect x="9" y="8" width="1" height="1"></rect>
+<rect x="10" y="8" width="1" height="1"></rect>
+<rect x="11" y="8" width="1" height="1"></rect>
+<rect x="12" y="8" width="1" height="1"></rect>
+<rect x="13" y="8" width="1" height="1"></rect>
+<rect x="14" y="8" width="1" height="1"></rect>
+<rect x="2" y="9" width="1" height="1"></rect>
+<rect x="3" y="9" width="1" height="1"></rect>
+<rect x="4" y="9" width="1" height="1"></rect>
+<rect x="5" y="9" width="1" height="1"></rect>
+<rect x="6" y="9" width="1" height="1"></rect>
+<rect x="7" y="9" width="1" height="1"></rect>
+<rect x="8" y="9" width="1" height="1"></rect>
+<rect x="9" y="9" width="1" height="1"></rect>
+<rect x="10" y="9" width="1" height="1"></rect>
+<rect x="11" y="9" width="1" height="1"></rect>
+<rect x="12" y="9" width="1" height="1"></rect>
+<rect x="13" y="9" width="1" height="1"></rect>
+<rect x="14" y="9" width="1" height="1"></rect>
+<rect x="3" y="10" width="1" height="1"></rect>
+<rect x="4" y="10" width="1" height="1"></rect>
+<rect x="5" y="10" width="1" height="1"></rect>
+<rect x="6" y="10" width="1" height="1"></rect>
+<rect x="7" y="10" width="1" height="1"></rect>
+<rect x="8" y="10" width="1" height="1"></rect>
+<rect x="9" y="10" width="1" height="1"></rect>
+<rect x="10" y="10" width="1" height="1"></rect>
+<rect x="11" y="10" width="1" height="1"></rect>
+<rect x="12" y="10" width="1" height="1"></rect>
+<rect x="13" y="10" width="1" height="1"></rect>
+<rect x="3" y="11" width="1" height="1"></rect>
+<rect x="4" y="11" width="1" height="1"></rect>
+<rect x="5" y="11" width="1" height="1"></rect>
+<rect x="6" y="11" width="1" height="1"></rect>
+<rect x="7" y="11" width="1" height="1"></rect>
+<rect x="8" y="11" width="1" height="1"></rect>
+<rect x="9" y="11" width="1" height="1"></rect>
+<rect x="10" y="11" width="1" height="1"></rect>
+<rect x="11" y="11" width="1" height="1"></rect>
+<rect x="12" y="11" width="1" height="1"></rect>
+<rect x="13" y="11" width="1" height="1"></rect>
+<rect x="4" y="12" width="1" height="1"></rect>
+<rect x="5" y="12" width="1" height="1"></rect>
+<rect x="6" y="12" width="1" height="1"></rect>
+<rect x="7" y="12" width="1" height="1"></rect>
+<rect x="8" y="12" width="1" height="1"></rect>
+<rect x="9" y="12" width="1" height="1"></rect>
+<rect x="10" y="12" width="1" height="1"></rect>
+<rect x="11" y="12" width="1" height="1"></rect>
+<rect x="12" y="12" width="1" height="1"></rect>
+<rect x="5" y="13" width="1" height="1"></rect>
+<rect x="6" y="13" width="1" height="1"></rect>
+<rect x="7" y="13" width="1" height="1"></rect>
+<rect x="8" y="13" width="1" height="1"></rect>
+<rect x="9" y="13" width="1" height="1"></rect>
+<rect x="10" y="13" width="1" height="1"></rect>
+<rect x="11" y="13" width="1" height="1"></rect>
+<rect x="7" y="14" width="1" height="1"></rect>
+<rect x="8" y="14" width="1" height="1"></rect>
+<rect x="9" y="14" width="1" height="1"></rect>
+</g>
+<g fill="#17384a">
+<rect x="7" y="3" width="1" height="1"></rect>
+<rect x="8" y="3" width="1" height="1"></rect>
+<rect x="9" y="3" width="1" height="1"></rect>
+<rect x="5" y="4" width="1" height="1"></rect>
+<rect x="6" y="4" width="1" height="1"></rect>
+<rect x="7" y="4" width="1" height="1"></rect>
+<rect x="8" y="4" width="1" height="1"></rect>
+<rect x="9" y="4" width="1" height="1"></rect>
+<rect x="10" y="4" width="1" height="1"></rect>
+<rect x="11" y="4" width="1" height="1"></rect>
+<rect x="4" y="5" width="1" height="1"></rect>
+<rect x="5" y="5" width="1" height="1"></rect>
+<rect x="6" y="5" width="1" height="1"></rect>
+<rect x="7" y="5" width="1" height="1"></rect>
+<rect x="8" y="5" width="1" height="1"></rect>
+<rect x="9" y="5" width="1" height="1"></rect>
+<rect x="10" y="5" width="1" height="1"></rect>
+<rect x="11" y="5" width="1" height="1"></rect>
+<rect x="12" y="5" width="1" height="1"></rect>
+<rect x="4" y="6" width="1" height="1"></rect>
+<rect x="5" y="6" width="1" height="1"></rect>
+<rect x="6" y="6" width="1" height="1"></rect>
+<rect x="7" y="6" width="1" height="1"></rect>
+<rect x="8" y="6" width="1" height="1"></rect>
+<rect x="9" y="6" width="1" height="1"></rect>
+<rect x="10" y="6" width="1" height="1"></rect>
+<rect x="11" y="6" width="1" height="1"></rect>
+<rect x="12" y="6" width="1" height="1"></rect>
+<rect x="3" y="7" width="1" height="1"></rect>
+<rect x="4" y="7" width="1" height="1"></rect>
+<rect x="5" y="7" width="1" height="1"></rect>
+<rect x="6" y="7" width="1" height="1"></rect>
+<rect x="7" y="7" width="1" height="1"></rect>
+<rect x="8" y="7" width="1" height="1"></rect>
+<rect x="9" y="7" width="1" height="1"></rect>
+<rect x="10" y="7" width="1" height="1"></rect>
+<rect x="11" y="7" width="1" height="1"></rect>
+<rect x="12" y="7" width="1" height="1"></rect>
+<rect x="13" y="7" width="1" height="1"></rect>
+<rect x="3" y="8" width="1" height="1"></rect>
+<rect x="4" y="8" width="1" height="1"></rect>
+<rect x="5" y="8" width="1" height="1"></rect>
+<rect x="6" y="8" width="1" height="1"></rect>
+<rect x="7" y="8" width="1" height="1"></rect>
+<rect x="8" y="8" width="1" height="1"></rect>
+<rect x="9" y="8" width="1" height="1"></rect>
+<rect x="10" y="8" width="1" height="1"></rect>
+<rect x="11" y="8" width="1" height="1"></rect>
+<rect x="12" y="8" width="1" height="1"></rect>
+<rect x="13" y="8" width="1" height="1"></rect>
+<rect x="3" y="9" width="1" height="1"></rect>
+<rect x="4" y="9" width="1" height="1"></rect>
+<rect x="5" y="9" width="1" height="1"></rect>
+<rect x="6" y="9" width="1" height="1"></rect>
+<rect x="7" y="9" width="1" height="1"></rect>
+<rect x="8" y="9" width="1" height="1"></rect>
+<rect x="9" y="9" width="1" height="1"></rect>
+<rect x="10" y="9" width="1" height="1"></rect>
+<rect x="11" y="9" width="1" height="1"></rect>
+<rect x="12" y="9" width="1" height="1"></rect>
+<rect x="13" y="9" width="1" height="1"></rect>
+<rect x="4" y="10" width="1" height="1"></rect>
+<rect x="5" y="10" width="1" height="1"></rect>
+<rect x="6" y="10" width="1" height="1"></rect>
+<rect x="7" y="10" width="1" height="1"></rect>
+<rect x="8" y="10" width="1" height="1"></rect>
+<rect x="9" y="10" width="1" height="1"></rect>
+<rect x="10" y="10" width="1" height="1"></rect>
+<rect x="11" y="10" width="1" height="1"></rect>
+<rect x="12" y="10" width="1" height="1"></rect>
+<rect x="4" y="11" width="1" height="1"></rect>
+<rect x="5" y="11" width="1" height="1"></rect>
+<rect x="6" y="11" width="1" height="1"></rect>
+<rect x="7" y="11" width="1" height="1"></rect>
+<rect x="8" y="11" width="1" height="1"></rect>
+<rect x="9" y="11" width="1" height="1"></rect>
+<rect x="10" y="11" width="1" height="1"></rect>
+<rect x="11" y="11" width="1" height="1"></rect>
+<rect x="12" y="11" width="1" height="1"></rect>
+<rect x="5" y="12" width="1" height="1"></rect>
+<rect x="6" y="12" width="1" height="1"></rect>
+<rect x="7" y="12" width="1" height="1"></rect>
+<rect x="8" y="12" width="1" height="1"></rect>
+<rect x="9" y="12" width="1" height="1"></rect>
+<rect x="10" y="12" width="1" height="1"></rect>
+<rect x="11" y="12" width="1" height="1"></rect>
+<rect x="7" y="13" width="1" height="1"></rect>
+<rect x="8" y="13" width="1" height="1"></rect>
+<rect x="9" y="13" width="1" height="1"></rect>
+</g>
+<g fill="#2a6c86">
+<rect x="7" y="4" width="2" height="5"></rect>
+<rect x="8" y="8" width="4" height="2"></rect>
+</g>
+<g fill="#e0603f">
+<rect x="8" y="8" width="1" height="1"></rect>
+</g>
+</symbol>
+<symbol id="i-sound" viewBox="0 0 16 16">
+<g fill="#1f9d6b">
+<rect x="2" y="6" width="3" height="4"></rect>
+<rect x="5" y="4" width="2" height="8"></rect>
+<rect x="7" y="3" width="1" height="10"></rect>
+<rect x="10" y="5" width="1" height="2"></rect>
+<rect x="11" y="7" width="1" height="2"></rect>
+<rect x="10" y="9" width="1" height="2"></rect>
+<rect x="13" y="3" width="1" height="2"></rect>
+<rect x="14" y="5" width="1" height="6"></rect>
+<rect x="13" y="11" width="1" height="2"></rect>
+</g>
+</symbol>
+<symbol id="i-sparkle" viewBox="0 0 16 16">
+<g fill="#c8860c">
+<rect x="7" y="1" width="2" height="4"></rect>
+<rect x="7" y="11" width="2" height="4"></rect>
+<rect x="1" y="7" width="4" height="2"></rect>
+<rect x="11" y="7" width="4" height="2"></rect>
+</g>
+<g fill="#d99326">
+<rect x="3" y="3" width="2" height="2"></rect>
+<rect x="11" y="3" width="2" height="2"></rect>
+<rect x="3" y="11" width="2" height="2"></rect>
+<rect x="11" y="11" width="2" height="2"></rect>
+</g>
+<g fill="#2a6c86">
+<rect x="6" y="6" width="4" height="4"></rect>
+</g>
+</symbol>
+<symbol id="i-gamepad" viewBox="0 0 16 16">
+<g fill="#6a55cc">
+<rect x="3" y="5" width="10" height="2"></rect>
+<rect x="2" y="7" width="12" height="4"></rect>
+<rect x="3" y="11" width="3" height="3"></rect>
+<rect x="10" y="11" width="3" height="3"></rect>
+</g>
+<g fill="#131019">
+<rect x="4" y="8" width="4" height="1"></rect>
+<rect x="5" y="7" width="2" height="3"></rect>
+</g>
+<g fill="#e0603f">
+<rect x="10" y="8" width="1" height="1"></rect>
+</g>
+<g fill="#c8860c">
+<rect x="12" y="9" width="1" height="1"></rect>
+</g>
+<g fill="#1b86b8">
+<rect x="11" y="9" width="1" height="1"></rect>
+</g>
+</symbol>
+<symbol id="i-user" viewBox="0 0 16 16">
+<g fill="#1b86b8">
+<rect x="5" y="1" width="6" height="2"></rect>
+<rect x="4" y="3" width="8" height="4"></rect>
+<rect x="5" y="7" width="6" height="2"></rect>
+<rect x="3" y="9" width="10" height="2"></rect>
+<rect x="4" y="10" width="8" height="3"></rect>
+</g>
+<g fill="#0d5f80">
+<rect x="2" y="11" width="12" height="4"></rect>
+</g>
+</symbol>
+<symbol id="i-heart" viewBox="0 0 16 16">
+<g fill="#d24a8a">
+<rect x="3" y="2" width="3" height="2"></rect>
+<rect x="10" y="2" width="3" height="2"></rect>
+<rect x="2" y="4" width="12" height="4"></rect>
+<rect x="3" y="8" width="10" height="2"></rect>
+</g>
+<g fill="#e0603f">
+<rect x="5" y="10" width="6" height="2"></rect>
+<rect x="7" y="12" width="2" height="2"></rect>
+</g>
+<g fill="#2a6c86">
+<rect x="4" y="3" width="2" height="2"></rect>
+</g>
+</symbol>
+<symbol id="i-chart" viewBox="0 0 16 16">
+<g fill="#5b8193">
+<rect x="2" y="2" width="1" height="12"></rect>
+<rect x="2" y="13" width="12" height="1"></rect>
+</g>
+<g fill="#1b86b8">
+<rect x="4" y="8" width="2" height="5"></rect>
+</g>
+<g fill="#1f9d6b">
+<rect x="7" y="5" width="2" height="8"></rect>
+</g>
+<g fill="#c8860c">
+<rect x="10" y="3" width="2" height="10"></rect>
+</g>
+<g fill="#e0603f">
+<rect x="13" y="7" width="1" height="6"></rect>
+</g>
+</symbol>
+<symbol id="i-flag" viewBox="0 0 16 16">
+<g fill="#2a6c86">
+<rect x="3" y="1" width="2" height="14"></rect>
+</g>
+<g fill="#d99326">
+<rect x="5" y="2" width="9" height="2"></rect>
+<rect x="5" y="4" width="7" height="2"></rect>
+</g>
+<g fill="#c8860c">
+<rect x="5" y="6" width="5" height="2"></rect>
+</g>
+<g fill="#a8641c">
+<rect x="5" y="8" width="3" height="2"></rect>
+</g>
+<g fill="#2f7089">
+<rect x="2" y="13" width="4" height="2"></rect>
+</g>
+</symbol>
+<symbol id="i-camera" viewBox="0 0 16 16">
+<g fill="#2f7089">
+<rect x="2" y="5" width="12" height="8"></rect>
+<rect x="5" y="3" width="5" height="2"></rect>
+</g>
+<g fill="#2b5d75">
+<rect x="3" y="6" width="10" height="6"></rect>
+</g>
+<g fill="#2a6c86">
+<rect x="11" y="4" width="2" height="1"></rect>
+</g>
+<g fill="#1b86b8">
+<rect x="7" y="6" width="1" height="1"></rect>
+<rect x="8" y="6" width="1" height="1"></rect>
+<rect x="9" y="6" width="1" height="1"></rect>
+<rect x="6" y="7" width="1" height="1"></rect>
+<rect x="7" y="7" width="1" height="1"></rect>
+<rect x="8" y="7" width="1" height="1"></rect>
+<rect x="9" y="7" width="1" height="1"></rect>
+<rect x="10" y="7" width="1" height="1"></rect>
+<rect x="5" y="8" width="1" height="1"></rect>
+<rect x="6" y="8" width="1" height="1"></rect>
+<rect x="7" y="8" width="1" height="1"></rect>
+<rect x="8" y="8" width="1" height="1"></rect>
+<rect x="9" y="8" width="1" height="1"></rect>
+<rect x="10" y="8" width="1" height="1"></rect>
+<rect x="11" y="8" width="1" height="1"></rect>
+<rect x="5" y="9" width="1" height="1"></rect>
+<rect x="6" y="9" width="1" height="1"></rect>
+<rect x="7" y="9" width="1" height="1"></rect>
+<rect x="8" y="9" width="1" height="1"></rect>
+<rect x="9" y="9" width="1" height="1"></rect>
+<rect x="10" y="9" width="1" height="1"></rect>
+<rect x="11" y="9" width="1" height="1"></rect>
+<rect x="5" y="10" width="1" height="1"></rect>
+<rect x="6" y="10" width="1" height="1"></rect>
+<rect x="7" y="10" width="1" height="1"></rect>
+<rect x="8" y="10" width="1" height="1"></rect>
+<rect x="9" y="10" width="1" height="1"></rect>
+<rect x="10" y="10" width="1" height="1"></rect>
+<rect x="11" y="10" width="1" height="1"></rect>
+<rect x="6" y="11" width="1" height="1"></rect>
+<rect x="7" y="11" width="1" height="1"></rect>
+<rect x="8" y="11" width="1" height="1"></rect>
+<rect x="9" y="11" width="1" height="1"></rect>
+<rect x="10" y="11" width="1" height="1"></rect>
+<rect x="7" y="12" width="1" height="1"></rect>
+<rect x="8" y="12" width="1" height="1"></rect>
+<rect x="9" y="12" width="1" height="1"></rect>
+</g>
+<g fill="#17384a">
+<rect x="7" y="7" width="1" height="1"></rect>
+<rect x="8" y="7" width="1" height="1"></rect>
+<rect x="9" y="7" width="1" height="1"></rect>
+<rect x="6" y="8" width="1" height="1"></rect>
+<rect x="7" y="8" width="1" height="1"></rect>
+<rect x="8" y="8" width="1" height="1"></rect>
+<rect x="9" y="8" width="1" height="1"></rect>
+<rect x="10" y="8" width="1" height="1"></rect>
+<rect x="6" y="9" width="1" height="1"></rect>
+<rect x="7" y="9" width="1" height="1"></rect>
+<rect x="8" y="9" width="1" height="1"></rect>
+<rect x="9" y="9" width="1" height="1"></rect>
+<rect x="10" y="9" width="1" height="1"></rect>
+<rect x="6" y="10" width="1" height="1"></rect>
+<rect x="7" y="10" width="1" height="1"></rect>
+<rect x="8" y="10" width="1" height="1"></rect>
+<rect x="9" y="10" width="1" height="1"></rect>
+<rect x="10" y="10" width="1" height="1"></rect>
+<rect x="7" y="11" width="1" height="1"></rect>
+<rect x="8" y="11" width="1" height="1"></rect>
+<rect x="9" y="11" width="1" height="1"></rect>
+</g>
+<g fill="#2a6c86">
+<rect x="8" y="8" width="1" height="1"></rect>
+</g>
+<g fill="#e0603f">
+<rect x="10" y="7" width="1" height="1"></rect>
+</g>
+</symbol>
+<symbol id="i-dumbbell" viewBox="0 0 16 16">
+<g fill="#2a6c86">
+<rect x="4" y="7" width="8" height="2"></rect>
+<rect x="2" y="5" width="1" height="1"></rect>
+<rect x="12" y="5" width="1" height="1"></rect>
+</g>
+<g fill="#e0603f">
+<rect x="2" y="5" width="2" height="6"></rect>
+<rect x="12" y="5" width="2" height="6"></rect>
+</g>
+<g fill="#d99326">
+<rect x="1" y="6" width="1" height="4"></rect>
+<rect x="14" y="6" width="1" height="4"></rect>
+</g>
+</symbol>
+<symbol id="i-mountain" viewBox="0 0 16 16">
+<g fill="#2a6c86">
+<rect x="7" y="2" width="2" height="2"></rect>
+<rect x="6" y="4" width="4" height="2"></rect>
+<rect x="11" y="7" width="2" height="2"></rect>
+</g>
+<g fill="#1f9d6b">
+<rect x="5" y="6" width="6" height="2"></rect>
+<rect x="4" y="8" width="8" height="3"></rect>
+</g>
+<g fill="#146b4a">
+<rect x="3" y="11" width="10" height="3"></rect>
+<rect x="2" y="13" width="12" height="1"></rect>
+</g>
+<g fill="#0d5f80">
+<rect x="10" y="9" width="4" height="2"></rect>
+<rect x="9" y="11" width="5" height="3"></rect>
+</g>
+<g fill="#c8860c">
+<rect x="12" y="3" width="2" height="2"></rect>
+</g>
+</symbol>
+<symbol id="i-pot" viewBox="0 0 16 16">
+<g fill="#2f7089">
+<rect x="4" y="6" width="8" height="6"></rect>
+<rect x="1" y="7" width="2" height="2"></rect>
+<rect x="13" y="7" width="2" height="2"></rect>
+</g>
+<g fill="#5b8193">
+<rect x="3" y="5" width="10" height="2"></rect>
+</g>
+<g fill="#e0603f">
+<rect x="7" y="4" width="2" height="1"></rect>
+</g>
+<g fill="#2b5d75">
+<rect x="5" y="8" width="1" height="3"></rect>
+<rect x="10" y="8" width="1" height="3"></rect>
+</g>
+<g fill="#2a6c86">
+<rect x="6" y="2" width="1" height="2"></rect>
+<rect x="9" y="1" width="1" height="2"></rect>
+</g>
+</symbol>
+<symbol id="i-work" viewBox="0 0 16 16">
+<g fill="#6a55cc">
+<rect x="5" y="2" width="6" height="1"></rect>
+<rect x="4" y="3" width="2" height="2"></rect>
+<rect x="10" y="3" width="2" height="2"></rect>
+<rect x="1" y="5" width="14" height="9"></rect>
+</g>
+<g fill="#c8860c">
+<rect x="1" y="5" width="14" height="1"></rect>
+<rect x="2" y="9" width="12" height="1"></rect>
+<rect x="6" y="7" width="4" height="3"></rect>
+</g>
+<g fill="#4a3566">
+<rect x="1" y="13" width="14" height="1"></rect>
+</g>
+<g fill="#2a6c86">
+<rect x="7" y="8" width="2" height="1"></rect>
+</g>
+</symbol>
+<symbol id="i-crest" viewBox="0 0 16 16">
+<g fill="#c8860c">
+<rect x="3" y="1" width="10" height="1"></rect>
+<rect x="2" y="2" width="12" height="1"></rect>
+<rect x="1" y="3" width="14" height="6"></rect>
+<rect x="2" y="9" width="12" height="1"></rect>
+<rect x="3" y="10" width="10" height="1"></rect>
+<rect x="4" y="11" width="8" height="1"></rect>
+<rect x="5" y="12" width="6" height="1"></rect>
+<rect x="6" y="13" width="4" height="1"></rect>
+<rect x="7" y="14" width="2" height="1"></rect>
+<rect x="7" y="3" width="1" height="1"></rect>
+<rect x="8" y="3" width="1" height="1"></rect>
+<rect x="6" y="4" width="1" height="1"></rect>
+<rect x="9" y="4" width="1" height="1"></rect>
+</g>
+<g fill="#0d5f80">
+<rect x="2" y="3" width="12" height="6"></rect>
+<rect x="3" y="9" width="10" height="1"></rect>
+<rect x="4" y="10" width="8" height="1"></rect>
+<rect x="5" y="11" width="6" height="1"></rect>
+<rect x="6" y="12" width="4" height="1"></rect>
+<rect x="7" y="13" width="2" height="1"></rect>
+</g>
+<g fill="#2a6c86">
+<rect x="5" y="6" width="3" height="4"></rect>
+<rect x="8" y="6" width="3" height="4"></rect>
+</g>
+<g fill="#a8641c">
+<rect x="7" y="6" width="1" height="4"></rect>
+<rect x="8" y="6" width="1" height="4"></rect>
+</g>
+<g fill="#d99326">
+<rect x="5" y="8" width="3" height="1"></rect>
+<rect x="8" y="8" width="3" height="1"></rect>
+</g>
+</symbol>
+<symbol id="i-flip" viewBox="0 0 16 16">
+<g fill="#1b86b8">
+<rect x="3" y="4" width="9" height="2"></rect>
+<rect x="12" y="3" width="1" height="1"></rect>
+<rect x="12" y="4" width="1" height="1"></rect>
+<rect x="13" y="4" width="1" height="1"></rect>
+<rect x="12" y="5" width="1" height="1"></rect>
+<rect x="13" y="5" width="1" height="1"></rect>
+<rect x="12" y="6" width="1" height="1"></rect>
+</g>
+<g fill="#c8860c">
+<rect x="4" y="10" width="9" height="2"></rect>
+<rect x="3" y="9" width="1" height="1"></rect>
+<rect x="3" y="10" width="1" height="1"></rect>
+<rect x="2" y="10" width="1" height="1"></rect>
+<rect x="3" y="11" width="1" height="1"></rect>
+<rect x="2" y="11" width="1" height="1"></rect>
+<rect x="3" y="12" width="1" height="1"></rect>
+</g>
+</symbol>
+</svg>
+  <script>window.SITE_LANG = 'zh';</script><script src="app.js" defer=""></script>
+
+
+</body></html>

@@ -4,53 +4,63 @@
 (function () {
   'use strict';
 
-  const ROOM_ORDER = ['education', 'research', 'work', 'competition', 'quests', 'skills'];
+  const ZH = window.SITE_LANG === 'zh';
+  const L = (en, zh) => (ZH ? zh : en);
+
+  const ROOM_ORDER = ['education', 'research', 'work', 'portfolio', 'competition', 'quests', 'skills'];
   const TOTAL = ROOM_ORDER.length;
   const TOTAL_PAD = String(TOTAL).padStart(2, '0');
   const ROOMS = {
     education: {
       num: '01',
-      name: 'EDUCATION',
+      name: L('EDUCATION', '教育经历'),
       accent: '#8f5600',
-      questTitle: 'Academic Base',
-      objective: 'Map the academic foundation: HKU MSc Marketing (GPA 4.15/4) and Tongji BA Film/TV & Media Art (GPA 91/100).'
+      questTitle: L('Academic Base', '学术基地'),
+      objective: L('Map the academic foundation: HKU MSc Marketing (GPA 4.15/4) and Tongji BA Film/TV & Media Art (GPA 91/100).', '探索学术起点：港大市场营销硕士与同济广播电视编导本科。')
     },
     research: {
       num: '02',
-      name: 'RESEARCH',
+      name: L('RESEARCH', '研究探索'),
       accent: '#0a5f8a',
-      questTitle: 'Research Lab',
-      objective: 'Inspect two research projects: a CSSCI paper under review and a satellite-data investigation for Cambridge Social Data School.'
+      questTitle: L('Research Lab', '研究实验室'),
+      objective: L('Inspect two research projects: a CSSCI paper under review and a satellite-data investigation for Cambridge Social Data School.', '查看两个研究项目：CSSCI 投稿论文与剑桥社会数据学校的卫星数据研究。')
     },
     work: {
       num: '03',
-      name: 'WORK EXPERIENCE',
+      name: L('WORK EXPERIENCE', '实习经历'),
       accent: '#5138b8',
-      questTitle: 'Internship Trail',
-      objective: 'Review four internships across ad ops, travel, fashion and QSR — from $1.5M+ monthly ad spend to store events.'
+      questTitle: L('Internship Trail', '实习路线'),
+      objective: L('Review four internships across ad ops, travel, fashion and QSR — from $1.5M+ monthly ad spend to store events.', '回顾四段实习：广告投放、海外营销、活动策划与品牌数据。')
+    },
+    portfolio: {
+      num: '04',
+      name: L('PORTFOLIO', '作品集'),
+      accent: '#0a7f6a',
+      questTitle: L('Portfolio Gallery', '作品画廊'),
+      objective: L('Browse the campaign artwork and social content from the Trip.com and Domino internships.', '浏览携程与达美乐实习期间的活动作品与社媒内容。')
     },
     competition: {
-      num: '04',
-      name: 'COMPETITION',
+      num: '05',
+      name: L('COMPETITION', '竞赛'),
       accent: '#b03a22',
-      questTitle: 'Kaggle Arena',
-      objective: 'Review the Dota 2 prediction run: rank #304 globally, a top 3% finish and a +15% model lift.'
+      questTitle: L('Kaggle Arena', 'Kaggle 竞技场'),
+      objective: L('Review the Dota 2 prediction run: rank #304 globally, a top 3% finish and a +15% model lift.', '回顾 Kaggle Dota 2 冠军预测竞赛：数据清洗、特征工程与模型优化。')
     },
     quests: {
-      num: '05',
-      name: 'EXTRACURRICULAR',
+      num: '06',
+      name: L('EXTRACURRICULAR', '课外活动'),
       accent: '#a52a61',
-      questTitle: 'Side Quests',
-      objective: 'Explore side quests in AI art therapy and the Tongji–Cambridge summer program.'
+      questTitle: L('Side Quests', '支线任务'),
+      objective: L('Explore side quests in AI art therapy and the Tongji–Cambridge summer program.', '探索 AI 艺术治疗与同济—剑桥暑期项目等支线任务。')
     },
     skills: {
-      num: '06',
-      name: 'SKILLS',
+      num: '07',
+      name: L('SKILLS', '技能卡册'),
       accent: '#0c6e4e',
-      questTitle: 'Card Collection',
-      objective: 'Flip through 17 collectible cards: three languages, ten tools and four offline hobbies.'
+      questTitle: L('Card Collection', '收藏卡册'),
+      objective: L('Flip through 17 collectible cards: three languages, ten tools and four offline hobbies.', '翻开 17 张收藏卡：语言、软件工具与线下爱好。')
     }
-  };
+  };;
 
   /* ---------- Storage (safe on file:// and private mode) ---------- */
   const store = {
@@ -228,7 +238,7 @@
       store.set('jiaqi-achieved', '1');
       window.setTimeout(() => {
         sfx('achievement');
-        showToast('ALL ' + TOTAL + ' ROOMS EXPLORED · ACHIEVEMENT UNLOCKED', 3400);
+        showToast(L('ALL ' + TOTAL + ' ROOMS EXPLORED · ACHIEVEMENT UNLOCKED', '已探索全部 ' + TOTAL + ' 个房间 · 成就解锁'), 3400);
       }, delay || 420);
     }
   }
@@ -292,7 +302,7 @@
       else el.removeAttribute('aria-current');
     });
 
-    document.title = room.name + ' · Jiaqi He — Resume Quest \'27';
+    document.title = room.name + L(' · Jiaqi He — Resume Quest \'27', ' · 何嘉琪 — 简历大冒险 27');
     if (updateHash) {
       try { window.history.replaceState(null, '', '#' + id); } catch (err) { /* ignore */ }
     }
@@ -351,9 +361,9 @@
         state.achieved = true;
         store.set('jiaqi-achieved', '1');
         sfx('achievement');
-        showToast('ALL ' + TOTAL + ' ROOMS EXPLORED · ACHIEVEMENT UNLOCKED', 3400);
+        showToast(L('ALL ' + TOTAL + ' ROOMS EXPLORED · ACHIEVEMENT UNLOCKED', '已探索全部 ' + TOTAL + ' 个房间 · 成就解锁'), 3400);
       } else if (state.visited.size < TOTAL && !explorer.travel) {
-        showToast('QUEST STARTED · USE 1–' + TOTAL + ' OR ← → TO EXPLORE', 2600);
+        showToast(L('QUEST STARTED · USE 1–' + TOTAL + ' OR ← → TO EXPLORE', '任务开始 · 使用 1–' + TOTAL + ' 或 ← → 切换房间'), 2600);
       }
     }, 520);
   }
@@ -377,24 +387,27 @@
 
   const WORLD = { w: 640, h: 420 };
   const PLACES = [
-    { id: 'education', num: '01', name: 'EDUCATION', label: 'Main Building', accent: '#8f5600', x: 244, y: 34, w: 152, h: 86,
+    { id: 'education', num: '01', name: L('EDUCATION', '教育经历'), label: L('Main Building', '主楼'), accent: '#8f5600', x: 244, y: 34, w: 152, h: 86,
       wall: '#cf6042', wallL: '#e07a58', wallD: '#ad4a31', roof: '#2f8377', roofL: '#4bb3a0', roofD: '#1f6158', door: { x: 320, y: 120 }, doorSide: 'down', style: 'hall' },
-    { id: 'research', num: '02', name: 'RESEARCH', label: 'Research Lab', accent: '#0a5f8a', x: 24, y: 88, w: 104, h: 68,
+    { id: 'research', num: '02', name: L('RESEARCH', '研究探索'), label: L('Research Lab', '研究实验室'), accent: '#0a5f8a', x: 24, y: 88, w: 104, h: 68,
       wall: '#3f8398', wallL: '#5aa2b8', wallD: '#2a6076', roof: '#2a6c86', roofL: '#4f97b0', roofD: '#1c4f63', door: { x: 76, y: 156 }, doorSide: 'down', style: 'glass' },
-    { id: 'work', num: '03', name: 'WORK', label: 'Office Tower', accent: '#5138b8', x: 540, y: 52, w: 84, h: 108,
+    { id: 'work', num: '03', name: L('WORK', '实习'), label: L('Office Tower', '办公大楼'), accent: '#5138b8', x: 540, y: 52, w: 84, h: 108,
       wall: '#6a55cc', wallL: '#8a76e0', wallD: '#4a35a6', roof: '#3d2b94', roofL: '#5f4bc0', roofD: '#2a1c6e', door: { x: 582, y: 160 }, doorSide: 'down', style: 'tower' },
-    { id: 'skills', num: '06', name: 'SKILLS', label: 'Library', accent: '#0c6e4e', x: 540, y: 184, w: 84, h: 64,
-      wall: '#f3e6c8', wallL: '#fbf3df', wallD: '#d9c59c', roof: '#2f8377', roofL: '#4bb3a0', roofD: '#1f6158', door: { x: 582, y: 248 }, doorSide: 'down', style: 'library' },
-    { id: 'quests', num: '05', name: 'QUESTS', label: 'Art Studio', accent: '#a52a61', x: 24, y: 264, w: 100, h: 68,
+    { id: 'portfolio', num: '04', name: L('PORTFOLIO', '作品集'), label: L('Gallery', '作品廊'), accent: '#0a7f6a', x: 164, y: 276, w: 96, h: 68,
+      wall: '#6fb89a', wallL: '#91d0b5', wallD: '#4a8e73', roof: '#2f8377', roofL: '#4bb3a0', roofD: '#1f6158', door: { x: 212, y: 344 }, doorSide: 'down', style: 'studio' },
+    { id: 'competition', num: '05', name: L('KAGGLE', '竞赛'), label: L('Arena', '竞技场'), accent: '#b03a22', x: 536, y: 272, w: 92, h: 72,
+      wall: '#e07a58', wallL: '#f09678', wallD: '#b84a2e', roof: '#b03a22', roofL: '#d2553a', roofD: '#84260f', door: { x: 582, y: 272 }, doorSide: 'up', style: 'arena' },
+    { id: 'quests', num: '06', name: L('QUESTS', '活动'), label: L('Art Studio', '艺术工作室'), accent: '#a52a61', x: 24, y: 264, w: 100, h: 68,
       wall: '#e07ab0', wallL: '#f09ac6', wallD: '#b84e86', roof: '#a52a61', roofL: '#c94a84', roofD: '#7c1c46', door: { x: 74, y: 264 }, doorSide: 'up', style: 'studio' },
-    { id: 'competition', num: '04', name: 'KAGGLE', label: 'Arena', accent: '#b03a22', x: 536, y: 272, w: 92, h: 72,
-      wall: '#e07a58', wallL: '#f09678', wallD: '#b84a2e', roof: '#b03a22', roofL: '#d2553a', roofD: '#84260f', door: { x: 582, y: 272 }, doorSide: 'up', style: 'arena' }
-  ];
+    { id: 'skills', num: '07', name: L('SKILLS', '技能卡册'), label: L('Library', '图书馆'), accent: '#0c6e4e', x: 540, y: 184, w: 84, h: 64,
+      wall: '#f3e6c8', wallL: '#fbf3df', wallD: '#d9c59c', roof: '#2f8377', roofL: '#4bb3a0', roofD: '#1f6158', door: { x: 582, y: 248 }, doorSide: 'down', style: 'library' }
+  ];;
   // Walkable spots just outside each door, used when travelling between rooms.
   const TRAVEL_SPOTS = {
     education: { x: 320, y: 134 },
     research: { x: 76, y: 168 },
     work: { x: 582, y: 172 },
+    portfolio: { x: 212, y: 352 },
     skills: { x: 582, y: 258 },
     quests: { x: 74, y: 256 },
     competition: { x: 582, y: 264 }
@@ -405,6 +418,7 @@
     { x: 0, y: 204, w: 640, h: 34 },
     { x: 68, y: 156, w: 16, h: 48 },
     { x: 66, y: 238, w: 16, h: 26 },
+    { x: 206, y: 238, w: 12, h: 114 },
     { x: 574, y: 160, w: 16, h: 112 }
   ];
   const TREES = [
@@ -879,8 +893,8 @@
       if (p) {
         exPrompt.hidden = false;
         exPrompt.dataset.start = p.id;
-        if (exPromptName) exPromptName.textContent = 'ENTER ' + p.num;
-        if (exPromptSub) exPromptSub.textContent = p.name + ' · ' + p.label.toUpperCase();
+        if (exPromptName) exPromptName.textContent = L('ENTER ', '进入 ') + p.num;
+        if (exPromptSub) exPromptSub.textContent = p.name + ' · ' + (ZH ? p.label : p.label.toUpperCase());
       } else {
         exPrompt.hidden = true;
         delete exPrompt.dataset.start;
@@ -890,7 +904,7 @@
     if (exNearEl) {
       if (p) {
         exNearEl.hidden = false;
-        exNearEl.textContent = 'NEAR: ' + p.num + ' ' + p.name + ' — PRESS E';
+        exNearEl.textContent = L('NEAR: ' + p.num + ' ' + p.name + ' — PRESS E', '附近：' + p.num + ' ' + p.name + ' — 按 E 进入');
       } else {
         exNearEl.hidden = true;
       }
@@ -1007,7 +1021,7 @@
     if (exTitle) exTitle.hidden = true;
     if (document.activeElement && exTitle && exTitle.contains(document.activeElement)) document.activeElement.blur();
     sfx('start');
-    showToast('WASD / ARROWS TO WALK · PRESS E AT A BUILDING', 2600);
+    showToast(L('WASD / ARROWS TO WALK · PRESS E AT A BUILDING', 'WASD / 方向键移动 · 到建筑门口按 E 进入'), 2600);
   }
   function pauseExplorer() {
     if (!explorer.active) return;
@@ -1256,7 +1270,7 @@
       btn.setAttribute('aria-pressed', String(state.soundOn));
       btn.classList.toggle('is-off', !state.soundOn);
       const label = btn.querySelector('.js-sfx-label');
-      if (label) label.textContent = state.soundOn ? 'SFX ON' : 'SFX OFF';
+      if (label) label.textContent = state.soundOn ? L('SFX ON', '音效开') : L('SFX OFF', '音效关');
     });
   }
   function toggleSound() {
@@ -1265,9 +1279,9 @@
     updateSfxUI();
     if (state.soundOn) {
       sfx('toggle');
-      showToast('SOUND EFFECTS ON', 1500);
+      showToast(L('SOUND EFFECTS ON', '音效已开启'), 1500);
     } else {
-      showToast('SOUND EFFECTS OFF', 1500);
+      showToast(L('SOUND EFFECTS OFF', '音效已关闭'), 1500);
     }
   }
 
@@ -1336,9 +1350,9 @@
     }
     if (ok) {
       sfx('copy');
-      showToast('COPIED: ' + text.toUpperCase(), 2000);
+      showToast(L('COPIED: ', '已复制：') + (ZH ? text : text.toUpperCase()), 2000);
     } else {
-      showToast('COPY BLOCKED — PLEASE SELECT THE TEXT MANUALLY', 2600);
+      showToast(L('COPY BLOCKED — PLEASE SELECT THE TEXT MANUALLY', '复制被拦截 · 请手动选择文字'), 2600);
     }
   }
 
@@ -1404,6 +1418,11 @@
   if (startBtn) {
     startBtn.addEventListener('click', () => beginExploring());
   }
+  document.querySelectorAll('[data-lang-switch]').forEach((el) => {
+    el.addEventListener('click', () => {
+      el.href = el.dataset.langHref + window.location.hash;
+    });
+  });
 
   document.addEventListener('keydown', (event) => {
     if (event.defaultPrevented || event.metaKey || event.ctrlKey || event.altKey) return;
